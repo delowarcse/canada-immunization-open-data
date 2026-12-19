@@ -1,0 +1,35 @@
+/// cNICS target populations
+table DimCohort
+
+	column cohort_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: cohort_code
+
+	column cohort_label
+		dataType: string
+		summarizeBy: none
+		sourceColumn: cohort_label
+		sortByColumn: sort_order
+
+	column target_population
+		dataType: string
+		summarizeBy: none
+		sourceColumn: target_population
+
+	column sort_order
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: sort_order
+
+	partition DimCohort = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_cohort.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"cohort_code", "cohort_label", "target_population", "sort_order"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"cohort_code", type text}, {"cohort_label", type text}, {"target_population", type text}, {"sort_order", Int64.Type}}, "en-US")
+				in
+				    Typed

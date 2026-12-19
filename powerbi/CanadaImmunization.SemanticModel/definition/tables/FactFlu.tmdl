@@ -1,0 +1,140 @@
+/// CCHS influenza immunization in the past 12 months (Statistics Canada 13-10-0096-01)
+table FactFlu
+
+	/// Estimated persons vaccinated in the past 12 months.
+	measure 'Flu vaccinated persons' = SUM ( FactFlu[persons] )
+		formatString: #,0
+		displayFolder: Influenza
+
+	/// Population represented by cells with a published count.
+	measure 'Flu population' = SUMX ( FILTER ( FactFlu, NOT ISBLANK ( FactFlu[persons] ) ), FactFlu[population_est] )
+		formatString: #,0
+		displayFolder: Influenza
+
+	/// Ratio of sums over the selected provinces, ages and sexes.
+	measure 'Flu coverage % (provinces pooled)' =
+			VAR v = CALCULATE ( [Flu vaccinated persons], DimGeography[geo_level] = "Province" )
+			VAR n = CALCULATE ( [Flu population], DimGeography[geo_level] = "Province" )
+			RETURN DIVIDE ( v, n ) * 100
+		formatString: 0.0
+		displayFolder: Influenza
+
+	/// Against the 80% goal for adults 65 and older; filter age to 65+.
+	measure 'Flu gap to 80% goal (pp)' =
+			VAR p = [Flu coverage % (provinces pooled)]
+			RETURN IF ( NOT ISBLANK ( p ), p - 80 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Influenza
+
+	column ref_year
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: ref_year
+
+	column geo_code
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: geo_code
+
+	column age_code
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: age_code
+
+	column age_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: age_group
+
+	column sex_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: sex_code
+
+	column persons
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: persons
+
+	column persons_lci
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: persons_lci
+
+	column persons_uci
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: persons_uci
+
+	column pct
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: pct
+
+	column pct_lci
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: pct_lci
+
+	column pct_uci
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: pct_uci
+
+	column quality_code
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: quality_code
+
+	column population_est
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: population_est
+
+	column n_eff
+		dataType: double
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: n_eff
+
+	column sig_canada_overlap
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: sig_canada_overlap
+
+	column sig_canada_statcan
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: sig_canada_statcan
+
+	column sig_prev
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: sig_prev
+
+	column sig_prev_statcan
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: sig_prev_statcan
+
+	partition FactFlu = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fct_flu.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"ref_year", "geo_code", "age_code", "age_group", "sex_code", "persons", "persons_lci", "persons_uci", "pct", "pct_lci", "pct_uci", "quality_code", "population_est", "n_eff", "sig_canada_overlap", "sig_canada_statcan", "sig_prev", "sig_prev_statcan"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"ref_year", Int64.Type}, {"geo_code", type text}, {"age_code", type text}, {"age_group", type text}, {"sex_code", type text}, {"persons", type number}, {"persons_lci", type number}, {"persons_uci", type number}, {"pct", type number}, {"pct_lci", type number}, {"pct_uci", type number}, {"quality_code", type text}, {"population_est", type number}, {"n_eff", type number}, {"sig_canada_overlap", Int64.Type}, {"sig_canada_statcan", Int64.Type}, {"sig_prev", Int64.Type}, {"sig_prev_statcan", Int64.Type}}, "en-US")
+				in
+				    Typed

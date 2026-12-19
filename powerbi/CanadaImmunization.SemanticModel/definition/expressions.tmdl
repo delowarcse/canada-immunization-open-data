@@ -1,0 +1,2 @@
+/// Folder holding the mart CSVs (data/marts in this repository), with a trailing separator.
+expression DataFolder = "C:\cio\data\marts\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]

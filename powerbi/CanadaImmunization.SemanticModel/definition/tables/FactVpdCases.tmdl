@@ -1,0 +1,80 @@
+/// CNDSS reported cases of vaccine-preventable diseases (PHAC)
+table FactVpdCases
+
+	/// Reported cases in the filter context.
+	measure 'Reported cases' = SUM ( FactVpdCases[cases] )
+		formatString: #,0
+		displayFolder: Disease
+
+	/// One disease and year; the surveilled population is cases / published rate.
+	measure 'Rate per 100k' =
+			IF (
+			    HASONEVALUE ( DimYear[ref_year] ) && HASONEVALUE ( FactVpdCases[disease] ),
+			    VAR c = SUM ( FactVpdCases[cases] )
+			    VAR pop = SUM ( FactVpdCases[surveilled_population] )
+			    RETURN IF ( c = 0, 0, DIVIDE ( c, pop ) * 100000 )
+			)
+		formatString: 0.00
+		displayFolder: Disease
+
+	/// Mean of the five years ending in the selected year (mumps target < 100).
+	measure 'Cases 5-year mean' =
+			IF (
+			    HASONEVALUE ( FactVpdCases[disease] ),
+			    VAR y = MAX ( DimYear[ref_year] )
+			    RETURN CALCULATE ( AVERAGE ( FactVpdCases[cases] ), REMOVEFILTERS ( DimYear ),
+			        DimYear[ref_year] > y - 5, DimYear[ref_year] <= y )
+			)
+		formatString: #,0.0
+		displayFolder: Disease
+
+	column disease
+		dataType: string
+		summarizeBy: none
+		sourceColumn: disease
+
+	column ref_year
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: ref_year
+
+	column cases
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: cases
+
+	column rate_per_100k
+		dataType: double
+		formatString: 0.00
+		summarizeBy: none
+		sourceColumn: rate_per_100k
+
+	column denominator
+		dataType: string
+		summarizeBy: none
+		sourceColumn: denominator
+
+	column surveilled_population
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: surveilled_population
+
+	column cases_5y_mean
+		dataType: double
+		formatString: #,0.0
+		summarizeBy: none
+		sourceColumn: cases_5y_mean
+
+	partition FactVpdCases = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fct_vpd_cases.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"disease", "ref_year", "cases", "rate_per_100k", "denominator", "surveilled_population", "cases_5y_mean"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"disease", type text}, {"ref_year", Int64.Type}, {"cases", type number}, {"rate_per_100k", type number}, {"denominator", type text}, {"surveilled_population", type number}, {"cases_5y_mean", type number}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,6 @@
+status_code,status_label,is_published
+..,Not available for a specific reference period,0
+E,Use with caution,1
+F,Too unreliable to be published,0
+OK,Published without qualification,1
+x,Suppressed to meet confidentiality requirements,0

@@ -1,0 +1,217 @@
+{
+  "national_trends": {
+    "Diphtheria": {
+      "or_per_year": 1.01275147,
+      "or_lo": 0.99292192,
+      "or_hi": 1.03297704,
+      "p_value": 0.20915006,
+      "dispersion": 1.11458654
+    },
+    "Haemophilus influenzae type B (Hib)": {
+      "or_per_year": 1.03141999,
+      "or_lo": 1.0118577,
+      "or_hi": 1.05136047,
+      "p_value": 0.00154269,
+      "dispersion": 1.13720356
+    },
+    "Hepatitis B": {
+      "or_per_year": 1.07383686,
+      "or_lo": 1.02337755,
+      "or_hi": 1.12678414,
+      "p_value": 0.00371972,
+      "dispersion": 2.13160423
+    },
+    "Measles": {
+      "or_per_year": 1.02518277,
+      "or_lo": 0.99726071,
+      "or_hi": 1.05388662,
+      "p_value": 0.07751848,
+      "dispersion": 1
+    },
+    "Meningococcal type C": {
+      "or_per_year": 1.03530654,
+      "or_lo": 1.0004403,
+      "or_hi": 1.07138789,
+      "p_value": 0.04712787,
+      "dispersion": 1.73001462
+    },
+    "Mumps": {
+      "or_per_year": 1.02540009,
+      "or_lo": 0.99772902,
+      "or_hi": 1.05383859,
+      "p_value": 0.07232391,
+      "dispersion": 1
+    },
+    "Pertussis (whooping cough)": {
+      "or_per_year": 1.01620463,
+      "or_lo": 0.99323645,
+      "or_hi": 1.03970395,
+      "p_value": 0.1681617,
+      "dispersion": 1.48744341
+    },
+    "Pneumococcal": {
+      "or_per_year": 1.09708856,
+      "or_lo": 1.02322588,
+      "or_hi": 1.17628309,
+      "p_value": 0.00917108,
+      "dispersion": 11.83601857
+    },
+    "Polio": {
+      "or_per_year": 1.02063684,
+      "or_lo": 0.99280916,
+      "or_hi": 1.0492445,
+      "p_value": 0.14753791,
+      "dispersion": 1
+    },
+    "Rotavirus": {
+      "or_per_year": 1.12441671,
+      "or_lo": 1.0753569,
+      "or_hi": 1.17571471,
+      "p_value": 2.57908738e-07,
+      "dispersion": 1
+    },
+    "Rubella": {
+      "or_per_year": 1.02613233,
+      "or_lo": 0.99843352,
+      "or_hi": 1.05459957,
+      "p_value": 0.06464902,
+      "dispersion": 1
+    },
+    "Tetanus": {
+      "or_per_year": 1.01552208,
+      "or_lo": 0.99405712,
+      "or_hi": 1.03745054,
+      "p_value": 0.15762191,
+      "dispersion": 1.29573136
+    },
+    "Varicella": {
+      "or_per_year": 1.11895271,
+      "or_lo": 1.0945541,
+      "or_hi": 1.14389519,
+      "p_value": 1.65072536e-23,
+      "dispersion": 1.11827402
+    }
+  },
+  "fay_herriot_measles_alberta": {
+    "direct_pct": 88.4,
+    "eblup_pct": 88.51481861,
+    "eblup_lci": 83.52380994,
+    "eblup_uci": 92.13628192,
+    "gamma": 0.9558269,
+    "mse_ratio": 0.97383916
+  },
+  "fay_herriot_median_mse_ratio": 0.96867205,
+  "flags_vs_canada_naive": {
+    "cells": 1071,
+    "agree": 1031,
+    "agreement": 0.96265173,
+    "kappa": 0.93609309,
+    "missed": 40,
+    "extra": 0,
+    "opposite": 0
+  },
+  "flags_vs_canada_overlap": {
+    "cells": 1070,
+    "agree": 1068,
+    "agreement": 0.99813084,
+    "kappa": 0.99684386,
+    "missed": 0,
+    "extra": 2,
+    "opposite": 0
+  },
+  "flags_vs_rest_of_canada": {
+    "cells": 169,
+    "agree": 168,
+    "agreement": 0.99408284,
+    "kappa": 0.98893182,
+    "missed": 0,
+    "extra": 1,
+    "opposite": 0
+  },
+  "alberta_65plus": [
+    {
+      "ref_year": 2015,
+      "pct_ab": 62.2,
+      "pct_ca": 61.8,
+      "pct_rest": 61.76300093,
+      "z_rest": 0.18306799,
+      "gap_to_goal_ab": -17.8
+    },
+    {
+      "ref_year": 2016,
+      "pct_ab": 61.4,
+      "pct_ca": 59.8,
+      "pct_rest": 59.65199893,
+      "z_rest": 0.89801415,
+      "gap_to_goal_ab": -18.6
+    },
+    {
+      "ref_year": 2017,
+      "pct_ab": 63.6,
+      "pct_ca": 61.1,
+      "pct_rest": 60.86689161,
+      "z_rest": 1.48421563,
+      "gap_to_goal_ab": -16.4
+    },
+    {
+      "ref_year": 2018,
+      "pct_ab": 59.8,
+      "pct_ca": 59,
+      "pct_rest": 58.92349916,
+      "z_rest": 0.43418938,
+      "gap_to_goal_ab": -20.2
+    },
+    {
+      "ref_year": 2019,
+      "pct_ab": 63.8,
+      "pct_ca": 60.2,
+      "pct_rest": 59.85036481,
+      "z_rest": 2.66646477,
+      "gap_to_goal_ab": -16.2
+    },
+    {
+      "ref_year": 2020,
+      "pct_ab": 67,
+      "pct_ca": 64.7,
+      "pct_rest": 64.47033533,
+      "z_rest": 1.50808856,
+      "gap_to_goal_ab": -13
+    },
+    {
+      "ref_year": 2022,
+      "pct_ab": 66.3,
+      "pct_ca": 62.1,
+      "pct_rest": 61.67140701,
+      "z_rest": 2.86347522,
+      "gap_to_goal_ab": -13.7
+    }
+  ],
+  "flu_model": {
+    "n_cells": 682,
+    "n_eff_total": 173933,
+    "dispersion": 2.92394923,
+    "or": {
+      "(Intercept)": 0.33867363,
+      "ageA12_17": 1.34643104,
+      "ageA35_49": 1.30762497,
+      "ageA50_64": 2.03531741,
+      "ageA65P": 5.91671559,
+      "sexM": 0.79934959,
+      "provNL": 0.84814426,
+      "provPE": 1.20243734,
+      "provNS": 1.58870177,
+      "provNB": 1.05130011,
+      "provQC": 0.48862229,
+      "provMB": 0.91064468,
+      "provSK": 1.07910894,
+      "provAB": 1.1508899,
+      "provBC": 0.99526226,
+      "year2016": 0.91758947,
+      "year2017": 0.95471451,
+      "year2018": 0.90012283,
+      "year2019": 0.95645099,
+      "year2020": 1.23260731,
+      "year2022": 1.04785466
+    }
+  }
+}

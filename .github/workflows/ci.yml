@@ -1,0 +1,203 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 9 * * 1"   # weekly: has a publisher revised a table?
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    name: Python, Snowflake SQL on DuckDB, contracts, Power BI replicas
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: ruff check src tests
+      - name: Snapshots match manifest (checksums)
+        run: cio verify
+      - name: Build warehouse from the Snowflake SQL, run data contracts, export marts
+        run: cio build
+      - name: Committed marts are reproduced exactly
+        run: git diff --exit-code --stat data/marts
+      - name: Committed TMDL matches its specification
+        run: cio powerbi-drift
+      - name: Tests
+        run: pytest -q
+      - name: Analytics and figures
+        run: cio analyze
+      - name: Publisher check (has a source been revised since the snapshot?)
+        continue-on-error: true
+        run: cio live-check
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: python-outputs
+          path: outputs/
+          retention-days: 30
+
+  r-spss-oracle:
+    name: R, SPSS syntax (PSPP), Oracle, cross-checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      ORACLE_PASSWORD: CiSys_2026_pw
+      APP_PASSWORD: CiApp_2026_pw
+    steps:
+      - uses: actions/checkout@v4
+
+      # Oracle boots while R installs. The repository is mounted so external
+      # tables read data/raw and SQL*Plus spools to outputs/oracle.
+      - name: Start Oracle Database Free
+        run: |
+          mkdir -p data/oracle_log outputs/oracle
+          chmod 777 data/oracle_log outputs/oracle
+          docker run -d --name ora -p 1521:1521 \
+            -e ORACLE_PASSWORD="$ORACLE_PASSWORD" \
+            -v "$GITHUB_WORKSPACE":/workspace \
+            gvenzl/oracle-free:23-slim-faststart
+
+      - name: Install PSPP (runs the SPSS syntax)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq pspp
+          pspp --version | head -1
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: release
+          use-public-rspm: true
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          packages: any::jsonlite, any::ggplot2, any::testthat, any::withr
+
+      - name: R analytics, SPSS input, figures
+        run: Rscript r/run.R analyze
+
+      - name: Cross-check R vs SQL marts
+        run: Rscript r/run.R check-sql
+
+      - name: SPSS syntax in PSPP
+        run: |
+          set -o pipefail
+          mkdir -p outputs/spss
+          pspp -o outputs/spss/pspp_output.csv -o outputs/spss/pspp_output.html spss/00_run_all.sps \
+            | tee outputs/spss/pspp_console.txt
+          if grep -qiE '(^|[^a-z])error:' outputs/spss/pspp_console.txt outputs/spss/pspp_output.csv; then
+            echo "PSPP reported errors"; exit 1
+          fi
+
+      - name: Cross-check SPSS vs R
+        run: Rscript r/run.R check-spss
+
+      - name: Wait for Oracle
+        run: |
+          for i in $(seq 1 90); do
+            if docker logs ora 2>&1 | grep -q "DATABASE IS READY TO USE"; then
+              echo "Oracle ready after ~$((i * 5)) s"; exit 0
+            fi
+            sleep 5
+          done
+          docker logs ora 2>&1 | tail -50
+          exit 1
+
+      - name: Oracle build (external tables, PL/SQL, versioned load, views, tests, export)
+        run: |
+          chmod -R a+rX data
+          M=data/raw/manifest.json
+          docker exec -e ORACLE_PASSWORD -e APP_PASSWORD -e REPO_DIR=/workspace \
+            -e CNICS_SHA="$(jq -r .cnics.snapshot_sha256 $M)" -e CNICS_REL="$(jq -r .cnics.release_time $M)" \
+            -e FLU_SHA="$(jq -r .cchs_flu.snapshot_sha256 $M)" -e FLU_REL="$(jq -r .cchs_flu.release_time $M)" \
+            -e CNDSS_SHA="$(jq -r .cndss.snapshot_sha256 $M)" \
+            ora bash /workspace/oracle/build.sh
+
+      - name: Cross-check Oracle vs SQL marts and R
+        run: Rscript r/run.R check-oracle
+
+      - name: R tests (with Oracle and PSPP outputs present)
+        run: Rscript r/run.R test
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r-spss-oracle-outputs
+          path: |
+            outputs/
+            data/oracle_log/
+          retention-days: 30
+
+  powerbi:
+    name: Power BI semantic model (TMDL through the Tabular Object Model)
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Deserialize, resolve DAX references, check partitions, round-trip
+        run: >
+          dotnet run --project powerbi/tmdl-check/TmdlCheck.csproj --
+          powerbi/CanadaImmunization.SemanticModel data/marts outputs/powerbi/tom_check.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: powerbi-tom-check
+          path: outputs/powerbi/tom_check.json
+          retention-days: 30
+
+  snowflake:
+    name: Snowflake (native run, compared with DuckDB)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      SNOWFLAKE_ACCOUNT: ${{ secrets.SNOWFLAKE_ACCOUNT }}
+      SNOWFLAKE_USER: ${{ secrets.SNOWFLAKE_USER }}
+      SNOWFLAKE_PRIVATE_KEY: ${{ secrets.SNOWFLAKE_PRIVATE_KEY }}
+      SNOWFLAKE_PRIVATE_KEY_PASSPHRASE: ${{ secrets.SNOWFLAKE_PRIVATE_KEY_PASSPHRASE }}
+      SNOWFLAKE_ROLE: ${{ vars.SNOWFLAKE_ROLE || 'CIO_TRANSFORMER' }}
+      SNOWFLAKE_WAREHOUSE: ${{ vars.SNOWFLAKE_WAREHOUSE || 'CIO_WH' }}
+      SNOWFLAKE_DATABASE: ${{ vars.SNOWFLAKE_DATABASE || 'CIO_OPEN_DATA' }}
+    steps:
+      - name: Credentials present?
+        id: creds
+        run: |
+          if [ -n "$SNOWFLAKE_ACCOUNT" ] && [ -n "$SNOWFLAKE_USER" ] && [ -n "$SNOWFLAKE_PRIVATE_KEY" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Snowflake secrets are not set; skipping (see docs/snowflake_setup.md)"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.creds.outputs.run == 'true'
+      - uses: actions/setup-python@v5
+        if: steps.creds.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+      - name: Install
+        if: steps.creds.outputs.run == 'true'
+        run: pip install -e ".[snowflake]"
+      - name: Load, build and compare every mart with DuckDB
+        if: steps.creds.outputs.run == 'true'
+        run: cio snowflake
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.creds.outputs.run == 'true'
+        with:
+          name: snowflake-comparison
+          path: outputs/snowflake/
+          retention-days: 30

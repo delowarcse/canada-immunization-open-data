@@ -1,0 +1,68 @@
+{
+  "cnics": {
+    "title": "Vaccine coverage estimates for recommended vaccines in children and pregnant women",
+    "publisher": "Statistics Canada, table 13-10-0870-01",
+    "licence": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+    "landing_page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310087001",
+    "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/13100870-eng.zip",
+    "filter": {},
+    "snapshot": "data/raw/statcan_13100870.csv",
+    "snapshot_rows": 10836,
+    "snapshot_sha256": "7992abdbe4f863961eaaf6481f0ee9098c898dc20572641a0eb635199f856bf2",
+    "retrieved_utc": "2026-12-19T16:39Z",
+    "release_time": "2023-06-12T08:30",
+    "cube_start": "2011-01-01",
+    "cube_end": "2021-01-01",
+    "archive_sha256": "3513aa29c484f1f2ce0ee4f20119346c92584d2b715e67fa7f4dba4e28bc364d"
+  },
+  "cchs_flu": {
+    "title": "Health characteristics, annual estimates, inactive",
+    "publisher": "Statistics Canada, table 13-10-0096-01",
+    "licence": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+    "landing_page": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310009601",
+    "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/13100096-eng.zip",
+    "filter": {
+      "Indicators": [
+        "Influenza immunization in the past 12 months"
+      ]
+    },
+    "snapshot": "data/raw/statcan_13100096_flu.csv",
+    "snapshot_rows": 12789,
+    "snapshot_sha256": "ae4e79d9a4220e8d4af45bfd9b2fffadc108b9cbf4c2107650802ffeeb51bbef",
+    "retrieved_utc": "2026-12-19T16:39Z",
+    "release_time": "2024-10-02T08:35",
+    "cube_start": "2015-01-01",
+    "cube_end": "2022-01-01",
+    "archive_sha256": "b9e2a0ea95e7c7bd03b6740d0d4eccbb508099eb50021a6266412ce62d991c40"
+  },
+  "cndss": {
+    "title": "Canadian Notifiable Disease Surveillance System: reported cases and rates, 1924-2016",
+    "publisher": "Public Health Agency of Canada",
+    "licence": "Open Government Licence - Canada (https://open.canada.ca/en/open-government-licence-canada)",
+    "landing_page": "https://open.canada.ca/data/en/dataset/f2a711f9-be80-4b98-a205-8ac9e5e0d126",
+    "download_url": "https://health.canada.ca/apps/open-data/cndss/extract-1924-2016-en.csv",
+    "filter": {
+      "disease": [
+        "Chickenpox",
+        "Congenital Rubella Syndrome",
+        "Diphtheria",
+        "Haemophilus influenzae Disease, type b, Invasive",
+        "Hepatitis B",
+        "Influenza, Laboratory Confirmed",
+        "Measles",
+        "Meningococcal Disease, Invasive",
+        "Mumps",
+        "Pertussis",
+        "Pneumococcal Disease, Invasive",
+        "Poliomyelitis",
+        "Rubella",
+        "Tetanus"
+      ]
+    },
+    "snapshot": "data/raw/phac_cndss_vpd.csv",
+    "snapshot_rows": 1302,
+    "snapshot_sha256": "feda4b8d0def64dece4e9f8aaa221548662cc9cfb9092599afaef9a724b9d1ab",
+    "retrieved_utc": "2026-12-19T16:39Z",
+    "archive_sha256": "44a70181c5b3bd3f729c6fd64dc78721a8d79c023f0be1baba76875825524c5a"
+  }
+}

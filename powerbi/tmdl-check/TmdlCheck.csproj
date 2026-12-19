@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>TmdlCheck</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Tabular Object Model (TOM) for .NET, which reads and writes TMDL. -->
+    <PackageReference Include="Microsoft.AnalysisServices.NetCore.retail.amd64" Version="19.84.1" />
+  </ItemGroup>
+
+</Project>

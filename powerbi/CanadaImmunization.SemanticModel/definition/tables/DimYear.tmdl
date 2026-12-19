@@ -1,0 +1,31 @@
+/// Reference years across all three sources
+table DimYear
+
+	column ref_year
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: ref_year
+
+	column decade
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: decade
+
+	column is_cnics_cycle
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: is_cnics_cycle
+
+	partition DimYear = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_year.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"ref_year", "decade", "is_cnics_cycle"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"ref_year", Int64.Type}, {"decade", Int64.Type}, {"is_cnics_cycle", Int64.Type}}, "en-US")
+				in
+				    Typed

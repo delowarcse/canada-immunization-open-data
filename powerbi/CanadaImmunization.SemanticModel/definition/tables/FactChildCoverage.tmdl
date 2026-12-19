@@ -1,0 +1,204 @@
+/// cNICS coverage estimates (Statistics Canada 13-10-0870-01)
+table FactChildCoverage
+
+	/// The published estimate when the filter context selects exactly one.
+	measure 'Coverage %' = IF ( COUNTROWS ( FactChildCoverage ) = 1, MAX ( FactChildCoverage[pct] ) )
+		formatString: 0.0
+		displayFolder: Coverage
+
+	/// Lower 95% confidence limit of the selected estimate.
+	measure 'Coverage lower 95%' = IF ( COUNTROWS ( FactChildCoverage ) = 1, MAX ( FactChildCoverage[pct_lci] ) )
+		formatString: 0.0
+		displayFolder: Coverage
+
+	/// Upper 95% confidence limit of the selected estimate.
+	measure 'Coverage upper 95%' = IF ( COUNTROWS ( FactChildCoverage ) = 1, MAX ( FactChildCoverage[pct_uci] ) )
+		formatString: 0.0
+		displayFolder: Coverage
+
+	/// National estimate for the same year, cohort, gender and antigen.
+	measure 'Canada coverage %' = CALCULATE ( [Coverage %], REMOVEFILTERS ( DimGeography ), DimGeography[geo_code] = "CA" )
+		formatString: 0.0
+		displayFolder: Coverage
+
+	/// Percentage points above (+) or below (-) Canada.
+	measure 'Gap vs Canada (pp)' =
+			VAR p = [Coverage %]
+			VAR c = [Canada coverage %]
+			RETURN IF ( NOT ISBLANK ( p ) && NOT ISBLANK ( c ), p - c )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Coverage
+
+	/// National 2025 coverage goal for the selected cohort and antigen.
+	measure 'Goal %' = SELECTEDVALUE ( FactChildCoverage[goal_pct] )
+		formatString: 0.0
+		displayFolder: Goals
+
+	/// Percentage points above (+) or below (-) the goal.
+	measure 'Gap to goal (pp)' =
+			VAR p = [Coverage %]
+			VAR g = [Goal %]
+			RETURN IF ( NOT ISBLANK ( p ) && NOT ISBLANK ( g ), p - g )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Goals
+
+	/// Provinces and territories with a published estimate.
+	measure 'Jurisdictions reporting' = CALCULATE ( COUNTROWS ( FactChildCoverage ), NOT ISBLANK ( FactChildCoverage[pct] ), DimGeography[geo_level] <> "National" )
+		formatString: 0
+		displayFolder: Goals
+
+	/// Provinces and territories at or above the goal.
+	measure 'Jurisdictions meeting goal' = CALCULATE ( COUNTROWS ( FactChildCoverage ), FactChildCoverage[meets_goal] = 1, DimGeography[geo_level] <> "National" )
+		formatString: 0
+		displayFolder: Goals
+
+	/// Share of reporting jurisdictions at or above the goal.
+	measure 'Share meeting goal' = DIVIDE ( [Jurisdictions meeting goal], [Jurisdictions reporting] )
+		formatString: 0%
+		displayFolder: Goals
+
+	/// Jurisdictions significantly below Canada (z test, recovered SEs).
+	measure 'Jurisdictions below Canada' = CALCULATE ( COUNTROWS ( FactChildCoverage ), FactChildCoverage[sig_vs_canada] = -1 )
+		formatString: 0
+		displayFolder: Coverage
+
+	/// Change from the jurisdiction's previous published cycle.
+	measure 'Change since previous cycle (pp)' =
+			VAR y = MAX ( FactChildCoverage[ref_year] )
+			VAR prevYear =
+			    CALCULATE (
+			        MAX ( FactChildCoverage[ref_year] ),
+			        REMOVEFILTERS ( DimYear ),
+			        FactChildCoverage[ref_year] < y,
+			        NOT ISBLANK ( FactChildCoverage[pct] )
+			    )
+			VAR cur = [Coverage %]
+			VAR prev = CALCULATE ( [Coverage %], REMOVEFILTERS ( DimYear ), DimYear[ref_year] = prevYear )
+			RETURN IF ( NOT ISBLANK ( cur ) && NOT ISBLANK ( prev ), cur - prev )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: Coverage
+
+	column ref_year
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: ref_year
+
+	column geo_code
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: geo_code
+
+	column cohort_code
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: cohort_code
+
+	column gender_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: gender_code
+
+	column antigen
+		dataType: string
+		summarizeBy: none
+		sourceColumn: antigen
+
+	column pct
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: pct
+
+	column pct_lci
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: pct_lci
+
+	column pct_uci
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: pct_uci
+
+	column quality_code
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: quality_code
+
+	column se_logit
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: se_logit
+
+	column n_effective
+		dataType: double
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: n_effective
+
+	column pct_canada
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: pct_canada
+
+	column gap_vs_canada_pp
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		summarizeBy: none
+		sourceColumn: gap_vs_canada_pp
+
+	column z_vs_canada
+		dataType: double
+		formatString: 0.00
+		summarizeBy: none
+		sourceColumn: z_vs_canada
+
+	column goal_pct
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: goal_pct
+
+	column goal_role
+		dataType: string
+		summarizeBy: none
+		sourceColumn: goal_role
+
+	column sig_vs_canada
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: sig_vs_canada
+
+	column meets_goal
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: meets_goal
+
+	column gap_to_goal_pp
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		summarizeBy: none
+		sourceColumn: gap_to_goal_pp
+
+	column rank_among_jurisdictions
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: rank_among_jurisdictions
+
+	partition FactChildCoverage = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fct_child_coverage.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"ref_year", "geo_code", "cohort_code", "gender_code", "antigen", "pct", "pct_lci", "pct_uci", "quality_code", "se_logit", "n_effective", "pct_canada", "gap_vs_canada_pp", "z_vs_canada", "goal_pct", "goal_role", "sig_vs_canada", "meets_goal", "gap_to_goal_pp", "rank_among_jurisdictions"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"ref_year", Int64.Type}, {"geo_code", type text}, {"cohort_code", type text}, {"gender_code", type text}, {"antigen", type text}, {"pct", type number}, {"pct_lci", type number}, {"pct_uci", type number}, {"quality_code", type text}, {"se_logit", type number}, {"n_effective", type number}, {"pct_canada", type number}, {"gap_vs_canada_pp", type number}, {"z_vs_canada", type number}, {"goal_pct", type number}, {"goal_role", type text}, {"sig_vs_canada", Int64.Type}, {"meets_goal", Int64.Type}, {"gap_to_goal_pp", type number}, {"rank_among_jurisdictions", Int64.Type}}, "en-US")
+				in
+				    Typed

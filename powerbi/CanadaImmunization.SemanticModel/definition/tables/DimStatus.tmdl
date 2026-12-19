@@ -1,0 +1,29 @@
+/// Statistics Canada quality and status codes
+table DimStatus
+
+	column status_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status_code
+
+	column status_label
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status_label
+
+	column is_published
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: is_published
+
+	partition DimStatus = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_status.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"status_code", "status_label", "is_published"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"status_code", type text}, {"status_label", type text}, {"is_published", Int64.Type}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,21 @@
+disease,target,ref_year,statistic,value,met
+Poliomyelitis,Maintain 0 cases of polio,2012,cases,0.0,True
+Poliomyelitis,Maintain 0 cases of polio,2013,cases,0.0,True
+Poliomyelitis,Maintain 0 cases of polio,2014,cases,0.0,True
+Poliomyelitis,Maintain 0 cases of polio,2015,cases,0.0,True
+Poliomyelitis,Maintain 0 cases of polio,2016,cases,0.0,True
+Congenital Rubella Syndrome,Maintain 0 cases of CRS,2012,cases,0.0,True
+Congenital Rubella Syndrome,Maintain 0 cases of CRS,2013,cases,0.0,True
+Congenital Rubella Syndrome,Maintain 0 cases of CRS,2014,cases,0.0,True
+Congenital Rubella Syndrome,Maintain 0 cases of CRS,2015,cases,1.0,False
+Congenital Rubella Syndrome,Maintain 0 cases of CRS,2016,cases,0.0,True
+Tetanus,Fewer than 5 tetanus cases a year,2012,cases,4.0,True
+Tetanus,Fewer than 5 tetanus cases a year,2013,cases,2.0,True
+Tetanus,Fewer than 5 tetanus cases a year,2014,cases,6.0,False
+Tetanus,Fewer than 5 tetanus cases a year,2015,cases,4.0,True
+Tetanus,Fewer than 5 tetanus cases a year,2016,cases,5.0,False
+Mumps,Five-year mean below 100 mumps cases,2012,cases_5y_mean,404.8,False
+Mumps,Five-year mean below 100 mumps cases,2013,cases_5y_mean,274.4,False
+Mumps,Five-year mean below 100 mumps cases,2014,cases_5y_mean,245.0,False
+Mumps,Five-year mean below 100 mumps cases,2015,cases_5y_mean,103.2,False
+Mumps,Five-year mean below 100 mumps cases,2016,cases_5y_mean,121.4,False

@@ -1,0 +1,40 @@
+/// Canada, provinces and territories
+table DimGeography
+
+	column geo_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: geo_code
+
+	column geo_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: geo_name
+		sortByColumn: sort_order
+
+	column region
+		dataType: string
+		summarizeBy: none
+		sourceColumn: region
+
+	column geo_level
+		dataType: string
+		summarizeBy: none
+		sourceColumn: geo_level
+
+	column sort_order
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: sort_order
+
+	partition DimGeography = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_geography.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"geo_code", "geo_name", "region", "geo_level", "sort_order"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"geo_code", type text}, {"geo_name", type text}, {"region", type text}, {"geo_level", type text}, {"sort_order", Int64.Type}}, "en-US")
+				in
+				    Typed

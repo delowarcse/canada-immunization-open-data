@@ -1,0 +1,16 @@
+geo_name,geo_code,region,geo_level,sort_order
+Alberta,AB,Prairies,Province,48
+British Columbia,BC,British Columbia,Province,59
+Canada,CA,Canada,National,0
+Canada (excluding territories),CAXT,Canada,National,1
+Manitoba,MB,Prairies,Province,46
+New Brunswick,NB,Atlantic,Province,13
+Newfoundland and Labrador,NL,Atlantic,Province,10
+Nova Scotia,NS,Atlantic,Province,12
+Northwest Territories,NT,Territories,Territory,61
+Nunavut,NU,Territories,Territory,62
+Ontario,ON,Ontario,Province,35
+Prince Edward Island,PE,Atlantic,Province,11
+Quebec,QC,Quebec,Province,24
+Saskatchewan,SK,Prairies,Province,47
+Yukon,YT,Territories,Territory,60

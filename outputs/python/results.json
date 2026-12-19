@@ -1,0 +1,65 @@
+{
+  "flag_agreement": {
+    "canada_naive": {
+      "cells": 1071,
+      "agree": 1031,
+      "agreement": 0.9627,
+      "kappa": 0.9361,
+      "missed_differences": 40,
+      "extra_differences": 0,
+      "opposite_direction": 0
+    },
+    "canada_overlap": {
+      "cells": 1070,
+      "agree": 1068,
+      "agreement": 0.9981,
+      "kappa": 0.9968,
+      "missed_differences": 0,
+      "extra_differences": 2,
+      "opposite_direction": 0
+    },
+    "previous_year": {
+      "cells": 978,
+      "agree": 973,
+      "agreement": 0.9949,
+      "kappa": 0.9849,
+      "missed_differences": 2,
+      "extra_differences": 3,
+      "opposite_direction": 0
+    }
+  },
+  "pertussis": {
+    "years": [
+      1990,
+      2016
+    ],
+    "nb_alpha": 0.204,
+    "irr_per_year_no_break": 0.9397,
+    "irr_per_year_no_break_ci": [
+      0.9194,
+      0.9605
+    ],
+    "break_year": 2010,
+    "irr_per_year_before": 0.9018,
+    "irr_per_year_before_ci": [
+      0.8753,
+      0.9292
+    ],
+    "irr_per_year_after": 1.1383,
+    "irr_per_year_after_ci": [
+      1.008,
+      1.2855
+    ],
+    "lr_statistic": 10.326,
+    "p_value_bootstrap": 0.004,
+    "bootstrap_replicates": 499,
+    "aic_no_break": 484.72,
+    "aic_break": 476.39
+  },
+  "targets_met_2016": {
+    "Poliomyelitis": true,
+    "Congenital Rubella Syndrome": true,
+    "Tetanus": false,
+    "Mumps": false
+  }
+}

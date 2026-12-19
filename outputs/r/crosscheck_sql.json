@@ -1,0 +1,20 @@
+{
+  "se_logit": {
+    "compared": 939,
+    "max_abs_diff": 2.553512956638e-15,
+    "na_mismatch": 0
+  },
+  "z_canada_naive": {
+    "compared": 1271,
+    "max_abs_diff": 5.506706202141e-14,
+    "na_mismatch": 0
+  },
+  "z_canada_overlap": {
+    "compared": 1239,
+    "max_abs_diff": 8.171241461241e-14,
+    "na_mismatch": 0
+  },
+  "sig_overlap_disagreements": 0,
+  "effective_counts_differ": 0,
+  "passed": true
+}

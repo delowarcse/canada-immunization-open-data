@@ -1,0 +1,13 @@
+model Model
+	culture: en-CA
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-CA
+	discourageImplicitMeasures
+
+ref table DimGeography
+ref table DimYear
+ref table DimCohort
+ref table DimStatus
+ref table FactChildCoverage
+ref table FactFlu
+ref table FactVpdCases

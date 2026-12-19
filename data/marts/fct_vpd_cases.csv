@@ -1,0 +1,1303 @@
+disease,ref_year,cases,rate_per_100k,cases_flag,rate_flag,denominator,surveilled_population,cases_5y_mean,cases_5y_n
+Chickenpox,1924,11000,121.61,,,Population,9045308.77394951,11000,1
+Chickenpox,1925,9888,107.53,,,Population,9195573.32837348,10444,2
+Chickenpox,1926,13042,139.46,,,Population,9351785.4581959,11310,3
+Chickenpox,1927,13689,143.54,,,Population,9536714.50466769,11904.75,4
+Chickenpox,1928,16094,165.34,,,Population,9733881.69831862,12742.6,5
+Chickenpox,1929,17944,180.74,,,Population,9928073.47571097,14131.4,5
+Chickenpox,1930,20356,199.67,,,Population,10194821.4554014,16225,5
+Chickenpox,1931,19255,185.8,,,Population,10363293.8643703,17467.6,5
+Chickenpox,1932,17891,170.46,,,Population,10495717.4703743,18308,5
+Chickenpox,1933,23343,219.82,,,Population,10619142.9351287,19757.8,5
+Chickenpox,1934,23462,218.72,,,Population,10726956.8397952,20861.4,5
+Chickenpox,1935,27634,255.19,,,Population,10828794.2317489,22317,5
+Chickenpox,1936,25436,232.63,,,Population,10934101.3626789,23553.2,5
+Chickenpox,1937,24278,220.13,,,Population,11028937.4460546,24830.6,5
+Chickenpox,1938,26978,242.26,,,Population,11135969.6194172,25557.6,5
+Chickenpox,1939,25325,225.11,,,Population,11250055.5284083,25930.2,5
+Chickenpox,1940,32758,288.26,,,Population,11364046.3470478,26955,5
+Chickenpox,1941,27867,242.54,,,Population,11489651.191556,27441.2,5
+Chickenpox,1942,30914,265.65,,,Population,11637116.5066817,28768.4,5
+Chickenpox,1943,30453,258.56,,,Population,11777923.8861386,29463.4,5
+Chickenpox,1944,35496,297.56,,,Population,11929022.7181073,31497.6,5
+Chickenpox,1945,31647,262.52,,,Population,12055081.5175987,31275.4,5
+Chickenpox,1946,29107,237.26,,,Population,12267976.0600185,31523.4,5
+Chickenpox,1947,32437,258.94,,,Population,12526840.1946397,31828,5
+Chickenpox,1948,41764,326.31,,,Population,12798872.2380558,34090.2,5
+Chickenpox,1949,45286,337.38,,,Population,13422846.6417689,36048.2,5
+Chickenpox,1950,35602,260.1,,,Population,13687812.3798539,36839.2,5
+Chickenpox,1951,46637,333.5,,,Population,13984107.946027,40345.2,5
+Chickenpox,1952,45887,317.91,,,Population,14433959.2966563,43035.2,5
+Chickenpox,1953,47458,320.23,,,Population,14819973.1443025,44174,5
+Chickenpox,1954,37745,247.35,,,Population,15259753.3858904,42665.8,5
+Chickenpox,1955,33599,214.43,,,Population,15668982.8848575,42265.2,5
+Chickenpox,1956,36499,253.75,,,Population,14383842.364532,40237.6,5
+Chickenpox,1957,32128,238.66,,,Population,13461828.5426967,37485.8,5
+Chickenpox,1958,28793,207.94,,,Population,13846782.7257863,33752.8,5
+Chickenpox,1959,,,N/A,N/A,Population,,32754.75,4
+Chickenpox,1960,,,N/A,N/A,Population,,32473.3333333333,3
+Chickenpox,1961,,,N/A,N/A,Population,,30460.5,2
+Chickenpox,1962,,,N/A,N/A,Population,,28793,1
+Chickenpox,1963,,,N/A,N/A,Population,,,0
+Chickenpox,1964,,,N/A,N/A,Population,,,0
+Chickenpox,1965,,,N/A,N/A,Population,,,0
+Chickenpox,1966,,,N/A,N/A,Population,,,0
+Chickenpox,1967,,,N/A,N/A,Population,,,0
+Chickenpox,1968,,,N/A,N/A,Population,,,0
+Chickenpox,1969,,,N/A,N/A,Population,,,0
+Chickenpox,1970,,,N/A,N/A,Population,,,0
+Chickenpox,1971,,,N/A,N/A,Population,,,0
+Chickenpox,1972,,,N/A,N/A,Population,,,0
+Chickenpox,1973,,,N/A,N/A,Population,,,0
+Chickenpox,1974,,,N/A,N/A,Population,,,0
+Chickenpox,1975,,,N/A,N/A,Population,,,0
+Chickenpox,1976,,,N/A,N/A,Population,,,0
+Chickenpox,1977,,,N/A,N/A,Population,,,0
+Chickenpox,1978,,,N/A,N/A,Population,,,0
+Chickenpox,1979,,,N/A,N/A,Population,,,0
+Chickenpox,1980,,,N/A,N/A,Population,,,0
+Chickenpox,1981,,,N/A,N/A,Population,,,0
+Chickenpox,1982,,,N/A,N/A,Population,,,0
+Chickenpox,1983,,,N/A,N/A,Population,,,0
+Chickenpox,1984,,,N/A,N/A,Population,,,0
+Chickenpox,1985,,,N/A,N/A,Population,,,0
+Chickenpox,1986,51834,198.6,,,Population,26099697.8851964,51834,1
+Chickenpox,1987,72343,273.54,,,Population,26446954.7415369,62088.5,2
+Chickenpox,1988,53789,285.31,,,Population,18852826.749851,59322,3
+Chickenpox,1989,55740,289.59,,,Population,19247902.2065679,58426.5,4
+Chickenpox,1990,19058,97.29,,,Population,19588858.0532429,50552.8,5
+Chickenpox,1991,12773,135.46,,,Population,9429351.83818101,42740.6,5
+Chickenpox,1992,20001,208.86,,,Population,9576271.18644068,32272.2,5
+Chickenpox,1993,49779,295.55,,,Population,16842835.3916427,31470.2,5
+Chickenpox,1994,40416,237.62,,,Population,17008669.3039306,28405.4,5
+Chickenpox,1995,41087,239.2,,,Population,17176839.4648829,32811.2,5
+Chickenpox,1996,20077,122.9,,,Population,16336045.5655004,34272,5
+Chickenpox,1997,28866,174.64,,,Population,16528859.3678424,36045,5
+Chickenpox,1998,32024,190.54,,,Population,16806969.6651622,32494,5
+Chickenpox,1999,24509,144.25,,,Population,16990641.2478336,29312.6,5
+Chickenpox,2000,34866,202.61,,,Population,17208429.9886481,28068.4,5
+Chickenpox,2001,17515,106.39,,,Population,16463013.4411129,27556,5
+Chickenpox,2002,19761,118.13,,,Population,16728180.8177432,25735,5
+Chickenpox,2003,17572,103.76,,,Population,16935235.1580571,22844.6,5
+Chickenpox,2004,1734,10.12,,,Population,17134387.3517787,18289.6,5
+Chickenpox,2005,1750,10.08,,,Population,17361111.1111111,11666.4,5
+Chickenpox,2006,1041,5.92,,,Population,17584459.4594595,8371.6,5
+Chickenpox,2007,870,4.89,,,Population,17791411.0429448,4593.4,5
+Chickenpox,2008,1138,6.33,,,Population,17977883.0963665,1306.6,5
+Chickenpox,2009,933,18.08,,,Population,5160398.2300885,1146.4,5
+Chickenpox,2010,1511,28.91,,,Population,5226565.20235213,1098.6,5
+Chickenpox,2011,681,3.67,,,Population,18555858.3106267,1026.6,5
+Chickenpox,2012,355,1.89,,,Population,18783068.7830688,923.6,5
+Chickenpox,2013,456,2.39,,,Population,19079497.9079498,787.2,5
+Chickenpox,2014,719,3.72,,,Population,19327956.9892473,744.4,5
+Chickenpox,2015,694,3.66,,,Population,18961748.6338798,581,5
+Chickenpox,2016,574,2.98,,,Population,19261744.966443,559.6,5
+Congenital Rubella Syndrome,1924,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1925,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1926,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1927,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1928,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1929,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1930,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1931,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1932,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1933,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1934,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1935,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1936,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1937,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1938,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1939,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1940,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1941,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1942,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1943,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1944,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1945,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1946,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1947,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1948,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1949,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1950,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1951,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1952,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1953,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1954,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1955,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1956,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1957,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1958,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1959,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1960,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1961,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1962,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1963,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1964,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1965,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1966,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1967,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1968,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1969,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1970,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1971,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1972,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1973,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1974,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1975,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1976,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1977,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1978,,,N/A,N/A,Live births,,,0
+Congenital Rubella Syndrome,1979,29,8.09,,,Live births,358467.243510507,29,1
+Congenital Rubella Syndrome,1980,15,4.13,,,Live births,363196.12590799,22,2
+Congenital Rubella Syndrome,1981,1,0.28,,,Live births,357142.857142857,15,3
+Congenital Rubella Syndrome,1982,3,0.83,,,Live births,361445.78313253,12,4
+Congenital Rubella Syndrome,1983,8,2.2,,,Live births,363636.363636364,11.2,5
+Congenital Rubella Syndrome,1984,4,1.08,,,Live births,370370.37037037,6.2,5
+Congenital Rubella Syndrome,1985,4,1.1,,,Live births,363636.363636364,4,5
+Congenital Rubella Syndrome,1986,5,1.37,,,Live births,364963.503649635,4.8,5
+Congenital Rubella Syndrome,1987,2,0.55,,,Live births,363636.363636364,4.6,5
+Congenital Rubella Syndrome,1988,0,0,,,Live births,,3,5
+Congenital Rubella Syndrome,1989,5,1.29,,,Live births,387596.899224806,3.2,5
+Congenital Rubella Syndrome,1990,4,1,,,Live births,400000,3.2,5
+Congenital Rubella Syndrome,1991,5,1.24,,,Live births,403225.806451613,3.2,5
+Congenital Rubella Syndrome,1992,1,0.25,,,Live births,400000,3,5
+Congenital Rubella Syndrome,1993,7,1.8,,,Live births,388888.888888889,4.4,5
+Congenital Rubella Syndrome,1994,4,1.04,,,Live births,384615.384615385,4.2,5
+Congenital Rubella Syndrome,1995,1,0.26,,,Live births,384615.384615385,3.6,5
+Congenital Rubella Syndrome,1996,3,0.82,,,Live births,365853.658536585,3.2,5
+Congenital Rubella Syndrome,1997,1,0.29,,,Live births,344827.586206897,3.2,5
+Congenital Rubella Syndrome,1998,1,0.29,,,Live births,344827.586206897,2,5
+Congenital Rubella Syndrome,1999,2,0.59,,,Live births,338983.050847458,1.6,5
+Congenital Rubella Syndrome,2000,1,0.3,,,Live births,333333.333333333,1.6,5
+Congenital Rubella Syndrome,2001,1,0.3,,,Live births,333333.333333333,1.2,5
+Congenital Rubella Syndrome,2002,1,0.3,,,Live births,333333.333333333,1.2,5
+Congenital Rubella Syndrome,2003,1,0.3,,,Live births,333333.333333333,1.2,5
+Congenital Rubella Syndrome,2004,3,0.89,,,Live births,337078.651685393,1.4,5
+Congenital Rubella Syndrome,2005,1,0.29,,,Live births,344827.586206897,1.4,5
+Congenital Rubella Syndrome,2006,0,0,,,Live births,,1.2,5
+Congenital Rubella Syndrome,2007,0,0,,,Live births,,1,5
+Congenital Rubella Syndrome,2008,0,0,,,Live births,,0.8,5
+Congenital Rubella Syndrome,2009,1,0.26,,,Live births,384615.384615385,0.4,5
+Congenital Rubella Syndrome,2010,0,0,,,Live births,,0.2,5
+Congenital Rubella Syndrome,2011,1,0.26,,,Live births,384615.384615385,0.4,5
+Congenital Rubella Syndrome,2012,0,0,,,Live births,,0.4,5
+Congenital Rubella Syndrome,2013,0,0,,,Live births,,0.4,5
+Congenital Rubella Syndrome,2014,0,0,,,Live births,,0.2,5
+Congenital Rubella Syndrome,2015,1,0.26,,,Live births,384615.384615385,0.4,5
+Congenital Rubella Syndrome,2016,0,0,,,Live births,,0.2,5
+Diphtheria,1924,9057,100.13,,,Population,9045241.18645761,9057,1
+Diphtheria,1925,7244,78.77,,,Population,9196394.56645931,8150.5,2
+Diphtheria,1926,7175,76.72,,,Population,9352189.7810219,7825.33333333333,3
+Diphtheria,1927,8501,89.14,,,Population,9536683.86807269,7994.25,4
+Diphtheria,1928,8781,90.21,,,Population,9733954.10708347,8151.6,5
+Diphtheria,1929,9010,89.96,,,Population,10015562.4722099,8142.2,5
+Diphtheria,1930,8036,78.82,,,Population,10195381.8827709,8300.6,5
+Diphtheria,1931,5914,57.07,,,Population,10362712.4583844,8048.4,5
+Diphtheria,1932,3912,37.27,,,Population,10496377.7837403,7130.6,5
+Diphtheria,1933,2377,22.38,,,Population,10621090.25916,5849.8,5
+Diphtheria,1934,2267,21.13,,,Population,10728821.580691,4501.2,5
+Diphtheria,1935,1999,18.46,,,Population,10828819.0682557,3293.8,5
+Diphtheria,1936,2031,18.58,,,Population,10931108.7190527,2517.2,5
+Diphtheria,1937,2945,26.7,,,Population,11029962.5468165,2323.8,5
+Diphtheria,1938,3676,33.01,,,Population,11136019.3880642,2583.6,5
+Diphtheria,1939,2897,25.75,,,Population,11250485.4368932,2709.6,5
+Diphtheria,1940,2335,20.55,,,Population,11362530.4136253,2776.8,5
+Diphtheria,1941,2866,24.94,,,Population,11491579.7914996,2943.8,5
+Diphtheria,1942,2955,25.39,,,Population,11638440.3308389,2945.8,5
+Diphtheria,1943,2804,23.81,,,Population,11776564.4687106,2771.4,5
+Diphtheria,1944,3223,27.02,,,Population,11928201.3323464,2836.6,5
+Diphtheria,1945,2786,23.11,,,Population,12055387.2782345,2926.8,5
+Diphtheria,1946,2535,20.66,,,Population,12270087.124879,2860.6,5
+Diphtheria,1947,1550,12.37,,,Population,12530315.2789006,2579.6,5
+Diphtheria,1948,898,7.02,,,Population,12792022.7920228,2198.4,5
+Diphtheria,1949,806,6,,,Population,13433333.3333333,1715,5
+Diphtheria,1950,421,3.08,,,Population,13668831.1688312,1242,5
+Diphtheria,1951,253,1.81,,,Population,13977900.5524862,785.6,5
+Diphtheria,1952,190,1.32,,,Population,14393939.3939394,513.6,5
+Diphtheria,1953,132,0.89,,,Population,14831460.6741573,360.4,5
+Diphtheria,1954,208,1.36,,,Population,15294117.6470588,240.8,5
+Diphtheria,1955,139,0.89,,,Population,15617977.5280899,184.4,5
+Diphtheria,1956,135,0.84,,,Population,16071428.5714286,160.8,5
+Diphtheria,1957,142,0.86,,,Population,16511627.9069767,151.2,5
+Diphtheria,1958,66,0.39,,,Population,16923076.9230769,138,5
+Diphtheria,1959,38,0.22,,,Population,17272727.2727273,104,5
+Diphtheria,1960,55,0.31,,,Population,17741935.483871,87.2,5
+Diphtheria,1961,91,0.5,,,Population,18200000,78.4,5
+Diphtheria,1962,71,0.38,,,Population,18684210.5263158,64.2,5
+Diphtheria,1963,75,0.4,,,Population,18750000,66,5
+Diphtheria,1964,23,0.12,,,Population,19166666.6666667,63,5
+Diphtheria,1965,51,0.26,,,Population,19615384.6153846,62.2,5
+Diphtheria,1966,38,0.19,,,Population,20000000,51.6,5
+Diphtheria,1967,41,0.2,,,Population,20500000,45.6,5
+Diphtheria,1968,61,0.29,,,Population,21034482.7586207,42.8,5
+Diphtheria,1969,48,0.23,,,Population,20869565.2173913,47.8,5
+Diphtheria,1970,47,0.22,,,Population,21363636.3636364,47,5
+Diphtheria,1971,75,0.34,,,Population,22058823.5294118,54.4,5
+Diphtheria,1972,68,0.31,,,Population,21935483.8709677,59.8,5
+Diphtheria,1973,169,0.75,,,Population,22533333.3333333,81.4,5
+Diphtheria,1974,173,0.76,,,Population,22763157.8947368,106.4,5
+Diphtheria,1975,103,0.45,,,Population,22888888.8888889,117.6,5
+Diphtheria,1976,109,0.46,,,Population,23695652.173913,124.4,5
+Diphtheria,1977,124,0.52,,,Population,23846153.8461538,135.6,5
+Diphtheria,1978,119,0.5,,,Population,23800000,125.6,5
+Diphtheria,1979,84,0.35,,,Population,24000000,107.8,5
+Diphtheria,1980,55,0.22,,,Population,25000000,98.2,5
+Diphtheria,1981,7,0.03,,,Population,23333333.3333333,77.8,5
+Diphtheria,1982,11,0.04,,,Population,27500000,55.2,5
+Diphtheria,1983,11,0.04,,,Population,27500000,33.6,5
+Diphtheria,1984,8,0.03,,,Population,26666666.6666667,18.4,5
+Diphtheria,1985,9,0.03,,,Population,30000000,9.2,5
+Diphtheria,1986,6,0.02,,,Population,30000000,9,5
+Diphtheria,1987,4,0.02,,,Population,20000000,7.6,5
+Diphtheria,1988,4,0.01,,,Population,40000000,6.2,5
+Diphtheria,1989,9,0.03,,,Population,30000000,6.4,5
+Diphtheria,1990,7,0.03,,,Population,23333333.3333333,6,5
+Diphtheria,1991,5,0.02,,,Population,25000000,5.8,5
+Diphtheria,1992,1,0.004,,,Population,25000000,5.2,5
+Diphtheria,1993,1,0.003,,,Population,33333333.3333333,4.6,5
+Diphtheria,1994,3,0.01,,,Population,30000000,3.4,5
+Diphtheria,1995,2,0.01,,,Population,20000000,2.4,5
+Diphtheria,1996,0,0,,,Population,,1.4,5
+Diphtheria,1997,1,0.003,,,Population,33333333.3333333,1.4,5
+Diphtheria,1998,0,0,,,Population,,1.2,5
+Diphtheria,1999,1,0.003,,,Population,33333333.3333333,0.8,5
+Diphtheria,2000,0,0,,,Population,,0.4,5
+Diphtheria,2001,0,0,,,Population,,0.4,5
+Diphtheria,2002,1,0.003,,,Population,33333333.3333333,0.4,5
+Diphtheria,2003,1,0.003,,,Population,33333333.3333333,0.6,5
+Diphtheria,2004,0,0,,,Population,,0.4,5
+Diphtheria,2005,0,0,,,Population,,0.4,5
+Diphtheria,2006,0,0,,,Population,,0.4,5
+Diphtheria,2007,3,0.01,,,Population,30000000,0.8,5
+Diphtheria,2008,2,0.01,,,Population,20000000,1,5
+Diphtheria,2009,2,0.01,,,Population,20000000,1.4,5
+Diphtheria,2010,1,0.003,,,Population,33333333.3333333,1.6,5
+Diphtheria,2011,1,0.003,,,Population,33333333.3333333,1.8,5
+Diphtheria,2012,0,0,,,Population,,1.2,5
+Diphtheria,2013,0,0,,,Population,,0.8,5
+Diphtheria,2014,1,0.003,,,Population,33333333.3333333,0.6,5
+Diphtheria,2015,2,0.01,,,Population,20000000,0.8,5
+Diphtheria,2016,1,0.003,,,Population,33333333.3333333,0.8,5
+"Haemophilus influenzae Disease, type b, Invasive",1924,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1925,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1926,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1927,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1928,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1929,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1930,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1931,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1932,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1933,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1934,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1935,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1936,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1937,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1938,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1939,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1940,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1941,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1942,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1943,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1944,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1945,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1946,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1947,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1948,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1949,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1950,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1951,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1952,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1953,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1954,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1955,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1956,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1957,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1958,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1959,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1960,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1961,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1962,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1963,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1964,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1965,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1966,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1967,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1968,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1969,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1970,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1971,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1972,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1973,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1974,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1975,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1976,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1977,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1978,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1979,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1980,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1981,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1982,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1983,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1984,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1985,,,N/A,N/A,Population,,,0
+"Haemophilus influenzae Disease, type b, Invasive",1986,694,2.66,,,Population,26090225.5639098,694,1
+"Haemophilus influenzae Disease, type b, Invasive",1987,670,2.53,,,Population,26482213.4387352,682,2
+"Haemophilus influenzae Disease, type b, Invasive",1988,798,2.98,,,Population,26778523.4899329,720.666666666667,3
+"Haemophilus influenzae Disease, type b, Invasive",1989,979,3.59,,,Population,27270194.9860724,785.25,4
+"Haemophilus influenzae Disease, type b, Invasive",1990,529,1.91,,,Population,27696335.078534,734,5
+"Haemophilus influenzae Disease, type b, Invasive",1991,353,1.26,,,Population,28015873.015873,665.8,5
+"Haemophilus influenzae Disease, type b, Invasive",1992,284,1,,,Population,28400000,588.6,5
+"Haemophilus influenzae Disease, type b, Invasive",1993,130,0.45,,,Population,28888888.8888889,455,5
+"Haemophilus influenzae Disease, type b, Invasive",1994,72,0.25,,,Population,28800000,273.6,5
+"Haemophilus influenzae Disease, type b, Invasive",1995,62,0.21,,,Population,29523809.5238095,180.2,5
+"Haemophilus influenzae Disease, type b, Invasive",1996,69,0.23,,,Population,30000000,123.4,5
+"Haemophilus influenzae Disease, type b, Invasive",1997,71,0.24,,,Population,29583333.3333333,80.8,5
+"Haemophilus influenzae Disease, type b, Invasive",1998,56,0.19,,,Population,29473684.2105263,66,5
+"Haemophilus influenzae Disease, type b, Invasive",1999,21,0.07,,,Population,30000000,55.8,5
+"Haemophilus influenzae Disease, type b, Invasive",2000,33,0.11,,,Population,30000000,50,5
+"Haemophilus influenzae Disease, type b, Invasive",2001,46,0.15,,,Population,30666666.6666667,45.4,5
+"Haemophilus influenzae Disease, type b, Invasive",2002,50,0.16,,,Population,31250000,41.2,5
+"Haemophilus influenzae Disease, type b, Invasive",2003,44,0.14,,,Population,31428571.4285714,38.8,5
+"Haemophilus influenzae Disease, type b, Invasive",2004,38,0.12,,,Population,31666666.6666667,42.2,5
+"Haemophilus influenzae Disease, type b, Invasive",2005,30,0.09,,,Population,33333333.3333333,41.6,5
+"Haemophilus influenzae Disease, type b, Invasive",2006,32,0.1,,,Population,32000000,38.8,5
+"Haemophilus influenzae Disease, type b, Invasive",2007,27,0.08,,,Population,33750000,34.2,5
+"Haemophilus influenzae Disease, type b, Invasive",2008,44,0.14,,,Population,31428571.4285714,34.2,5
+"Haemophilus influenzae Disease, type b, Invasive",2009,18,0.05,,,Population,36000000,30.2,5
+"Haemophilus influenzae Disease, type b, Invasive",2010,17,0.05,,,Population,34000000,27.6,5
+"Haemophilus influenzae Disease, type b, Invasive",2011,27,0.08,,,Population,33750000,26.6,5
+"Haemophilus influenzae Disease, type b, Invasive",2012,24,0.07,,,Population,34285714.2857143,26,5
+"Haemophilus influenzae Disease, type b, Invasive",2013,33,0.1,,,Population,33000000,23.8,5
+"Haemophilus influenzae Disease, type b, Invasive",2014,26,0.07,,,Population,37142857.1428571,25.4,5
+"Haemophilus influenzae Disease, type b, Invasive",2015,27,0.08,,,Population,33750000,27.4,5
+"Haemophilus influenzae Disease, type b, Invasive",2016,12,0.03,,,Population,40000000,24.4,5
+Hepatitis B,1924,,,N/A,N/A,Population,,,0
+Hepatitis B,1925,,,N/A,N/A,Population,,,0
+Hepatitis B,1926,,,N/A,N/A,Population,,,0
+Hepatitis B,1927,,,N/A,N/A,Population,,,0
+Hepatitis B,1928,,,N/A,N/A,Population,,,0
+Hepatitis B,1929,,,N/A,N/A,Population,,,0
+Hepatitis B,1930,,,N/A,N/A,Population,,,0
+Hepatitis B,1931,,,N/A,N/A,Population,,,0
+Hepatitis B,1932,,,N/A,N/A,Population,,,0
+Hepatitis B,1933,,,N/A,N/A,Population,,,0
+Hepatitis B,1934,,,N/A,N/A,Population,,,0
+Hepatitis B,1935,,,N/A,N/A,Population,,,0
+Hepatitis B,1936,,,N/A,N/A,Population,,,0
+Hepatitis B,1937,,,N/A,N/A,Population,,,0
+Hepatitis B,1938,,,N/A,N/A,Population,,,0
+Hepatitis B,1939,,,N/A,N/A,Population,,,0
+Hepatitis B,1940,,,N/A,N/A,Population,,,0
+Hepatitis B,1941,,,N/A,N/A,Population,,,0
+Hepatitis B,1942,,,N/A,N/A,Population,,,0
+Hepatitis B,1943,,,N/A,N/A,Population,,,0
+Hepatitis B,1944,,,N/A,N/A,Population,,,0
+Hepatitis B,1945,,,N/A,N/A,Population,,,0
+Hepatitis B,1946,,,N/A,N/A,Population,,,0
+Hepatitis B,1947,,,N/A,N/A,Population,,,0
+Hepatitis B,1948,,,N/A,N/A,Population,,,0
+Hepatitis B,1949,,,N/A,N/A,Population,,,0
+Hepatitis B,1950,,,N/A,N/A,Population,,,0
+Hepatitis B,1951,,,N/A,N/A,Population,,,0
+Hepatitis B,1952,,,N/A,N/A,Population,,,0
+Hepatitis B,1953,,,N/A,N/A,Population,,,0
+Hepatitis B,1954,,,N/A,N/A,Population,,,0
+Hepatitis B,1955,,,N/A,N/A,Population,,,0
+Hepatitis B,1956,,,N/A,N/A,Population,,,0
+Hepatitis B,1957,,,N/A,N/A,Population,,,0
+Hepatitis B,1958,,,N/A,N/A,Population,,,0
+Hepatitis B,1959,,,N/A,N/A,Population,,,0
+Hepatitis B,1960,,,N/A,N/A,Population,,,0
+Hepatitis B,1961,,,N/A,N/A,Population,,,0
+Hepatitis B,1962,,,N/A,N/A,Population,,,0
+Hepatitis B,1963,,,N/A,N/A,Population,,,0
+Hepatitis B,1964,,,N/A,N/A,Population,,,0
+Hepatitis B,1965,,,N/A,N/A,Population,,,0
+Hepatitis B,1966,,,N/A,N/A,Population,,,0
+Hepatitis B,1967,,,N/A,N/A,Population,,,0
+Hepatitis B,1968,,,N/A,N/A,Population,,,0
+Hepatitis B,1969,4,0.03,,,Population,13333333.3333333,4,1
+Hepatitis B,1970,14,0.1,,,Population,14000000,9,2
+Hepatitis B,1971,102,0.47,,,Population,21702127.6595745,40,3
+Hepatitis B,1972,468,2.12,,,Population,22075471.6981132,147,4
+Hepatitis B,1973,481,2.15,,,Population,22372093.0232558,213.8,5
+Hepatitis B,1974,333,1.47,,,Population,22653061.2244898,279.6,5
+Hepatitis B,1975,477,2.07,,,Population,23043478.2608696,372.2,5
+Hepatitis B,1976,615,2.64,,,Population,23295454.5454545,474.8,5
+Hepatitis B,1977,636,2.69,,,Population,23643122.6765799,508.4,5
+Hepatitis B,1978,816,3.42,,,Population,23859649.122807,575.4,5
+Hepatitis B,1979,1023,4.23,,,Population,24184397.1631206,713.4,5
+Hepatitis B,1980,1164,4.75,,,Population,24505263.1578947,850.8,5
+Hepatitis B,1981,1067,4.3,,,Population,24813953.4883721,941.2,5
+Hepatitis B,1982,1304,5.19,,,Population,25125240.8477842,1074.8,5
+Hepatitis B,1983,1859,7.33,,,Population,25361527.9672578,1283.4,5
+Hepatitis B,1984,1818,7.1,,,Population,25605633.8028169,1442.4,5
+Hepatitis B,1985,2332,9.02,,,Population,25853658.5365854,1676,5
+Hepatitis B,1986,2498,9.57,,,Population,26102403.3437827,1962.2,5
+Hepatitis B,1987,3097,11.71,,,Population,26447480.7856533,2320.8,5
+Hepatitis B,1988,3373,12.59,,,Population,26791104.050834,2623.6,5
+Hepatitis B,1989,5988,21.95,,,Population,27280182.2323462,3457.6,5
+Hepatitis B,1990,2916,10.53,,,Population,27692307.6923077,3574.4,5
+Hepatitis B,1991,2191,7.81,,,Population,28053777.2087068,3513,5
+Hepatitis B,1992,1953,6.88,,,Population,28386627.9069767,3284.2,5
+Hepatitis B,1993,1732,6.04,,,Population,28675496.6887417,2956,5
+Hepatitis B,1994,1672,5.77,,,Population,28977469.6707106,2092.8,5
+Hepatitis B,1995,1400,4.78,,,Population,29288702.9288703,1789.6,5
+Hepatitis B,1996,1222,4.13,,,Population,29588377.7239709,1595.8,5
+Hepatitis B,1997,1018,3.4,,,Population,29941176.4705882,1408.8,5
+Hepatitis B,1998,938,3.11,,,Population,30160771.7041801,1250,5
+Hepatitis B,1999,801,2.63,,,Population,30456273.7642586,1075.8,5
+Hepatitis B,2000,740,2.41,,,Population,30705394.1908714,943.8,5
+Hepatitis B,2001,595,1.92,,,Population,30989583.3333333,818.4,5
+Hepatitis B,2002,577,1.84,,,Population,31358695.6521739,730.2,5
+Hepatitis B,2003,587,1.86,,,Population,31559139.7849462,660,5
+Hepatitis B,2004,923,2.89,,,Population,31937716.2629758,684.4,5
+Hepatitis B,2005,1449,4.49,,,Population,32271714.922049,826.2,5
+Hepatitis B,2006,1555,4.77,,,Population,32599580.7127883,1018.2,5
+Hepatitis B,2007,2960,9,,,Population,32888888.8888889,1494.8,5
+Hepatitis B,2008,3480,10.47,,,Population,33237822.3495702,2073.4,5
+Hepatitis B,2009,3477,10.34,,,Population,33626692.4564797,2584.2,5
+Hepatitis B,2010,3313,9.74,,,Population,34014373.7166324,2957,5
+Hepatitis B,2011,5567,16.21,,,Population,34342998.1492906,3759.4,5
+Hepatitis B,2012,5658,16.28,,,Population,34754299.7542998,4299,5
+Hepatitis B,2013,5696,16.2,,,Population,35160493.8271605,4742.2,5
+Hepatitis B,2014,5198,14.63,,,Population,35529733.4244703,5086.4,5
+Hepatitis B,2015,4902,13.68,,,Population,35833333.3333333,5404.2,5
+Hepatitis B,2016,4961,13.68,,,Population,36264619.8830409,5283,5
+"Influenza, Laboratory Confirmed",1924,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1925,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1926,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1927,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1928,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1929,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1930,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1931,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1932,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1933,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1934,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1935,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1936,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1937,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1938,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1939,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1940,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1941,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1942,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1943,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1944,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1945,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1946,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1947,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1948,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1949,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1950,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1951,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1952,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1953,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1954,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1955,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1956,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1957,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1958,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1959,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1960,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1961,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1962,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1963,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1964,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1965,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1966,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1967,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1968,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1969,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1970,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1971,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1972,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1973,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1974,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1975,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1976,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1977,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1978,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1979,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1980,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1981,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1982,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1983,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1984,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1985,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1986,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1987,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1988,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1989,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1990,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1991,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1992,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1993,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1994,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1995,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1996,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1997,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1998,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",1999,,,N/A,N/A,Population,,,0
+"Influenza, Laboratory Confirmed",2000,5907,19.25,,,Population,30685714.2857143,5907,1
+"Influenza, Laboratory Confirmed",2001,3935,12.69,,,Population,31008668.2427108,4921,2
+"Influenza, Laboratory Confirmed",2002,6258,19.96,,,Population,31352705.4108216,5366.66666666667,3
+"Influenza, Laboratory Confirmed",2003,2953,9.33,,,Population,31650589.4962487,4763.25,4
+"Influenza, Laboratory Confirmed",2004,8132,25.46,,,Population,31940298.5074627,5437,5
+"Influenza, Laboratory Confirmed",2005,0,,,N/A,Population,,4255.6,5
+"Influenza, Laboratory Confirmed",2006,0,,,N/A,Population,,3468.6,5
+"Influenza, Laboratory Confirmed",2007,0,,,N/A,Population,,2217,5
+"Influenza, Laboratory Confirmed",2008,0,,,N/A,Population,,1626.4,5
+"Influenza, Laboratory Confirmed",2009,0,,,N/A,Population,,0,5
+"Influenza, Laboratory Confirmed",2010,0,,,N/A,Population,,0,5
+"Influenza, Laboratory Confirmed",2011,0,,,N/A,Population,,0,5
+"Influenza, Laboratory Confirmed",2012,0,,,N/A,Population,,0,5
+"Influenza, Laboratory Confirmed",2013,0,,,N/A,Population,,0,5
+"Influenza, Laboratory Confirmed",2014,0,,,N/A,Population,,0,5
+"Influenza, Laboratory Confirmed",2015,0,,,N/A,Population,,0,5
+"Influenza, Laboratory Confirmed",2016,0,,,N/A,Population,,0,5
+Measles,1924,39216,433.57,,,Population,9044906.24351316,39216,1
+Measles,1925,22777,247.68,,,Population,9196140.18087855,30996.5,2
+Measles,1926,39429,421.61,,,Population,9352007.77970162,33807.3333333333,3
+Measles,1927,28150,295.17,,,Population,9536877.05390114,32393,4
+Measles,1928,27733,284.91,,,Population,9733951.07226843,31461,5
+Measles,1929,42132,420.65,,,Population,10015927.7308927,32044.2,5
+Measles,1930,21606,211.93,,,Population,10194875.6664937,31810,5
+Measles,1931,25664,247.65,,,Population,10363012.3157682,29057,5
+Measles,1932,53508,509.79,,,Population,10496086.623904,34128.6,5
+Measles,1933,13471,126.86,,,Population,10618792.3695412,31276.2,5
+Measles,1934,29115,271.42,,,Population,10726917.6921376,28672.8,5
+Measles,1935,83127,767.63,,,Population,10829045.243151,40977,5
+Measles,1936,55724,509.64,,,Population,10933992.6222432,46989,5
+Measles,1937,57408,520.52,,,Population,11028971.028971,47769,5
+Measles,1938,26328,236.42,,,Population,11136113.6959648,50340.4,5
+Measles,1939,44476,395.34,,,Population,11250063.2367076,53412.6,5
+Measles,1940,45851,403.48,,,Population,11363884.2073957,45957.4,5
+Measles,1941,81051,705.42,,,Population,11489750.7867653,51022.8,5
+Measles,1942,26258,225.64,,,Population,11637121.0778231,44792.8,5
+Measles,1943,60485,513.54,,,Population,11778050.3952954,51624.2,5
+Measles,1944,55317,463.72,,,Population,11928965.7551971,53792.4,5
+Measles,1945,26978,223.79,,,Population,12055051.6108852,50017.8,5
+Measles,1946,67528,550.44,,,Population,12268003.7787951,47313.2,5
+Measles,1947,39455,314.96,,,Population,12526987.5539751,49952.6,5
+Measles,1948,66004,515.7,,,Population,12798914.0973434,51056.4,5
+Measles,1949,58511,435.9,,,Population,13423032.8056894,51695.2,5
+Measles,1950,55653,406.58,,,Population,13688081.0664568,57430.2,5
+Measles,1951,61370,438.85,,,Population,13984277.0878432,56198.6,5
+Measles,1952,56178,389.21,,,Population,14433853.1897947,59543.2,5
+Measles,1953,57871,390.49,,,Population,14820097.8258086,57916.6,5
+Measles,1954,36850,241.48,,,Population,15260062.9451714,53584.4,5
+Measles,1955,56922,363.28,,,Population,15668905.5274169,53838.2,5
+Measles,1956,53986,348.14,,,Population,15506979.9505946,52361.4,5
+Measles,1957,49712,330.31,,,Population,15050104.4473373,51068.2,5
+Measles,1958,35531,229.26,,,Population,15498124.4002443,46600.2,5
+Measles,1959,,,N/A,N/A,Population,,49037.75,4
+Measles,1960,,,N/A,N/A,Population,,46409.6666666667,3
+Measles,1961,,,N/A,N/A,Population,,42621.5,2
+Measles,1962,,,N/A,N/A,Population,,35531,1
+Measles,1963,,,N/A,N/A,Population,,,0
+Measles,1964,,,N/A,N/A,Population,,,0
+Measles,1965,,,N/A,N/A,Population,,,0
+Measles,1966,,,N/A,N/A,Population,,,0
+Measles,1967,,,N/A,N/A,Population,,,0
+Measles,1968,,,N/A,N/A,Population,,,0
+Measles,1969,11720,64.39,,,Population,18201584.0969095,11720,1
+Measles,1970,25137,136.38,,,Population,18431588.2094149,18428.5,2
+Measles,1971,7439,34.05,,,Population,21847283.4067548,14765.3333333333,3
+Measles,1972,3136,14.11,,,Population,22225372.0765415,11858,4
+Measles,1973,10911,48.76,,,Population,22376948.3182937,11668.6,5
+Measles,1974,11985,52.82,,,Population,22690268.8375615,11721.6,5
+Measles,1975,13143,57.08,,,Population,23025578.1359495,9322.8,5
+Measles,1976,9158,39.25,,,Population,23332484.0764331,9666.6,5
+Measles,1977,8832,37.41,,,Population,23608660.7858861,10805.8,5
+Measles,1978,5858,24.57,,,Population,23842083.8420838,9795.2,5
+Measles,1979,22444,92.74,,,Population,24200992.020703,11887,5
+Measles,1980,13864,56.55,,,Population,24516357.2060124,12031.2,5
+Measles,1981,2307,9.29,,,Population,24833153.9289559,10661,5
+Measles,1982,1064,4.24,,,Population,25094339.6226415,9107.4,5
+Measles,1983,934,3.68,,,Population,25380434.7826087,8122.6,5
+Measles,1984,4086,15.96,,,Population,25601503.7593985,4451,5
+Measles,1985,2899,11.22,,,Population,25837789.6613191,2258,5
+Measles,1986,15796,60.82,,,Population,25971719.8290036,4955.8,5
+Measles,1987,3065,11.65,,,Population,26309012.8755365,5356,5
+Measles,1988,710,2.66,,,Population,26691729.3233083,5311.2,5
+Measles,1989,21523,78.91,,,Population,27275377.0117856,8798.6,5
+Measles,1990,1738,6.28,,,Population,27675159.2356688,8566.4,5
+Measles,1991,6151,21.94,,,Population,28035551.5041021,6637.4,5
+Measles,1992,2915,10.27,,,Population,28383641.6747809,6607.4,5
+Measles,1993,192,0.67,,,Population,28656716.4179104,6503.8,5
+Measles,1994,517,1.78,,,Population,29044943.8202247,2302.6,5
+Measles,1995,2366,8.07,,,Population,29318463.4448575,2428.2,5
+Measles,1996,328,1.11,,,Population,29549549.5495495,1263.6,5
+Measles,1997,531,1.78,,,Population,29831460.6741573,786.8,5
+Measles,1998,17,0.06,,,Population,28333333.3333333,751.8,5
+Measles,1999,32,0.11,,,Population,29090909.0909091,654.8,5
+Measles,2000,207,0.67,,,Population,30895522.3880597,223,5
+Measles,2001,38,0.12,,,Population,31666666.6666667,165,5
+Measles,2002,9,0.03,,,Population,30000000,60.6,5
+Measles,2003,17,0.05,,,Population,34000000,60.6,5
+Measles,2004,9,0.03,,,Population,30000000,56,5
+Measles,2005,8,0.02,,,Population,40000000,16.2,5
+Measles,2006,13,0.04,,,Population,32500000,11.2,5
+Measles,2007,101,0.31,,,Population,32580645.1612903,29.6,5
+Measles,2008,61,0.18,,,Population,33888888.8888889,38.4,5
+Measles,2009,14,0.04,,,Population,35000000,39.4,5
+Measles,2010,98,0.29,,,Population,33793103.4482759,57.4,5
+Measles,2011,752,2.19,,,Population,34337899.543379,205.2,5
+Measles,2012,9,0.03,,,Population,30000000,186.8,5
+Measles,2013,82,0.23,,,Population,35652173.9130435,191,5
+Measles,2014,419,1.18,,,Population,35508474.5762712,272,5
+Measles,2015,195,0.54,,,Population,36111111.1111111,291.4,5
+Measles,2016,13,0.04,,,Population,32500000,143.6,5
+"Meningococcal Disease, Invasive",1924,149,1.65,,,Population,9030303.03030303,149,1
+"Meningococcal Disease, Invasive",1925,103,1.12,,,Population,9196428.57142857,126,2
+"Meningococcal Disease, Invasive",1926,115,1.23,,,Population,9349593.49593496,122.333333333333,3
+"Meningococcal Disease, Invasive",1927,128,1.34,,,Population,9552238.80597015,123.75,4
+"Meningococcal Disease, Invasive",1928,159,1.63,,,Population,9754601.22699387,130.8,5
+"Meningococcal Disease, Invasive",1929,306,3.08,,,Population,9935064.93506493,162.2,5
+"Meningococcal Disease, Invasive",1930,285,2.82,,,Population,10106382.9787234,198.6,5
+"Meningococcal Disease, Invasive",1931,171,1.65,,,Population,10363636.3636364,209.8,5
+"Meningococcal Disease, Invasive",1932,116,1.11,,,Population,10450450.4504505,207.4,5
+"Meningococcal Disease, Invasive",1933,121,1.14,,,Population,10614035.0877193,199.8,5
+"Meningococcal Disease, Invasive",1934,113,1.05,,,Population,10761904.7619048,161.2,5
+"Meningococcal Disease, Invasive",1935,108,1,,,Population,10800000,125.8,5
+"Meningococcal Disease, Invasive",1936,138,1.26,,,Population,10952380.952381,119.2,5
+"Meningococcal Disease, Invasive",1937,149,1.35,,,Population,11037037.037037,125.8,5
+"Meningococcal Disease, Invasive",1938,178,1.6,,,Population,11125000,137.2,5
+"Meningococcal Disease, Invasive",1939,161,1.43,,,Population,11258741.2587413,146.8,5
+"Meningococcal Disease, Invasive",1940,374,3.29,,,Population,11367781.1550152,200,5
+"Meningococcal Disease, Invasive",1941,1465,12.75,,,Population,11490196.0784314,465.4,5
+"Meningococcal Disease, Invasive",1942,765,6.57,,,Population,11643835.6164384,588.6,5
+"Meningococcal Disease, Invasive",1943,516,4.38,,,Population,11780821.9178082,656.2,5
+"Meningococcal Disease, Invasive",1944,399,3.34,,,Population,11946107.7844311,703.8,5
+"Meningococcal Disease, Invasive",1945,249,2.07,,,Population,12028985.5072464,678.8,5
+"Meningococcal Disease, Invasive",1946,256,2.09,,,Population,12248803.8277512,437,5
+"Meningococcal Disease, Invasive",1947,193,1.54,,,Population,12532467.5324675,322.6,5
+"Meningococcal Disease, Invasive",1948,173,1.35,,,Population,12814814.8148148,254,5
+"Meningococcal Disease, Invasive",1949,171,1.27,,,Population,13464566.9291339,208.4,5
+"Meningococcal Disease, Invasive",1950,191,1.4,,,Population,13642857.1428571,196.8,5
+"Meningococcal Disease, Invasive",1951,298,2.13,,,Population,13990610.3286385,205.2,5
+"Meningococcal Disease, Invasive",1952,265,1.84,,,Population,14402173.9130435,219.6,5
+"Meningococcal Disease, Invasive",1953,301,2.03,,,Population,14827586.2068966,245.2,5
+"Meningococcal Disease, Invasive",1954,285,1.87,,,Population,15240641.7112299,268,5
+"Meningococcal Disease, Invasive",1955,310,1.98,,,Population,15656565.6565657,291.8,5
+"Meningococcal Disease, Invasive",1956,285,1.77,,,Population,16101694.9152542,289.2,5
+"Meningococcal Disease, Invasive",1957,345,2.24,,,Population,15401785.7142857,305.2,5
+"Meningococcal Disease, Invasive",1958,283,1.66,,,Population,17048192.7710843,301.6,5
+"Meningococcal Disease, Invasive",1959,201,1.15,,,Population,17478260.8695652,284.8,5
+"Meningococcal Disease, Invasive",1960,158,0.89,,,Population,17752808.988764,254.4,5
+"Meningococcal Disease, Invasive",1961,122,0.67,,,Population,18208955.2238806,221.8,5
+"Meningococcal Disease, Invasive",1962,83,0.69,,,Population,12028985.5072464,169.4,5
+"Meningococcal Disease, Invasive",1963,71,0.58,,,Population,12241379.3103448,127,5
+"Meningococcal Disease, Invasive",1964,115,0.6,,,Population,19166666.6666667,109.8,5
+"Meningococcal Disease, Invasive",1965,88,0.45,,,Population,19555555.5555556,95.8,5
+"Meningococcal Disease, Invasive",1966,86,0.43,,,Population,20000000,88.6,5
+"Meningococcal Disease, Invasive",1967,104,0.51,,,Population,20392156.8627451,92.8,5
+"Meningococcal Disease, Invasive",1968,96,0.46,,,Population,20869565.2173913,97.8,5
+"Meningococcal Disease, Invasive",1969,153,0.73,,,Population,20958904.109589,105.4,5
+"Meningococcal Disease, Invasive",1970,205,0.96,,,Population,21354166.6666667,128.8,5
+"Meningococcal Disease, Invasive",1971,209,0.95,,,Population,22000000,153.4,5
+"Meningococcal Disease, Invasive",1972,361,1.62,,,Population,22283950.6172839,204.8,5
+"Meningococcal Disease, Invasive",1973,446,1.98,,,Population,22525252.5252525,274.8,5
+"Meningococcal Disease, Invasive",1974,365,1.6,,,Population,22812500,317.2,5
+"Meningococcal Disease, Invasive",1975,268,1.16,,,Population,23103448.2758621,329.8,5
+"Meningococcal Disease, Invasive",1976,261,1.11,,,Population,23513513.5135135,340.2,5
+"Meningococcal Disease, Invasive",1977,241,1.02,,,Population,23627450.9803922,316.2,5
+"Meningococcal Disease, Invasive",1978,347,1.45,,,Population,23931034.4827586,296.4,5
+"Meningococcal Disease, Invasive",1979,311,1.29,,,Population,24108527.1317829,285.6,5
+"Meningococcal Disease, Invasive",1980,255,1.04,,,Population,24519230.7692308,283,5
+"Meningococcal Disease, Invasive",1981,209,0.84,,,Population,24880952.3809524,272.6,5
+"Meningococcal Disease, Invasive",1982,187,0.74,,,Population,25270270.2702703,261.8,5
+"Meningococcal Disease, Invasive",1983,174,0.69,,,Population,25217391.3043478,227.2,5
+"Meningococcal Disease, Invasive",1984,222,0.87,,,Population,25517241.3793103,209.4,5
+"Meningococcal Disease, Invasive",1985,223,0.86,,,Population,25930232.5581395,203,5
+"Meningococcal Disease, Invasive",1986,273,1.05,,,Population,26000000,215.8,5
+"Meningococcal Disease, Invasive",1987,323,1.22,,,Population,26475409.8360656,243,5
+"Meningococcal Disease, Invasive",1988,355,1.33,,,Population,26691729.3233083,279.2,5
+"Meningococcal Disease, Invasive",1989,829,3.04,,,Population,27269736.8421053,400.6,5
+"Meningococcal Disease, Invasive",1990,587,2.12,,,Population,27688679.245283,473.4,5
+"Meningococcal Disease, Invasive",1991,408,1.46,,,Population,27945205.4794521,500.4,5
+"Meningococcal Disease, Invasive",1992,445,1.57,,,Population,28343949.044586,524.8,5
+"Meningococcal Disease, Invasive",1993,388,1.35,,,Population,28740740.7407407,531.4,5
+"Meningococcal Disease, Invasive",1994,330,1.14,,,Population,28947368.4210526,431.6,5
+"Meningococcal Disease, Invasive",1995,304,1.04,,,Population,29230769.2307692,375,5
+"Meningococcal Disease, Invasive",1996,245,0.83,,,Population,29518072.2891566,342.4,5
+"Meningococcal Disease, Invasive",1997,251,0.84,,,Population,29880952.3809524,303.6,5
+"Meningococcal Disease, Invasive",1998,154,0.51,,,Population,30196078.4313725,256.8,5
+"Meningococcal Disease, Invasive",1999,202,0.66,,,Population,30606060.6060606,231.2,5
+"Meningococcal Disease, Invasive",2000,239,0.78,,,Population,30641025.6410256,218.2,5
+"Meningococcal Disease, Invasive",2001,368,1.19,,,Population,30924369.7478992,242.8,5
+"Meningococcal Disease, Invasive",2002,212,0.68,,,Population,31176470.5882353,235,5
+"Meningococcal Disease, Invasive",2003,174,0.55,,,Population,31636363.6363636,239,5
+"Meningococcal Disease, Invasive",2004,190,0.59,,,Population,32203389.8305085,236.6,5
+"Meningococcal Disease, Invasive",2005,181,0.56,,,Population,32321428.5714286,225,5
+"Meningococcal Disease, Invasive",2006,204,0.63,,,Population,32380952.3809524,192.2,5
+"Meningococcal Disease, Invasive",2007,230,0.7,,,Population,32857142.8571429,195.8,5
+"Meningococcal Disease, Invasive",2008,197,0.59,,,Population,33389830.5084746,200.4,5
+"Meningococcal Disease, Invasive",2009,208,0.62,,,Population,33548387.0967742,204,5
+"Meningococcal Disease, Invasive",2010,152,0.45,,,Population,33777777.7777778,198.2,5
+"Meningococcal Disease, Invasive",2011,170,0.5,,,Population,34000000,191.4,5
+"Meningococcal Disease, Invasive",2012,148,0.43,,,Population,34418604.6511628,175,5
+"Meningococcal Disease, Invasive",2013,118,0.34,,,Population,34705882.3529412,159.2,5
+"Meningococcal Disease, Invasive",2014,100,0.28,,,Population,35714285.7142857,137.6,5
+"Meningococcal Disease, Invasive",2015,104,0.29,,,Population,35862068.9655172,128,5
+"Meningococcal Disease, Invasive",2016,95,0.26,,,Population,36538461.5384615,113,5
+Mumps,1924,7997,122.09,,,Population,6550086.00212958,7997,1
+Mumps,1925,7669,115.38,,,Population,6646732.53596811,7833,2
+Mumps,1926,7607,112.72,,,Population,6748580.5535841,7757.66666666667,3
+Mumps,1927,8418,122.35,,,Population,6880261.54474867,7922.75,4
+Mumps,1928,23925,245.79,,,Population,9733919.19931649,11123.2,5
+Mumps,1929,12053,121.4,,,Population,9928336.07907743,11934.4,5
+Mumps,1930,9464,92.83,,,Population,10194980.0710977,12293.4,5
+Mumps,1931,11158,107.67,,,Population,10363146.6518064,13003.6,5
+Mumps,1932,12421,118.34,,,Population,10496028.3927666,13804.2,5
+Mumps,1933,11562,108.88,,,Population,10619030.1249082,11331.6,5
+Mumps,1934,8460,78.87,,,Population,10726511.9817421,10613,5
+Mumps,1935,22644,209.11,,,Population,10828750.4184401,13249,5
+Mumps,1936,29753,272.11,,,Population,10934181.0297306,16968,5
+Mumps,1937,14441,130.94,,,Population,11028715.4421873,17372,5
+Mumps,1938,8401,75.44,,,Population,11136002.1208908,16739.8,5
+Mumps,1939,5844,51.95,,,Population,11249278.1520693,16216.6,5
+Mumps,1940,13498,118.78,,,Population,11363865.9707021,14387.4,5
+Mumps,1941,22936,199.62,,,Population,11489830.6782887,13024,5
+Mumps,1942,52344,449.81,,,Population,11636913.3634201,20604.6,5
+Mumps,1943,48304,410.12,,,Population,11778016.1903833,28585.2,5
+Mumps,1944,19819,166.14,,,Population,11929095.9431805,31380.2,5
+Mumps,1945,20400,169.22,,,Population,12055312.6108025,32760.6,5
+Mumps,1946,26056,212.39,,,Population,12267997.5516738,33384.6,5
+Mumps,1947,32252,257.46,,,Population,12526994.4845801,29366.2,5
+Mumps,1948,24601,192.21,,,Population,12799021.9031268,24625.6,5
+Mumps,1949,24557,182.95,,,Population,13422793.1128724,25573.2,5
+Mumps,1950,43671,319.05,,,Population,13687823.2251998,30227.4,5
+Mumps,1951,35189,251.63,,,Population,13984421.5713548,32054,5
+Mumps,1952,38439,266.31,,,Population,14433930.3818858,33291.4,5
+Mumps,1953,36297,244.92,,,Population,14819941.2052915,35630.6,5
+Mumps,1954,26908,176.33,,,Population,15260023.8189758,36100.8,5
+Mumps,1955,27193,173.55,,,Population,15668683.3765485,32805.2,5
+Mumps,1956,28112,195.44,,,Population,14383954.1547278,31389.8,5
+Mumps,1957,22386,166.29,,,Population,13462024.1746347,28179.2,5
+Mumps,1958,13360,96.48,,,Population,13847429.5190713,23591.8,5
+Mumps,1959,,,N/A,N/A,Population,,22762.75,4
+Mumps,1960,,,N/A,N/A,Population,,21286,3
+Mumps,1961,,,N/A,N/A,Population,,17873,2
+Mumps,1962,,,N/A,N/A,Population,,13360,1
+Mumps,1963,,,N/A,N/A,Population,,,0
+Mumps,1964,,,N/A,N/A,Population,,,0
+Mumps,1965,,,N/A,N/A,Population,,,0
+Mumps,1966,,,N/A,N/A,Population,,,0
+Mumps,1967,,,N/A,N/A,Population,,,0
+Mumps,1968,,,N/A,N/A,Population,,,0
+Mumps,1969,,,N/A,N/A,Population,,,0
+Mumps,1970,,,N/A,N/A,Population,,,0
+Mumps,1971,,,N/A,N/A,Population,,,0
+Mumps,1972,,,N/A,N/A,Population,,,0
+Mumps,1973,,,N/A,N/A,Population,,,0
+Mumps,1974,,,N/A,N/A,Population,,,0
+Mumps,1975,,,N/A,N/A,Population,,,0
+Mumps,1976,,,N/A,N/A,Population,,,0
+Mumps,1977,,,N/A,N/A,Population,,,0
+Mumps,1978,,,N/A,N/A,Population,,,0
+Mumps,1979,,,N/A,N/A,Population,,,0
+Mumps,1980,,,N/A,N/A,Population,,,0
+Mumps,1981,,,N/A,N/A,Population,,,0
+Mumps,1982,,,N/A,N/A,Population,,,0
+Mumps,1983,,,N/A,N/A,Population,,,0
+Mumps,1984,,,N/A,N/A,Population,,,0
+Mumps,1985,,,N/A,N/A,Population,,,0
+Mumps,1986,836,3.2,,,Population,26125000,836,1
+Mumps,1987,949,3.59,,,Population,26434540.3899721,892.5,2
+Mumps,1988,792,2.96,,,Population,26756756.7567568,859,3
+Mumps,1989,1550,5.68,,,Population,27288732.3943662,1031.75,4
+Mumps,1990,535,1.93,,,Population,27720207.253886,932.4,5
+Mumps,1991,390,1.39,,,Population,28057553.9568345,843.2,5
+Mumps,1992,330,1.16,,,Population,28448275.862069,719.4,5
+Mumps,1993,325,1.13,,,Population,28761061.9469027,626,5
+Mumps,1994,356,1.23,,,Population,28943089.4308943,387.2,5
+Mumps,1995,397,1.35,,,Population,29407407.4074074,359.6,5
+Mumps,1996,290,0.98,,,Population,29591836.7346939,339.6,5
+Mumps,1997,254,0.85,,,Population,29882352.9411765,324.4,5
+Mumps,1998,114,0.38,,,Population,30000000,282.2,5
+Mumps,1999,92,0.3,,,Population,30666666.6666667,229.4,5
+Mumps,2000,81,0.26,,,Population,31153846.1538462,166.2,5
+Mumps,2001,102,0.33,,,Population,30909090.9090909,128.6,5
+Mumps,2002,200,0.64,,,Population,31250000,117.8,5
+Mumps,2003,28,0.09,,,Population,31111111.1111111,100.6,5
+Mumps,2004,33,0.1,,,Population,33000000,88.8,5
+Mumps,2005,79,0.25,,,Population,31600000,88.4,5
+Mumps,2006,42,0.13,,,Population,32307692.3076923,76.4,5
+Mumps,2007,1109,3.37,,,Population,32908011.8694362,258.2,5
+Mumps,2008,748,2.25,,,Population,33244444.4444444,402.2,5
+Mumps,2009,187,0.56,,,Population,33392857.1428571,433,5
+Mumps,2010,768,2.26,,,Population,33982300.8849558,570.8,5
+Mumps,2011,273,0.79,,,Population,34556962.0253165,617,5
+Mumps,2012,48,0.14,,,Population,34285714.2857143,404.8,5
+Mumps,2013,96,0.27,,,Population,35555555.5555556,274.4,5
+Mumps,2014,40,0.11,,,Population,36363636.3636364,245,5
+Mumps,2015,59,0.16,,,Population,36875000,103.2,5
+Mumps,2016,364,1,,,Population,36400000,121.4,5
+Pertussis,1924,6377,70.5,,,Population,9045390.07092199,6377,1
+Pertussis,1925,7218,78.49,,,Population,9196075.9332399,6797.5,2
+Pertussis,1926,6968,74.51,,,Population,9351764.86377667,6854.33333333333,3
+Pertussis,1927,6691,70.16,,,Population,9536773.09007982,6813.5,4
+Pertussis,1928,6650,68.32,,,Population,9733606.55737705,6780.8,5
+Pertussis,1929,10536,105.19,,,Population,10016161.2320563,7612.6,5
+Pertussis,1930,11747,115.22,,,Population,10195278.5974657,8518.4,5
+Pertussis,1931,9174,88.52,,,Population,10363759.6023498,8959.6,5
+Pertussis,1932,12058,114.88,,,Population,10496169.9164345,10033,5
+Pertussis,1933,14622,137.7,,,Population,10618736.3834423,11627.4,5
+Pertussis,1934,19484,181.64,,,Population,10726712.1779344,13417,5
+Pertussis,1935,17991,166.14,,,Population,10828819.0682557,14665.8,5
+Pertussis,1936,16256,148.67,,,Population,10934283.984664,16082.2,5
+Pertussis,1937,17396,157.73,,,Population,11028973.5624168,17149.8,5
+Pertussis,1938,16003,143.71,,,Population,11135620.3465312,17426,5
+Pertussis,1939,17972,159.75,,,Population,11250078.2472613,17123.6,5
+Pertussis,1940,19878,174.92,,,Population,11364052.1381203,17501,5
+Pertussis,1941,16647,144.89,,,Population,11489405.7560908,17579.2,5
+Pertussis,1942,18384,157.98,,,Population,11636916.0653247,17776.8,5
+Pertussis,1943,19082,162.01,,,Population,11778285.2910314,18392.6,5
+Pertussis,1944,12384,103.81,,,Population,11929486.5619882,17275,5
+Pertussis,1945,12192,101.14,,,Population,12054577.8129326,15737.8,5
+Pertussis,1946,7671,62.53,,,Population,12267711.4984807,13942.6,5
+Pertussis,1947,10324,82.41,,,Population,12527605.8730737,12330.6,5
+Pertussis,1948,7084,55.35,,,Population,12798554.6522132,9931,5
+Pertussis,1949,7961,59.31,,,Population,13422694.3179902,9046.4,5
+Pertussis,1950,12182,89,,,Population,13687640.4494382,9044.4,5
+Pertussis,1951,8889,63.56,,,Population,13985210.8244179,9288,5
+Pertussis,1952,8520,59.03,,,Population,14433338.9801796,8927.2,5
+Pertussis,1953,9387,63.34,,,Population,14820018.9453742,9387.8,5
+Pertussis,1954,11600,76.02,,,Population,15259142.3309655,10115.6,5
+Pertussis,1955,13682,87.32,,,Population,15668804.397618,10415.6,5
+Pertussis,1956,8513,53,,,Population,16062264.1509434,10340.4,5
+Pertussis,1957,7459,44.96,,,Population,16590302.4911032,10128.2,5
+Pertussis,1958,6932,40.63,,,Population,17061284.764952,9637.2,5
+Pertussis,1959,7259,41.52,,,Population,17483140.655106,8769,5
+Pertussis,1960,5993,33.58,,,Population,17846932.6980345,7231.2,5
+Pertussis,1961,5476,30.06,,,Population,18216899.5342648,6623.8,5
+Pertussis,1962,8076,43.52,,,Population,18556985.2941176,6747.2,5
+Pertussis,1963,6134,32.4,,,Population,18932098.7654321,6587.6,5
+Pertussis,1964,4844,25.11,,,Population,19291119.0760653,6104.6,5
+Pertussis,1965,2472,12.58,,,Population,19650238.4737679,5400.4,5
+Pertussis,1966,4555,22.76,,,Population,20013181.0193322,5216.2,5
+Pertussis,1967,4949,24.29,,,Population,20374639.7694524,4590.8,5
+Pertussis,1968,2505,12.1,,,Population,20702479.338843,3865,5
+Pertussis,1969,1242,5.91,,,Population,21015228.4263959,3144.6,5
+Pertussis,1970,2098,9.85,,,Population,21299492.3857868,3069.8,5
+Pertussis,1971,3002,13.67,,,Population,21960497.4396489,2759.2,5
+Pertussis,1972,1297,5.84,,,Population,22208904.109589,2028.8,5
+Pertussis,1973,997,4.43,,,Population,22505643.3408578,1727.2,5
+Pertussis,1974,1579,6.92,,,Population,22817919.0751445,1794.6,5
+Pertussis,1975,3387,14.63,,,Population,23151059.4668489,2052.4,5
+Pertussis,1976,3002,12.8,,,Population,23453125,2052.4,5
+Pertussis,1977,1988,8.38,,,Population,23723150.3579952,2190.6,5
+Pertussis,1978,2666,11.13,,,Population,23953279.4249775,2524.4,5
+Pertussis,1979,2227,9.2,,,Population,24206521.7391304,2654,5
+Pertussis,1980,2873,11.72,,,Population,24513651.8771331,2551.2,5
+Pertussis,1981,2632,10.6,,,Population,24830188.6792453,2477.2,5
+Pertussis,1982,2314,9.21,,,Population,25124864.2779587,2542.4,5
+Pertussis,1983,2232,8.8,,,Population,25363636.3636364,2455.6,5
+Pertussis,1984,1353,5.28,,,Population,25625000,2280.8,5
+Pertussis,1985,2433,9.41,,,Population,25855472.901169,2192.8,5
+Pertussis,1986,2557,9.8,,,Population,26091836.7346939,2177.8,5
+Pertussis,1987,1483,5.61,,,Population,26434937.6114082,2011.6,5
+Pertussis,1988,1301,4.86,,,Population,26769547.3251029,1825.4,5
+Pertussis,1989,3943,14.46,,,Population,27268326.417704,2343.4,5
+Pertussis,1990,8330,30.08,,,Population,27692819.1489362,3522.8,5
+Pertussis,1991,2534,9.04,,,Population,28030973.4513274,3518.2,5
+Pertussis,1992,3763,13.26,,,Population,28378582.2021116,3974.2,5
+Pertussis,1993,7537,26.28,,,Population,28679604.261796,5221.4,5
+Pertussis,1994,10116,34.88,,,Population,29002293.5779817,6456,5
+Pertussis,1995,9308,31.77,,,Population,29298079.949638,6651.6,5
+Pertussis,1996,5230,17.66,,,Population,29614949.0373726,7190.8,5
+Pertussis,1997,4281,14.31,,,Population,29916142.557652,7294.4,5
+Pertussis,1998,8896,29.5,,,Population,30155932.2033898,7566.2,5
+Pertussis,1999,5862,19.28,,,Population,30404564.3153527,6715.4,5
+Pertussis,2000,4748,15.47,,,Population,30691661.2798966,5803.4,5
+Pertussis,2001,2945,9.49,,,Population,31032665.9641728,5346.4,5
+Pertussis,2002,3199,10.2,,,Population,31362745.0980392,5130,5
+Pertussis,2003,3239,10.24,,,Population,31630859.375,3998.6,5
+Pertussis,2004,3104,9.72,,,Population,31934156.3786008,3447,5
+Pertussis,2005,2492,7.73,,,Population,32238033.6351876,2995.8,5
+Pertussis,2006,2346,7.2,,,Population,32583333.3333333,2876,5
+Pertussis,2007,1493,4.54,,,Population,32885462.5550661,2534.8,5
+Pertussis,2008,1967,5.92,,,Population,33226351.3513514,2280.4,5
+Pertussis,2009,1628,4.84,,,Population,33636363.6363636,1985.2,5
+Pertussis,2010,750,2.21,,,Population,33936651.5837104,1636.8,5
+Pertussis,2011,694,2.02,,,Population,34356435.6435644,1306.4,5
+Pertussis,2012,4652,13.39,,,Population,34742345.0336072,1938.2,5
+Pertussis,2013,1277,3.63,,,Population,35179063.3608815,1800.2,5
+Pertussis,2014,1526,4.29,,,Population,35571095.5710956,1779.8,5
+Pertussis,2015,3514,9.81,,,Population,35820591.2334353,2332.6,5
+Pertussis,2016,3936,10.85,,,Population,36276497.6958525,2981,5
+"Pneumococcal Disease, Invasive",1924,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1925,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1926,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1927,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1928,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1929,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1930,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1931,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1932,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1933,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1934,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1935,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1936,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1937,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1938,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1939,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1940,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1941,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1942,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1943,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1944,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1945,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1946,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1947,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1948,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1949,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1950,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1951,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1952,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1953,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1954,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1955,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1956,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1957,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1958,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1959,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1960,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1961,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1962,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1963,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1964,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1965,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1966,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1967,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1968,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1969,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1970,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1971,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1972,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1973,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1974,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1975,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1976,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1977,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1978,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1979,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1980,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1981,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1982,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1983,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1984,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1985,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1986,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1987,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1988,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1989,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1990,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1991,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1992,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1993,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1994,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1995,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1996,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1997,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1998,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",1999,,,N/A,N/A,Population,,,0
+"Pneumococcal Disease, Invasive",2000,1357,7.14,,,Population,19005602.2408964,1357,1
+"Pneumococcal Disease, Invasive",2001,1733,5.59,,,Population,31001788.9087657,1545,2
+"Pneumococcal Disease, Invasive",2002,2261,7.21,,,Population,31359223.3009709,1783.66666666667,3
+"Pneumococcal Disease, Invasive",2003,2725,8.61,,,Population,31649245.0638792,2019,4
+"Pneumococcal Disease, Invasive",2004,2914,9.12,,,Population,31951754.3859649,2198,5
+"Pneumococcal Disease, Invasive",2005,2857,8.86,,,Population,32246049.6613996,2498,5
+"Pneumococcal Disease, Invasive",2006,2883,8.85,,,Population,32576271.1864407,2728,5
+"Pneumococcal Disease, Invasive",2007,3247,9.87,,,Population,32897669.7061803,2925.2,5
+"Pneumococcal Disease, Invasive",2008,3193,9.6,,,Population,33260416.6666667,3018.8,5
+"Pneumococcal Disease, Invasive",2009,3291,9.79,,,Population,33615934.6271706,3094.2,5
+"Pneumococcal Disease, Invasive",2010,3344,9.83,,,Population,34018311.2919634,3191.6,5
+"Pneumococcal Disease, Invasive",2011,3307,9.63,,,Population,34340602.2845275,3276.4,5
+"Pneumococcal Disease, Invasive",2012,3419,9.84,,,Population,34745934.9593496,3310.8,5
+"Pneumococcal Disease, Invasive",2013,3185,9.06,,,Population,35154525.3863135,3309.2,5
+"Pneumococcal Disease, Invasive",2014,3177,8.94,,,Population,35536912.7516779,3286.4,5
+"Pneumococcal Disease, Invasive",2015,3212,8.96,,,Population,35848214.2857143,3260,5
+"Pneumococcal Disease, Invasive",2016,3290,9.07,,,Population,36273428.8864388,3256.6,5
+Poliomyelitis,1924,158,2.64,,,Population,5984848.48484848,158,1
+Poliomyelitis,1925,159,1.85,,,Population,8594594.59459459,158.5,2
+Poliomyelitis,1926,113,1.21,,,Population,9338842.97520661,143.333333333333,3
+Poliomyelitis,1927,609,6.39,,,Population,9530516.43192488,259.75,4
+Poliomyelitis,1928,787,8.09,,,Population,9728059.33250927,365.2,5
+Poliomyelitis,1929,770,7.69,,,Population,10013003.9011704,487.6,5
+Poliomyelitis,1930,1027,10.07,,,Population,10198609.7318769,661.2,5
+Poliomyelitis,1931,1342,12.95,,,Population,10362934.3629344,907,5
+Poliomyelitis,1932,956,9.11,,,Population,10493962.6783754,976.4,5
+Poliomyelitis,1933,255,2.4,,,Population,10625000,870,5
+Poliomyelitis,1934,520,4.85,,,Population,10721649.4845361,820,5
+Poliomyelitis,1935,363,3.35,,,Population,10835820.8955224,687.2,5
+Poliomyelitis,1936,978,8.94,,,Population,10939597.3154362,614.4,5
+Poliomyelitis,1937,3905,35.41,,,Population,11027958.2038972,1204.2,5
+Poliomyelitis,1938,577,5.18,,,Population,11138996.1389961,1268.6,5
+Poliomyelitis,1939,359,3.19,,,Population,11253918.4952978,1236.4,5
+Poliomyelitis,1940,192,1.69,,,Population,11360946.7455621,1202.2,5
+Poliomyelitis,1941,1881,16.37,,,Population,11490531.4599878,1382.8,5
+Poliomyelitis,1942,687,5.9,,,Population,11644067.7966102,739.2,5
+Poliomyelitis,1943,327,2.78,,,Population,11762589.9280576,689.2,5
+Poliomyelitis,1944,722,6.05,,,Population,11933884.2975207,761.8,5
+Poliomyelitis,1945,384,3.19,,,Population,12037617.5548589,800.2,5
+Poliomyelitis,1946,2527,20.6,,,Population,12266990.2912621,929.4,5
+Poliomyelitis,1947,2291,18.29,,,Population,12525970.4756698,1250.2,5
+Poliomyelitis,1948,1168,9.13,,,Population,12792990.1423877,1418.4,5
+Poliomyelitis,1949,2458,18.31,,,Population,13424358.2741671,1765.6,5
+Poliomyelitis,1950,911,6.66,,,Population,13678678.6786787,1871,5
+Poliomyelitis,1951,2568,18.36,,,Population,13986928.1045752,1879.2,5
+Poliomyelitis,1952,2334,16.17,,,Population,14434137.2912801,1887.8,5
+Poliomyelitis,1953,5384,36.33,,,Population,14819708.2301129,2731,5
+Poliomyelitis,1954,1526,10,,,Population,15260000,2544.6,5
+Poliomyelitis,1955,584,3.73,,,Population,15656836.461126,2479.2,5
+Poliomyelitis,1956,404,2.52,,,Population,16031746.031746,2046.4,5
+Poliomyelitis,1957,185,1.12,,,Population,16517857.1428571,1616.6,5
+Poliomyelitis,1958,249,1.46,,,Population,17054794.5205479,589.6,5
+Poliomyelitis,1959,1887,10.79,,,Population,17488415.1992586,661.8,5
+Poliomyelitis,1960,909,5.09,,,Population,17858546.1689587,726.8,5
+Poliomyelitis,1961,188,1.03,,,Population,18252427.184466,683.6,5
+Poliomyelitis,1962,88,0.47,,,Population,18723404.2553191,664.2,5
+Poliomyelitis,1963,122,0.64,,,Population,19062500,638.8,5
+Poliomyelitis,1964,19,0.1,,,Population,19000000,265.2,5
+Poliomyelitis,1965,3,0.02,,,Population,15000000,84,5
+Poliomyelitis,1966,3,0.01,,,Population,30000000,47,5
+Poliomyelitis,1967,2,0.01,,,Population,20000000,29.8,5
+Poliomyelitis,1968,0,0,,,Population,,5.4,5
+Poliomyelitis,1969,2,0.01,,,Population,20000000,2,5
+Poliomyelitis,1970,2,0.01,,,Population,20000000,1.8,5
+Poliomyelitis,1971,6,0.03,,,Population,20000000,2.4,5
+Poliomyelitis,1972,2,0.01,,,Population,20000000,2.4,5
+Poliomyelitis,1973,4,0.02,,,Population,20000000,3.2,5
+Poliomyelitis,1974,3,0.01,,,Population,30000000,3.4,5
+Poliomyelitis,1975,2,0.01,,,Population,20000000,3.4,5
+Poliomyelitis,1976,0,0,,,Population,,2.2,5
+Poliomyelitis,1977,2,0.01,,,Population,20000000,2.2,5
+Poliomyelitis,1978,6,0.03,,,Population,20000000,2.6,5
+Poliomyelitis,1979,3,0.01,,,Population,30000000,2.6,5
+Poliomyelitis,1980,0,0,,,Population,,2.2,5
+Poliomyelitis,1981,0,0,,,Population,,2.2,5
+Poliomyelitis,1982,0,0,,,Population,,1.8,5
+Poliomyelitis,1983,0,0,,,Population,,0.6,5
+Poliomyelitis,1984,1,0.004,,,Population,25000000,0.2,5
+Poliomyelitis,1985,1,0.004,,,Population,25000000,0.4,5
+Poliomyelitis,1986,0,0,,,Population,,0.4,5
+Poliomyelitis,1987,1,0.004,,,Population,25000000,0.6,5
+Poliomyelitis,1988,3,0.01,,,Population,30000000,1.2,5
+Poliomyelitis,1989,3,0.01,,,Population,30000000,1.6,5
+Poliomyelitis,1990,0,0,,,Population,,1.4,5
+Poliomyelitis,1991,0,0,,,Population,,1.4,5
+Poliomyelitis,1992,1,0.004,,,Population,25000000,1.4,5
+Poliomyelitis,1993,0,0,,,Population,,0.8,5
+Poliomyelitis,1994,0,0,,,Population,,0.2,5
+Poliomyelitis,1995,1,0.003,,,Population,33333333.3333333,0.4,5
+Poliomyelitis,1996,0,0,,,Population,,0.4,5
+Poliomyelitis,1997,0,0,,,Population,,0.2,5
+Poliomyelitis,1998,0,0,,,Population,,0.2,5
+Poliomyelitis,1999,0,0,,,Population,,0.2,5
+Poliomyelitis,2000,0,0,,,Population,,0,5
+Poliomyelitis,2001,0,0,,,Population,,0,5
+Poliomyelitis,2002,0,0,,,Population,,0,5
+Poliomyelitis,2003,0,0,,,Population,,0,5
+Poliomyelitis,2004,0,0,,,Population,,0,5
+Poliomyelitis,2005,0,0,,,Population,,0,5
+Poliomyelitis,2006,0,0,,,Population,,0,5
+Poliomyelitis,2007,0,0,,,Population,,0,5
+Poliomyelitis,2008,0,0,,,Population,,0,5
+Poliomyelitis,2009,0,0,,,Population,,0,5
+Poliomyelitis,2010,0,0,,,Population,,0,5
+Poliomyelitis,2011,0,0,,,Population,,0,5
+Poliomyelitis,2012,0,0,,,Population,,0,5
+Poliomyelitis,2013,0,0,,,Population,,0,5
+Poliomyelitis,2014,0,0,,,Population,,0,5
+Poliomyelitis,2015,0,0,,,Population,,0,5
+Poliomyelitis,2016,0,0,,,Population,,0,5
+Rubella,1924,897,16.21,,,Population,5533621.22146823,897,1
+Rubella,1925,1043,18.55,,,Population,5622641.50943396,970,2
+Rubella,1926,4990,87.34,,,Population,5713304.3279139,2310,3
+Rubella,1927,5492,94.19,,,Population,5830767.59740949,3105.5,4
+Rubella,1928,765,8.82,,,Population,8673469.3877551,2637.4,5
+Rubella,1929,932,10.53,,,Population,8850902.18423552,2644.4,5
+Rubella,1930,4489,49.81,,,Population,9012246.53683999,3333.6,5
+Rubella,1931,1384,14.03,,,Population,9864575.90876693,2612.4,5
+Rubella,1932,1224,11.76,,,Population,10408163.2653061,1758.8,5
+Rubella,1933,840,8.31,,,Population,10108303.2490975,1773.8,5
+Rubella,1934,1395,13.66,,,Population,10212298.682284,1866.4,5
+Rubella,1935,25029,242.79,,,Population,10308908.9336464,5974.4,5
+Rubella,1936,69401,660.9,,,Population,10500983.5073385,19577.8,5
+Rubella,1937,3377,31.88,,,Population,10592848.1806775,20008.4,5
+Rubella,1938,1618,15.13,,,Population,10693985.4593523,20164,5
+Rubella,1939,1799,16.65,,,Population,10804804.8048048,20244.8,5
+Rubella,1940,4621,42.35,,,Population,10911452.1841795,16163.2,5
+Rubella,1941,56777,514.64,,,Population,11032372.1436344,13638.4,5
+Rubella,1942,4511,38.76,,,Population,11638286.8937049,13865.2,5
+Rubella,1943,4531,40.04,,,Population,11316183.8161838,14447.8,5
+Rubella,1944,7698,64.53,,,Population,11929335.1929335,15627.6,5
+Rubella,1945,3298,28.46,,,Population,11588193.9564301,15363,5
+Rubella,1946,2844,24.12,,,Population,11791044.7761194,4576.4,5
+Rubella,1947,3090,25.67,,,Population,12037397.7405532,4292.2,5
+Rubella,1948,3185,25.89,,,Population,12302047.1224411,4023,5
+Rubella,1949,11521,89.21,,,Population,12914471.4718081,4787.6,5
+Rubella,1950,37917,277.01,,,Population,13687953.5034836,11711.4,5
+Rubella,1951,12624,93.73,,,Population,13468473.2742985,13667.4,5
+Rubella,1952,10116,70.08,,,Population,14434931.5068493,15072.6,5
+Rubella,1953,9745,65.76,,,Population,14819038.9294404,16384.6,5
+Rubella,1954,4468,29.47,,,Population,15161180.8618935,14974,5
+Rubella,1955,20409,131.09,,,Population,15568693.2641697,11472.4,5
+Rubella,1956,51036,331.24,,,Population,15407559.4734935,19154.8,5
+Rubella,1957,16652,110.64,,,Population,15050614.6059291,20462,5
+Rubella,1958,7431,50.29,,,Population,14776297.474647,19999.2,5
+Rubella,1959,,,N/A,N/A,Population,,23882,4
+Rubella,1960,,,N/A,N/A,Population,,25039.6666666667,3
+Rubella,1961,,,N/A,N/A,Population,,12041.5,2
+Rubella,1962,,,N/A,N/A,Population,,7431,1
+Rubella,1963,,,N/A,N/A,Population,,,0
+Rubella,1964,,,N/A,N/A,Population,,,0
+Rubella,1965,,,N/A,N/A,Population,,,0
+Rubella,1966,,,N/A,N/A,Population,,,0
+Rubella,1967,,,N/A,N/A,Population,,,0
+Rubella,1968,,,N/A,N/A,Population,,,0
+Rubella,1969,8934,47.45,,,Population,18828240.2528978,8934,1
+Rubella,1970,12710,66.69,,,Population,19058329.5846454,10822,2
+Rubella,1971,12567,57.52,,,Population,21848052.8511822,11403.6666666667,3
+Rubella,1972,2808,12.7,,,Population,22110236.2204724,9254.75,4
+Rubella,1973,3189,14.25,,,Population,22378947.3684211,8041.6,5
+Rubella,1974,7732,34.07,,,Population,22694452.5975932,7801.2,5
+Rubella,1975,12032,52.25,,,Population,23027751.1961722,7665.6,5
+Rubella,1976,4167,17.86,,,Population,23331466.9652856,5985.6,5
+Rubella,1977,2159,9.15,,,Population,23595628.4153005,5855.8,5
+Rubella,1978,3270,13.72,,,Population,23833819.2419825,5872,5
+Rubella,1979,8201,33.89,,,Population,24198878.7252877,5965.8,5
+Rubella,1980,3138,12.8,,,Population,24515625,4187,5
+Rubella,1981,1719,6.93,,,Population,24805194.8051948,3697.4,5
+Rubella,1982,2973,11.84,,,Population,25109797.2972973,3860.2,5
+Rubella,1983,7420,29.25,,,Population,25367521.3675214,4690.2,5
+Rubella,1984,1831,7.15,,,Population,25608391.6083916,3416.2,5
+Rubella,1985,2989,11.57,,,Population,25834053.5868626,3386.4,5
+Rubella,1986,3570,13.68,,,Population,26096491.2280702,3756.6,5
+Rubella,1987,1634,6.18,,,Population,26440129.4498382,3488.8,5
+Rubella,1988,801,2.99,,,Population,26789297.6588629,2165,5
+Rubella,1989,2440,8.95,,,Population,27262569.8324022,2286.8,5
+Rubella,1990,506,1.83,,,Population,27650273.2240437,1790.2,5
+Rubella,1991,765,2.73,,,Population,28021978.021978,1229.2,5
+Rubella,1992,2201,7.76,,,Population,28363402.0618557,1342.6,5
+Rubella,1993,1018,3.55,,,Population,28676056.3380282,1386,5
+Rubella,1994,241,0.83,,,Population,29036144.5783133,946.2,5
+Rubella,1995,287,0.98,,,Population,29285714.2857143,902.4,5
+Rubella,1996,272,0.92,,,Population,29565217.3913043,803.8,5
+Rubella,1997,4003,13.39,,,Population,29895444.3614638,1164.2,5
+Rubella,1998,63,0.21,,,Population,30000000,973.2,5
+Rubella,1999,24,0.08,,,Population,30000000,929.8,5
+Rubella,2000,29,0.09,,,Population,32222222.2222222,878.2,5
+Rubella,2001,27,0.09,,,Population,30000000,829.2,5
+Rubella,2002,15,0.05,,,Population,30000000,31.6,5
+Rubella,2003,14,0.04,,,Population,35000000,21.8,5
+Rubella,2004,9,0.03,,,Population,30000000,18.8,5
+Rubella,2005,319,0.99,,,Population,32222222.2222222,76.8,5
+Rubella,2006,9,0.03,,,Population,30000000,73.2,5
+Rubella,2007,8,0.02,,,Population,40000000,71.8,5
+Rubella,2008,5,0.02,,,Population,25000000,70,5
+Rubella,2009,7,0.02,,,Population,35000000,69.6,5
+Rubella,2010,13,0.04,,,Population,32500000,8.4,5
+Rubella,2011,2,0.01,,,Population,20000000,7,5
+Rubella,2012,2,0.01,,,Population,20000000,5.8,5
+Rubella,2013,2,0.01,,,Population,20000000,5.2,5
+Rubella,2014,1,0.003,,,Population,33333333.3333333,4,5
+Rubella,2015,0,0,,,Population,,1.4,5
+Rubella,2016,1,0.003,,,Population,33333333.3333333,1.2,5
+Tetanus,1924,,,N/A,N/A,Population,,,0
+Tetanus,1925,,,N/A,N/A,Population,,,0
+Tetanus,1926,,,N/A,N/A,Population,,,0
+Tetanus,1927,,,N/A,N/A,Population,,,0
+Tetanus,1928,,,N/A,N/A,Population,,,0
+Tetanus,1929,,,N/A,N/A,Population,,,0
+Tetanus,1930,,,N/A,N/A,Population,,,0
+Tetanus,1931,,,N/A,N/A,Population,,,0
+Tetanus,1932,,,N/A,N/A,Population,,,0
+Tetanus,1933,,,N/A,N/A,Population,,,0
+Tetanus,1934,,,N/A,N/A,Population,,,0
+Tetanus,1935,,,N/A,N/A,Population,,,0
+Tetanus,1936,,,N/A,N/A,Population,,,0
+Tetanus,1937,,,N/A,N/A,Population,,,0
+Tetanus,1938,,,N/A,N/A,Population,,,0
+Tetanus,1939,,,N/A,N/A,Population,,,0
+Tetanus,1940,,,N/A,N/A,Population,,,0
+Tetanus,1941,,,N/A,N/A,Population,,,0
+Tetanus,1942,,,N/A,N/A,Population,,,0
+Tetanus,1943,,,N/A,N/A,Population,,,0
+Tetanus,1944,,,N/A,N/A,Population,,,0
+Tetanus,1945,,,N/A,N/A,Population,,,0
+Tetanus,1946,,,N/A,N/A,Population,,,0
+Tetanus,1947,,,N/A,N/A,Population,,,0
+Tetanus,1948,,,N/A,N/A,Population,,,0
+Tetanus,1949,,,N/A,N/A,Population,,,0
+Tetanus,1950,,,N/A,N/A,Population,,,0
+Tetanus,1951,,,N/A,N/A,Population,,,0
+Tetanus,1952,,,N/A,N/A,Population,,,0
+Tetanus,1953,,,N/A,N/A,Population,,,0
+Tetanus,1954,,,N/A,N/A,Population,,,0
+Tetanus,1955,,,N/A,N/A,Population,,,0
+Tetanus,1956,,,N/A,N/A,Population,,,0
+Tetanus,1957,9,0.06,,,Population,15000000,9,1
+Tetanus,1958,10,0.06,,,Population,16666666.6666667,9.5,2
+Tetanus,1959,10,0.06,,,Population,16666666.6666667,9.66666666666667,3
+Tetanus,1960,12,0.07,,,Population,17142857.1428571,10.25,4
+Tetanus,1961,19,0.1,,,Population,19000000,12,5
+Tetanus,1962,9,0.05,,,Population,18000000,12,5
+Tetanus,1963,11,0.06,,,Population,18333333.3333333,12.2,5
+Tetanus,1964,15,0.08,,,Population,18750000,13.2,5
+Tetanus,1965,9,0.05,,,Population,18000000,12.6,5
+Tetanus,1966,5,0.03,,,Population,16666666.6666667,9.8,5
+Tetanus,1967,12,0.06,,,Population,20000000,10.4,5
+Tetanus,1968,9,0.04,,,Population,22500000,10,5
+Tetanus,1969,7,0.03,,,Population,23333333.3333333,8.4,5
+Tetanus,1970,11,0.05,,,Population,22000000,8.8,5
+Tetanus,1971,6,0.03,,,Population,20000000,9,5
+Tetanus,1972,3,0.01,,,Population,30000000,7.2,5
+Tetanus,1973,3,0.01,,,Population,30000000,6,5
+Tetanus,1974,8,0.04,,,Population,20000000,6.2,5
+Tetanus,1975,1,0.004,,,Population,25000000,4.2,5
+Tetanus,1976,7,0.03,,,Population,23333333.3333333,4.4,5
+Tetanus,1977,9,0.04,,,Population,22500000,5.6,5
+Tetanus,1978,5,0.02,,,Population,25000000,6,5
+Tetanus,1979,0,0,,,Population,,4.4,5
+Tetanus,1980,0,0,,,Population,,4.2,5
+Tetanus,1981,0,0,,,Population,,2.8,5
+Tetanus,1982,0,0,,,Population,,1,5
+Tetanus,1983,6,0.02,,,Population,30000000,1.2,5
+Tetanus,1984,2,0.01,,,Population,20000000,1.6,5
+Tetanus,1985,9,0.03,,,Population,30000000,3.4,5
+Tetanus,1986,4,0.02,,,Population,20000000,4.2,5
+Tetanus,1987,7,0.03,,,Population,23333333.3333333,5.6,5
+Tetanus,1988,3,0.01,,,Population,30000000,5,5
+Tetanus,1989,4,0.01,,,Population,40000000,5.4,5
+Tetanus,1990,6,0.02,,,Population,30000000,4.8,5
+Tetanus,1991,4,0.01,,,Population,40000000,4.8,5
+Tetanus,1992,4,0.01,,,Population,40000000,4.2,5
+Tetanus,1993,10,0.03,,,Population,33333333.3333333,5.6,5
+Tetanus,1994,4,0.01,,,Population,40000000,5.6,5
+Tetanus,1995,7,0.02,,,Population,35000000,5.8,5
+Tetanus,1996,3,0.01,,,Population,30000000,5.6,5
+Tetanus,1997,4,0.01,,,Population,40000000,5.6,5
+Tetanus,1998,2,0.01,,,Population,20000000,4,5
+Tetanus,1999,6,0.02,,,Population,30000000,4.4,5
+Tetanus,2000,4,0.01,,,Population,40000000,3.8,5
+Tetanus,2001,8,0.03,,,Population,26666666.6666667,4.8,5
+Tetanus,2002,1,0.003,,,Population,33333333.3333333,4.2,5
+Tetanus,2003,1,0.003,,,Population,33333333.3333333,4,5
+Tetanus,2004,3,0.01,,,Population,30000000,3.4,5
+Tetanus,2005,4,0.01,,,Population,40000000,3.4,5
+Tetanus,2006,2,0.01,,,Population,20000000,2.2,5
+Tetanus,2007,6,0.02,,,Population,30000000,3.2,5
+Tetanus,2008,2,0.01,,,Population,20000000,3.4,5
+Tetanus,2009,2,0.01,,,Population,20000000,3.2,5
+Tetanus,2010,4,0.01,,,Population,40000000,3.2,5
+Tetanus,2011,2,0.01,,,Population,20000000,3.2,5
+Tetanus,2012,4,0.01,,,Population,40000000,2.8,5
+Tetanus,2013,2,0.01,,,Population,20000000,2.8,5
+Tetanus,2014,6,0.02,,,Population,30000000,3.6,5
+Tetanus,2015,4,0.01,,,Population,40000000,3.6,5
+Tetanus,2016,5,0.01,,,Population,50000000,4.2,5

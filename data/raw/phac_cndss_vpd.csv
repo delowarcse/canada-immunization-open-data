@@ -1,0 +1,1303 @@
+disease,year,number-of-reported-cases,rate-per-100000-population
+Chickenpox,1924,11000,121.61
+Chickenpox,1925,9888,107.53
+Chickenpox,1926,13042,139.46
+Chickenpox,1927,13689,143.54
+Chickenpox,1928,16094,165.34
+Chickenpox,1929,17944,180.74
+Chickenpox,1930,20356,199.67
+Chickenpox,1931,19255,185.8
+Chickenpox,1932,17891,170.46
+Chickenpox,1933,23343,219.82
+Chickenpox,1934,23462,218.72
+Chickenpox,1935,27634,255.19
+Chickenpox,1936,25436,232.63
+Chickenpox,1937,24278,220.13
+Chickenpox,1938,26978,242.26
+Chickenpox,1939,25325,225.11
+Chickenpox,1940,32758,288.26
+Chickenpox,1941,27867,242.54
+Chickenpox,1942,30914,265.65
+Chickenpox,1943,30453,258.56
+Chickenpox,1944,35496,297.56
+Chickenpox,1945,31647,262.52
+Chickenpox,1946,29107,237.26
+Chickenpox,1947,32437,258.94
+Chickenpox,1948,41764,326.31
+Chickenpox,1949,45286,337.38
+Chickenpox,1950,35602,260.1
+Chickenpox,1951,46637,333.5
+Chickenpox,1952,45887,317.91
+Chickenpox,1953,47458,320.23
+Chickenpox,1954,37745,247.35
+Chickenpox,1955,33599,214.43
+Chickenpox,1956,36499,253.75
+Chickenpox,1957,32128,238.66
+Chickenpox,1958,28793,207.94
+Chickenpox,1959,N/A,N/A
+Chickenpox,1960,N/A,N/A
+Chickenpox,1961,N/A,N/A
+Chickenpox,1962,N/A,N/A
+Chickenpox,1963,N/A,N/A
+Chickenpox,1964,N/A,N/A
+Chickenpox,1965,N/A,N/A
+Chickenpox,1966,N/A,N/A
+Chickenpox,1967,N/A,N/A
+Chickenpox,1968,N/A,N/A
+Chickenpox,1969,N/A,N/A
+Chickenpox,1970,N/A,N/A
+Chickenpox,1971,N/A,N/A
+Chickenpox,1972,N/A,N/A
+Chickenpox,1973,N/A,N/A
+Chickenpox,1974,N/A,N/A
+Chickenpox,1975,N/A,N/A
+Chickenpox,1976,N/A,N/A
+Chickenpox,1977,N/A,N/A
+Chickenpox,1978,N/A,N/A
+Chickenpox,1979,N/A,N/A
+Chickenpox,1980,N/A,N/A
+Chickenpox,1981,N/A,N/A
+Chickenpox,1982,N/A,N/A
+Chickenpox,1983,N/A,N/A
+Chickenpox,1984,N/A,N/A
+Chickenpox,1985,N/A,N/A
+Chickenpox,1986,51834,198.6
+Chickenpox,1987,72343,273.54
+Chickenpox,1988,53789,285.31
+Chickenpox,1989,55740,289.59
+Chickenpox,1990,19058,97.29
+Chickenpox,1991,12773,135.46
+Chickenpox,1992,20001,208.86
+Chickenpox,1993,49779,295.55
+Chickenpox,1994,40416,237.62
+Chickenpox,1995,41087,239.2
+Chickenpox,1996,20077,122.9
+Chickenpox,1997,28866,174.64
+Chickenpox,1998,32024,190.54
+Chickenpox,1999,24509,144.25
+Chickenpox,2000,34866,202.61
+Chickenpox,2001,17515,106.39
+Chickenpox,2002,19761,118.13
+Chickenpox,2003,17572,103.76
+Chickenpox,2004,1734,10.12
+Chickenpox,2005,1750,10.08
+Chickenpox,2006,1041,5.92
+Chickenpox,2007,870,4.89
+Chickenpox,2008,1138,6.33
+Chickenpox,2009,933,18.08
+Chickenpox,2010,1511,28.91
+Chickenpox,2011,681,3.67
+Chickenpox,2012,355,1.89
+Chickenpox,2013,456,2.39
+Chickenpox,2014,719,3.72
+Chickenpox,2015,694,3.66
+Chickenpox,2016,574,2.98
+Diphtheria,1924,9057,100.13
+Diphtheria,1925,7244,78.77
+Diphtheria,1926,7175,76.72
+Diphtheria,1927,8501,89.14
+Diphtheria,1928,8781,90.21
+Diphtheria,1929,9010,89.96
+Diphtheria,1930,8036,78.82
+Diphtheria,1931,5914,57.07
+Diphtheria,1932,3912,37.27
+Diphtheria,1933,2377,22.38
+Diphtheria,1934,2267,21.13
+Diphtheria,1935,1999,18.46
+Diphtheria,1936,2031,18.58
+Diphtheria,1937,2945,26.7
+Diphtheria,1938,3676,33.01
+Diphtheria,1939,2897,25.75
+Diphtheria,1940,2335,20.55
+Diphtheria,1941,2866,24.94
+Diphtheria,1942,2955,25.39
+Diphtheria,1943,2804,23.81
+Diphtheria,1944,3223,27.02
+Diphtheria,1945,2786,23.11
+Diphtheria,1946,2535,20.66
+Diphtheria,1947,1550,12.37
+Diphtheria,1948,898,7.02
+Diphtheria,1949,806,6
+Diphtheria,1950,421,3.08
+Diphtheria,1951,253,1.81
+Diphtheria,1952,190,1.32
+Diphtheria,1953,132,0.89
+Diphtheria,1954,208,1.36
+Diphtheria,1955,139,0.89
+Diphtheria,1956,135,0.84
+Diphtheria,1957,142,0.86
+Diphtheria,1958,66,0.39
+Diphtheria,1959,38,0.22
+Diphtheria,1960,55,0.31
+Diphtheria,1961,91,0.5
+Diphtheria,1962,71,0.38
+Diphtheria,1963,75,0.4
+Diphtheria,1964,23,0.12
+Diphtheria,1965,51,0.26
+Diphtheria,1966,38,0.19
+Diphtheria,1967,41,0.2
+Diphtheria,1968,61,0.29
+Diphtheria,1969,48,0.23
+Diphtheria,1970,47,0.22
+Diphtheria,1971,75,0.34
+Diphtheria,1972,68,0.31
+Diphtheria,1973,169,0.75
+Diphtheria,1974,173,0.76
+Diphtheria,1975,103,0.45
+Diphtheria,1976,109,0.46
+Diphtheria,1977,124,0.52
+Diphtheria,1978,119,0.5
+Diphtheria,1979,84,0.35
+Diphtheria,1980,55,0.22
+Diphtheria,1981,7,0.03
+Diphtheria,1982,11,0.04
+Diphtheria,1983,11,0.04
+Diphtheria,1984,8,0.03
+Diphtheria,1985,9,0.03
+Diphtheria,1986,6,0.02
+Diphtheria,1987,4,0.02
+Diphtheria,1988,4,0.01
+Diphtheria,1989,9,0.03
+Diphtheria,1990,7,0.03
+Diphtheria,1991,5,0.02
+Diphtheria,1992,1,0.004
+Diphtheria,1993,1,0.003
+Diphtheria,1994,3,0.01
+Diphtheria,1995,2,0.01
+Diphtheria,1996,0,0
+Diphtheria,1997,1,0.003
+Diphtheria,1998,0,0
+Diphtheria,1999,1,0.003
+Diphtheria,2000,0,0
+Diphtheria,2001,0,0
+Diphtheria,2002,1,0.003
+Diphtheria,2003,1,0.003
+Diphtheria,2004,0,0
+Diphtheria,2005,0,0
+Diphtheria,2006,0,0
+Diphtheria,2007,3,0.01
+Diphtheria,2008,2,0.01
+Diphtheria,2009,2,0.01
+Diphtheria,2010,1,0.003
+Diphtheria,2011,1,0.003
+Diphtheria,2012,0,0
+Diphtheria,2013,0,0
+Diphtheria,2014,1,0.003
+Diphtheria,2015,2,0.01
+Diphtheria,2016,1,0.003
+Hepatitis B,1924,N/A,N/A
+Hepatitis B,1925,N/A,N/A
+Hepatitis B,1926,N/A,N/A
+Hepatitis B,1927,N/A,N/A
+Hepatitis B,1928,N/A,N/A
+Hepatitis B,1929,N/A,N/A
+Hepatitis B,1930,N/A,N/A
+Hepatitis B,1931,N/A,N/A
+Hepatitis B,1932,N/A,N/A
+Hepatitis B,1933,N/A,N/A
+Hepatitis B,1934,N/A,N/A
+Hepatitis B,1935,N/A,N/A
+Hepatitis B,1936,N/A,N/A
+Hepatitis B,1937,N/A,N/A
+Hepatitis B,1938,N/A,N/A
+Hepatitis B,1939,N/A,N/A
+Hepatitis B,1940,N/A,N/A
+Hepatitis B,1941,N/A,N/A
+Hepatitis B,1942,N/A,N/A
+Hepatitis B,1943,N/A,N/A
+Hepatitis B,1944,N/A,N/A
+Hepatitis B,1945,N/A,N/A
+Hepatitis B,1946,N/A,N/A
+Hepatitis B,1947,N/A,N/A
+Hepatitis B,1948,N/A,N/A
+Hepatitis B,1949,N/A,N/A
+Hepatitis B,1950,N/A,N/A
+Hepatitis B,1951,N/A,N/A
+Hepatitis B,1952,N/A,N/A
+Hepatitis B,1953,N/A,N/A
+Hepatitis B,1954,N/A,N/A
+Hepatitis B,1955,N/A,N/A
+Hepatitis B,1956,N/A,N/A
+Hepatitis B,1957,N/A,N/A
+Hepatitis B,1958,N/A,N/A
+Hepatitis B,1959,N/A,N/A
+Hepatitis B,1960,N/A,N/A
+Hepatitis B,1961,N/A,N/A
+Hepatitis B,1962,N/A,N/A
+Hepatitis B,1963,N/A,N/A
+Hepatitis B,1964,N/A,N/A
+Hepatitis B,1965,N/A,N/A
+Hepatitis B,1966,N/A,N/A
+Hepatitis B,1967,N/A,N/A
+Hepatitis B,1968,N/A,N/A
+Hepatitis B,1969,4,0.03
+Hepatitis B,1970,14,0.1
+Hepatitis B,1971,102,0.47
+Hepatitis B,1972,468,2.12
+Hepatitis B,1973,481,2.15
+Hepatitis B,1974,333,1.47
+Hepatitis B,1975,477,2.07
+Hepatitis B,1976,615,2.64
+Hepatitis B,1977,636,2.69
+Hepatitis B,1978,816,3.42
+Hepatitis B,1979,1023,4.23
+Hepatitis B,1980,1164,4.75
+Hepatitis B,1981,1067,4.3
+Hepatitis B,1982,1304,5.19
+Hepatitis B,1983,1859,7.33
+Hepatitis B,1984,1818,7.1
+Hepatitis B,1985,2332,9.02
+Hepatitis B,1986,2498,9.57
+Hepatitis B,1987,3097,11.71
+Hepatitis B,1988,3373,12.59
+Hepatitis B,1989,5988,21.95
+Hepatitis B,1990,2916,10.53
+Hepatitis B,1991,2191,7.81
+Hepatitis B,1992,1953,6.88
+Hepatitis B,1993,1732,6.04
+Hepatitis B,1994,1672,5.77
+Hepatitis B,1995,1400,4.78
+Hepatitis B,1996,1222,4.13
+Hepatitis B,1997,1018,3.4
+Hepatitis B,1998,938,3.11
+Hepatitis B,1999,801,2.63
+Hepatitis B,2000,740,2.41
+Hepatitis B,2001,595,1.92
+Hepatitis B,2002,577,1.84
+Hepatitis B,2003,587,1.86
+Hepatitis B,2004,923,2.89
+Hepatitis B,2005,1449,4.49
+Hepatitis B,2006,1555,4.77
+Hepatitis B,2007,2960,9
+Hepatitis B,2008,3480,10.47
+Hepatitis B,2009,3477,10.34
+Hepatitis B,2010,3313,9.74
+Hepatitis B,2011,5567,16.21
+Hepatitis B,2012,5658,16.28
+Hepatitis B,2013,5696,16.2
+Hepatitis B,2014,5198,14.63
+Hepatitis B,2015,4902,13.68
+Hepatitis B,2016,4961,13.68
+"Influenza, Laboratory Confirmed",1924,N/A,N/A
+"Influenza, Laboratory Confirmed",1925,N/A,N/A
+"Influenza, Laboratory Confirmed",1926,N/A,N/A
+"Influenza, Laboratory Confirmed",1927,N/A,N/A
+"Influenza, Laboratory Confirmed",1928,N/A,N/A
+"Influenza, Laboratory Confirmed",1929,N/A,N/A
+"Influenza, Laboratory Confirmed",1930,N/A,N/A
+"Influenza, Laboratory Confirmed",1931,N/A,N/A
+"Influenza, Laboratory Confirmed",1932,N/A,N/A
+"Influenza, Laboratory Confirmed",1933,N/A,N/A
+"Influenza, Laboratory Confirmed",1934,N/A,N/A
+"Influenza, Laboratory Confirmed",1935,N/A,N/A
+"Influenza, Laboratory Confirmed",1936,N/A,N/A
+"Influenza, Laboratory Confirmed",1937,N/A,N/A
+"Influenza, Laboratory Confirmed",1938,N/A,N/A
+"Influenza, Laboratory Confirmed",1939,N/A,N/A
+"Influenza, Laboratory Confirmed",1940,N/A,N/A
+"Influenza, Laboratory Confirmed",1941,N/A,N/A
+"Influenza, Laboratory Confirmed",1942,N/A,N/A
+"Influenza, Laboratory Confirmed",1943,N/A,N/A
+"Influenza, Laboratory Confirmed",1944,N/A,N/A
+"Influenza, Laboratory Confirmed",1945,N/A,N/A
+"Influenza, Laboratory Confirmed",1946,N/A,N/A
+"Influenza, Laboratory Confirmed",1947,N/A,N/A
+"Influenza, Laboratory Confirmed",1948,N/A,N/A
+"Influenza, Laboratory Confirmed",1949,N/A,N/A
+"Influenza, Laboratory Confirmed",1950,N/A,N/A
+"Influenza, Laboratory Confirmed",1951,N/A,N/A
+"Influenza, Laboratory Confirmed",1952,N/A,N/A
+"Influenza, Laboratory Confirmed",1953,N/A,N/A
+"Influenza, Laboratory Confirmed",1954,N/A,N/A
+"Influenza, Laboratory Confirmed",1955,N/A,N/A
+"Influenza, Laboratory Confirmed",1956,N/A,N/A
+"Influenza, Laboratory Confirmed",1957,N/A,N/A
+"Influenza, Laboratory Confirmed",1958,N/A,N/A
+"Influenza, Laboratory Confirmed",1959,N/A,N/A
+"Influenza, Laboratory Confirmed",1960,N/A,N/A
+"Influenza, Laboratory Confirmed",1961,N/A,N/A
+"Influenza, Laboratory Confirmed",1962,N/A,N/A
+"Influenza, Laboratory Confirmed",1963,N/A,N/A
+"Influenza, Laboratory Confirmed",1964,N/A,N/A
+"Influenza, Laboratory Confirmed",1965,N/A,N/A
+"Influenza, Laboratory Confirmed",1966,N/A,N/A
+"Influenza, Laboratory Confirmed",1967,N/A,N/A
+"Influenza, Laboratory Confirmed",1968,N/A,N/A
+"Influenza, Laboratory Confirmed",1969,N/A,N/A
+"Influenza, Laboratory Confirmed",1970,N/A,N/A
+"Influenza, Laboratory Confirmed",1971,N/A,N/A
+"Influenza, Laboratory Confirmed",1972,N/A,N/A
+"Influenza, Laboratory Confirmed",1973,N/A,N/A
+"Influenza, Laboratory Confirmed",1974,N/A,N/A
+"Influenza, Laboratory Confirmed",1975,N/A,N/A
+"Influenza, Laboratory Confirmed",1976,N/A,N/A
+"Influenza, Laboratory Confirmed",1977,N/A,N/A
+"Influenza, Laboratory Confirmed",1978,N/A,N/A
+"Influenza, Laboratory Confirmed",1979,N/A,N/A
+"Influenza, Laboratory Confirmed",1980,N/A,N/A
+"Influenza, Laboratory Confirmed",1981,N/A,N/A
+"Influenza, Laboratory Confirmed",1982,N/A,N/A
+"Influenza, Laboratory Confirmed",1983,N/A,N/A
+"Influenza, Laboratory Confirmed",1984,N/A,N/A
+"Influenza, Laboratory Confirmed",1985,N/A,N/A
+"Influenza, Laboratory Confirmed",1986,N/A,N/A
+"Influenza, Laboratory Confirmed",1987,N/A,N/A
+"Influenza, Laboratory Confirmed",1988,N/A,N/A
+"Influenza, Laboratory Confirmed",1989,N/A,N/A
+"Influenza, Laboratory Confirmed",1990,N/A,N/A
+"Influenza, Laboratory Confirmed",1991,N/A,N/A
+"Influenza, Laboratory Confirmed",1992,N/A,N/A
+"Influenza, Laboratory Confirmed",1993,N/A,N/A
+"Influenza, Laboratory Confirmed",1994,N/A,N/A
+"Influenza, Laboratory Confirmed",1995,N/A,N/A
+"Influenza, Laboratory Confirmed",1996,N/A,N/A
+"Influenza, Laboratory Confirmed",1997,N/A,N/A
+"Influenza, Laboratory Confirmed",1998,N/A,N/A
+"Influenza, Laboratory Confirmed",1999,N/A,N/A
+"Influenza, Laboratory Confirmed",2000,5907,19.25
+"Influenza, Laboratory Confirmed",2001,3935,12.69
+"Influenza, Laboratory Confirmed",2002,6258,19.96
+"Influenza, Laboratory Confirmed",2003,2953,9.33
+"Influenza, Laboratory Confirmed",2004,8132,25.46
+"Influenza, Laboratory Confirmed",2005,0,N/A
+"Influenza, Laboratory Confirmed",2006,0,N/A
+"Influenza, Laboratory Confirmed",2007,0,N/A
+"Influenza, Laboratory Confirmed",2008,0,N/A
+"Influenza, Laboratory Confirmed",2009,0,N/A
+"Influenza, Laboratory Confirmed",2010,0,N/A
+"Influenza, Laboratory Confirmed",2011,0,N/A
+"Influenza, Laboratory Confirmed",2012,0,N/A
+"Influenza, Laboratory Confirmed",2013,0,N/A
+"Influenza, Laboratory Confirmed",2014,0,N/A
+"Influenza, Laboratory Confirmed",2015,0,N/A
+"Influenza, Laboratory Confirmed",2016,0,N/A
+Measles,1924,39216,433.57
+Measles,1925,22777,247.68
+Measles,1926,39429,421.61
+Measles,1927,28150,295.17
+Measles,1928,27733,284.91
+Measles,1929,42132,420.65
+Measles,1930,21606,211.93
+Measles,1931,25664,247.65
+Measles,1932,53508,509.79
+Measles,1933,13471,126.86
+Measles,1934,29115,271.42
+Measles,1935,83127,767.63
+Measles,1936,55724,509.64
+Measles,1937,57408,520.52
+Measles,1938,26328,236.42
+Measles,1939,44476,395.34
+Measles,1940,45851,403.48
+Measles,1941,81051,705.42
+Measles,1942,26258,225.64
+Measles,1943,60485,513.54
+Measles,1944,55317,463.72
+Measles,1945,26978,223.79
+Measles,1946,67528,550.44
+Measles,1947,39455,314.96
+Measles,1948,66004,515.7
+Measles,1949,58511,435.9
+Measles,1950,55653,406.58
+Measles,1951,61370,438.85
+Measles,1952,56178,389.21
+Measles,1953,57871,390.49
+Measles,1954,36850,241.48
+Measles,1955,56922,363.28
+Measles,1956,53986,348.14
+Measles,1957,49712,330.31
+Measles,1958,35531,229.26
+Measles,1959,N/A,N/A
+Measles,1960,N/A,N/A
+Measles,1961,N/A,N/A
+Measles,1962,N/A,N/A
+Measles,1963,N/A,N/A
+Measles,1964,N/A,N/A
+Measles,1965,N/A,N/A
+Measles,1966,N/A,N/A
+Measles,1967,N/A,N/A
+Measles,1968,N/A,N/A
+Measles,1969,11720,64.39
+Measles,1970,25137,136.38
+Measles,1971,7439,34.05
+Measles,1972,3136,14.11
+Measles,1973,10911,48.76
+Measles,1974,11985,52.82
+Measles,1975,13143,57.08
+Measles,1976,9158,39.25
+Measles,1977,8832,37.41
+Measles,1978,5858,24.57
+Measles,1979,22444,92.74
+Measles,1980,13864,56.55
+Measles,1981,2307,9.29
+Measles,1982,1064,4.24
+Measles,1983,934,3.68
+Measles,1984,4086,15.96
+Measles,1985,2899,11.22
+Measles,1986,15796,60.82
+Measles,1987,3065,11.65
+Measles,1988,710,2.66
+Measles,1989,21523,78.91
+Measles,1990,1738,6.28
+Measles,1991,6151,21.94
+Measles,1992,2915,10.27
+Measles,1993,192,0.67
+Measles,1994,517,1.78
+Measles,1995,2366,8.07
+Measles,1996,328,1.11
+Measles,1997,531,1.78
+Measles,1998,17,0.06
+Measles,1999,32,0.11
+Measles,2000,207,0.67
+Measles,2001,38,0.12
+Measles,2002,9,0.03
+Measles,2003,17,0.05
+Measles,2004,9,0.03
+Measles,2005,8,0.02
+Measles,2006,13,0.04
+Measles,2007,101,0.31
+Measles,2008,61,0.18
+Measles,2009,14,0.04
+Measles,2010,98,0.29
+Measles,2011,752,2.19
+Measles,2012,9,0.03
+Measles,2013,82,0.23
+Measles,2014,419,1.18
+Measles,2015,195,0.54
+Measles,2016,13,0.04
+"Meningococcal Disease, Invasive",1924,149,1.65
+"Meningococcal Disease, Invasive",1925,103,1.12
+"Meningococcal Disease, Invasive",1926,115,1.23
+"Meningococcal Disease, Invasive",1927,128,1.34
+"Meningococcal Disease, Invasive",1928,159,1.63
+"Meningococcal Disease, Invasive",1929,306,3.08
+"Meningococcal Disease, Invasive",1930,285,2.82
+"Meningococcal Disease, Invasive",1931,171,1.65
+"Meningococcal Disease, Invasive",1932,116,1.11
+"Meningococcal Disease, Invasive",1933,121,1.14
+"Meningococcal Disease, Invasive",1934,113,1.05
+"Meningococcal Disease, Invasive",1935,108,1
+"Meningococcal Disease, Invasive",1936,138,1.26
+"Meningococcal Disease, Invasive",1937,149,1.35
+"Meningococcal Disease, Invasive",1938,178,1.6
+"Meningococcal Disease, Invasive",1939,161,1.43
+"Meningococcal Disease, Invasive",1940,374,3.29
+"Meningococcal Disease, Invasive",1941,1465,12.75
+"Meningococcal Disease, Invasive",1942,765,6.57
+"Meningococcal Disease, Invasive",1943,516,4.38
+"Meningococcal Disease, Invasive",1944,399,3.34
+"Meningococcal Disease, Invasive",1945,249,2.07
+"Meningococcal Disease, Invasive",1946,256,2.09
+"Meningococcal Disease, Invasive",1947,193,1.54
+"Meningococcal Disease, Invasive",1948,173,1.35
+"Meningococcal Disease, Invasive",1949,171,1.27
+"Meningococcal Disease, Invasive",1950,191,1.4
+"Meningococcal Disease, Invasive",1951,298,2.13
+"Meningococcal Disease, Invasive",1952,265,1.84
+"Meningococcal Disease, Invasive",1953,301,2.03
+"Meningococcal Disease, Invasive",1954,285,1.87
+"Meningococcal Disease, Invasive",1955,310,1.98
+"Meningococcal Disease, Invasive",1956,285,1.77
+"Meningococcal Disease, Invasive",1957,345,2.24
+"Meningococcal Disease, Invasive",1958,283,1.66
+"Meningococcal Disease, Invasive",1959,201,1.15
+"Meningococcal Disease, Invasive",1960,158,0.89
+"Meningococcal Disease, Invasive",1961,122,0.67
+"Meningococcal Disease, Invasive",1962,83,0.69
+"Meningococcal Disease, Invasive",1963,71,0.58
+"Meningococcal Disease, Invasive",1964,115,0.6
+"Meningococcal Disease, Invasive",1965,88,0.45
+"Meningococcal Disease, Invasive",1966,86,0.43
+"Meningococcal Disease, Invasive",1967,104,0.51
+"Meningococcal Disease, Invasive",1968,96,0.46
+"Meningococcal Disease, Invasive",1969,153,0.73
+"Meningococcal Disease, Invasive",1970,205,0.96
+"Meningococcal Disease, Invasive",1971,209,0.95
+"Meningococcal Disease, Invasive",1972,361,1.62
+"Meningococcal Disease, Invasive",1973,446,1.98
+"Meningococcal Disease, Invasive",1974,365,1.6
+"Meningococcal Disease, Invasive",1975,268,1.16
+"Meningococcal Disease, Invasive",1976,261,1.11
+"Meningococcal Disease, Invasive",1977,241,1.02
+"Meningococcal Disease, Invasive",1978,347,1.45
+"Meningococcal Disease, Invasive",1979,311,1.29
+"Meningococcal Disease, Invasive",1980,255,1.04
+"Meningococcal Disease, Invasive",1981,209,0.84
+"Meningococcal Disease, Invasive",1982,187,0.74
+"Meningococcal Disease, Invasive",1983,174,0.69
+"Meningococcal Disease, Invasive",1984,222,0.87
+"Meningococcal Disease, Invasive",1985,223,0.86
+"Meningococcal Disease, Invasive",1986,273,1.05
+"Meningococcal Disease, Invasive",1987,323,1.22
+"Meningococcal Disease, Invasive",1988,355,1.33
+"Meningococcal Disease, Invasive",1989,829,3.04
+"Meningococcal Disease, Invasive",1990,587,2.12
+"Meningococcal Disease, Invasive",1991,408,1.46
+"Meningococcal Disease, Invasive",1992,445,1.57
+"Meningococcal Disease, Invasive",1993,388,1.35
+"Meningococcal Disease, Invasive",1994,330,1.14
+"Meningococcal Disease, Invasive",1995,304,1.04
+"Meningococcal Disease, Invasive",1996,245,0.83
+"Meningococcal Disease, Invasive",1997,251,0.84
+"Meningococcal Disease, Invasive",1998,154,0.51
+"Meningococcal Disease, Invasive",1999,202,0.66
+"Meningococcal Disease, Invasive",2000,239,0.78
+"Meningococcal Disease, Invasive",2001,368,1.19
+"Meningococcal Disease, Invasive",2002,212,0.68
+"Meningococcal Disease, Invasive",2003,174,0.55
+"Meningococcal Disease, Invasive",2004,190,0.59
+"Meningococcal Disease, Invasive",2005,181,0.56
+"Meningococcal Disease, Invasive",2006,204,0.63
+"Meningococcal Disease, Invasive",2007,230,0.7
+"Meningococcal Disease, Invasive",2008,197,0.59
+"Meningococcal Disease, Invasive",2009,208,0.62
+"Meningococcal Disease, Invasive",2010,152,0.45
+"Meningococcal Disease, Invasive",2011,170,0.5
+"Meningococcal Disease, Invasive",2012,148,0.43
+"Meningococcal Disease, Invasive",2013,118,0.34
+"Meningococcal Disease, Invasive",2014,100,0.28
+"Meningococcal Disease, Invasive",2015,104,0.29
+"Meningococcal Disease, Invasive",2016,95,0.26
+Mumps,1924,7997,122.09
+Mumps,1925,7669,115.38
+Mumps,1926,7607,112.72
+Mumps,1927,8418,122.35
+Mumps,1928,23925,245.79
+Mumps,1929,12053,121.4
+Mumps,1930,9464,92.83
+Mumps,1931,11158,107.67
+Mumps,1932,12421,118.34
+Mumps,1933,11562,108.88
+Mumps,1934,8460,78.87
+Mumps,1935,22644,209.11
+Mumps,1936,29753,272.11
+Mumps,1937,14441,130.94
+Mumps,1938,8401,75.44
+Mumps,1939,5844,51.95
+Mumps,1940,13498,118.78
+Mumps,1941,22936,199.62
+Mumps,1942,52344,449.81
+Mumps,1943,48304,410.12
+Mumps,1944,19819,166.14
+Mumps,1945,20400,169.22
+Mumps,1946,26056,212.39
+Mumps,1947,32252,257.46
+Mumps,1948,24601,192.21
+Mumps,1949,24557,182.95
+Mumps,1950,43671,319.05
+Mumps,1951,35189,251.63
+Mumps,1952,38439,266.31
+Mumps,1953,36297,244.92
+Mumps,1954,26908,176.33
+Mumps,1955,27193,173.55
+Mumps,1956,28112,195.44
+Mumps,1957,22386,166.29
+Mumps,1958,13360,96.48
+Mumps,1959,N/A,N/A
+Mumps,1960,N/A,N/A
+Mumps,1961,N/A,N/A
+Mumps,1962,N/A,N/A
+Mumps,1963,N/A,N/A
+Mumps,1964,N/A,N/A
+Mumps,1965,N/A,N/A
+Mumps,1966,N/A,N/A
+Mumps,1967,N/A,N/A
+Mumps,1968,N/A,N/A
+Mumps,1969,N/A,N/A
+Mumps,1970,N/A,N/A
+Mumps,1971,N/A,N/A
+Mumps,1972,N/A,N/A
+Mumps,1973,N/A,N/A
+Mumps,1974,N/A,N/A
+Mumps,1975,N/A,N/A
+Mumps,1976,N/A,N/A
+Mumps,1977,N/A,N/A
+Mumps,1978,N/A,N/A
+Mumps,1979,N/A,N/A
+Mumps,1980,N/A,N/A
+Mumps,1981,N/A,N/A
+Mumps,1982,N/A,N/A
+Mumps,1983,N/A,N/A
+Mumps,1984,N/A,N/A
+Mumps,1985,N/A,N/A
+Mumps,1986,836,3.2
+Mumps,1987,949,3.59
+Mumps,1988,792,2.96
+Mumps,1989,1550,5.68
+Mumps,1990,535,1.93
+Mumps,1991,390,1.39
+Mumps,1992,330,1.16
+Mumps,1993,325,1.13
+Mumps,1994,356,1.23
+Mumps,1995,397,1.35
+Mumps,1996,290,0.98
+Mumps,1997,254,0.85
+Mumps,1998,114,0.38
+Mumps,1999,92,0.3
+Mumps,2000,81,0.26
+Mumps,2001,102,0.33
+Mumps,2002,200,0.64
+Mumps,2003,28,0.09
+Mumps,2004,33,0.1
+Mumps,2005,79,0.25
+Mumps,2006,42,0.13
+Mumps,2007,1109,3.37
+Mumps,2008,748,2.25
+Mumps,2009,187,0.56
+Mumps,2010,768,2.26
+Mumps,2011,273,0.79
+Mumps,2012,48,0.14
+Mumps,2013,96,0.27
+Mumps,2014,40,0.11
+Mumps,2015,59,0.16
+Mumps,2016,364,1
+Pertussis,1924,6377,70.5
+Pertussis,1925,7218,78.49
+Pertussis,1926,6968,74.51
+Pertussis,1927,6691,70.16
+Pertussis,1928,6650,68.32
+Pertussis,1929,10536,105.19
+Pertussis,1930,11747,115.22
+Pertussis,1931,9174,88.52
+Pertussis,1932,12058,114.88
+Pertussis,1933,14622,137.7
+Pertussis,1934,19484,181.64
+Pertussis,1935,17991,166.14
+Pertussis,1936,16256,148.67
+Pertussis,1937,17396,157.73
+Pertussis,1938,16003,143.71
+Pertussis,1939,17972,159.75
+Pertussis,1940,19878,174.92
+Pertussis,1941,16647,144.89
+Pertussis,1942,18384,157.98
+Pertussis,1943,19082,162.01
+Pertussis,1944,12384,103.81
+Pertussis,1945,12192,101.14
+Pertussis,1946,7671,62.53
+Pertussis,1947,10324,82.41
+Pertussis,1948,7084,55.35
+Pertussis,1949,7961,59.31
+Pertussis,1950,12182,89
+Pertussis,1951,8889,63.56
+Pertussis,1952,8520,59.03
+Pertussis,1953,9387,63.34
+Pertussis,1954,11600,76.02
+Pertussis,1955,13682,87.32
+Pertussis,1956,8513,53
+Pertussis,1957,7459,44.96
+Pertussis,1958,6932,40.63
+Pertussis,1959,7259,41.52
+Pertussis,1960,5993,33.58
+Pertussis,1961,5476,30.06
+Pertussis,1962,8076,43.52
+Pertussis,1963,6134,32.4
+Pertussis,1964,4844,25.11
+Pertussis,1965,2472,12.58
+Pertussis,1966,4555,22.76
+Pertussis,1967,4949,24.29
+Pertussis,1968,2505,12.1
+Pertussis,1969,1242,5.91
+Pertussis,1970,2098,9.85
+Pertussis,1971,3002,13.67
+Pertussis,1972,1297,5.84
+Pertussis,1973,997,4.43
+Pertussis,1974,1579,6.92
+Pertussis,1975,3387,14.63
+Pertussis,1976,3002,12.8
+Pertussis,1977,1988,8.38
+Pertussis,1978,2666,11.13
+Pertussis,1979,2227,9.2
+Pertussis,1980,2873,11.72
+Pertussis,1981,2632,10.6
+Pertussis,1982,2314,9.21
+Pertussis,1983,2232,8.8
+Pertussis,1984,1353,5.28
+Pertussis,1985,2433,9.41
+Pertussis,1986,2557,9.8
+Pertussis,1987,1483,5.61
+Pertussis,1988,1301,4.86
+Pertussis,1989,3943,14.46
+Pertussis,1990,8330,30.08
+Pertussis,1991,2534,9.04
+Pertussis,1992,3763,13.26
+Pertussis,1993,7537,26.28
+Pertussis,1994,10116,34.88
+Pertussis,1995,9308,31.77
+Pertussis,1996,5230,17.66
+Pertussis,1997,4281,14.31
+Pertussis,1998,8896,29.5
+Pertussis,1999,5862,19.28
+Pertussis,2000,4748,15.47
+Pertussis,2001,2945,9.49
+Pertussis,2002,3199,10.2
+Pertussis,2003,3239,10.24
+Pertussis,2004,3104,9.72
+Pertussis,2005,2492,7.73
+Pertussis,2006,2346,7.2
+Pertussis,2007,1493,4.54
+Pertussis,2008,1967,5.92
+Pertussis,2009,1628,4.84
+Pertussis,2010,750,2.21
+Pertussis,2011,694,2.02
+Pertussis,2012,4652,13.39
+Pertussis,2013,1277,3.63
+Pertussis,2014,1526,4.29
+Pertussis,2015,3514,9.81
+Pertussis,2016,3936,10.85
+Poliomyelitis,1924,158,2.64
+Poliomyelitis,1925,159,1.85
+Poliomyelitis,1926,113,1.21
+Poliomyelitis,1927,609,6.39
+Poliomyelitis,1928,787,8.09
+Poliomyelitis,1929,770,7.69
+Poliomyelitis,1930,1027,10.07
+Poliomyelitis,1931,1342,12.95
+Poliomyelitis,1932,956,9.11
+Poliomyelitis,1933,255,2.4
+Poliomyelitis,1934,520,4.85
+Poliomyelitis,1935,363,3.35
+Poliomyelitis,1936,978,8.94
+Poliomyelitis,1937,3905,35.41
+Poliomyelitis,1938,577,5.18
+Poliomyelitis,1939,359,3.19
+Poliomyelitis,1940,192,1.69
+Poliomyelitis,1941,1881,16.37
+Poliomyelitis,1942,687,5.9
+Poliomyelitis,1943,327,2.78
+Poliomyelitis,1944,722,6.05
+Poliomyelitis,1945,384,3.19
+Poliomyelitis,1946,2527,20.6
+Poliomyelitis,1947,2291,18.29
+Poliomyelitis,1948,1168,9.13
+Poliomyelitis,1949,2458,18.31
+Poliomyelitis,1950,911,6.66
+Poliomyelitis,1951,2568,18.36
+Poliomyelitis,1952,2334,16.17
+Poliomyelitis,1953,5384,36.33
+Poliomyelitis,1954,1526,10
+Poliomyelitis,1955,584,3.73
+Poliomyelitis,1956,404,2.52
+Poliomyelitis,1957,185,1.12
+Poliomyelitis,1958,249,1.46
+Poliomyelitis,1959,1887,10.79
+Poliomyelitis,1960,909,5.09
+Poliomyelitis,1961,188,1.03
+Poliomyelitis,1962,88,0.47
+Poliomyelitis,1963,122,0.64
+Poliomyelitis,1964,19,0.1
+Poliomyelitis,1965,3,0.02
+Poliomyelitis,1966,3,0.01
+Poliomyelitis,1967,2,0.01
+Poliomyelitis,1968,0,0
+Poliomyelitis,1969,2,0.01
+Poliomyelitis,1970,2,0.01
+Poliomyelitis,1971,6,0.03
+Poliomyelitis,1972,2,0.01
+Poliomyelitis,1973,4,0.02
+Poliomyelitis,1974,3,0.01
+Poliomyelitis,1975,2,0.01
+Poliomyelitis,1976,0,0
+Poliomyelitis,1977,2,0.01
+Poliomyelitis,1978,6,0.03
+Poliomyelitis,1979,3,0.01
+Poliomyelitis,1980,0,0
+Poliomyelitis,1981,0,0
+Poliomyelitis,1982,0,0
+Poliomyelitis,1983,0,0
+Poliomyelitis,1984,1,0.004
+Poliomyelitis,1985,1,0.004
+Poliomyelitis,1986,0,0
+Poliomyelitis,1987,1,0.004
+Poliomyelitis,1988,3,0.01
+Poliomyelitis,1989,3,0.01
+Poliomyelitis,1990,0,0
+Poliomyelitis,1991,0,0
+Poliomyelitis,1992,1,0.004
+Poliomyelitis,1993,0,0
+Poliomyelitis,1994,0,0
+Poliomyelitis,1995,1,0.003
+Poliomyelitis,1996,0,0
+Poliomyelitis,1997,0,0
+Poliomyelitis,1998,0,0
+Poliomyelitis,1999,0,0
+Poliomyelitis,2000,0,0
+Poliomyelitis,2001,0,0
+Poliomyelitis,2002,0,0
+Poliomyelitis,2003,0,0
+Poliomyelitis,2004,0,0
+Poliomyelitis,2005,0,0
+Poliomyelitis,2006,0,0
+Poliomyelitis,2007,0,0
+Poliomyelitis,2008,0,0
+Poliomyelitis,2009,0,0
+Poliomyelitis,2010,0,0
+Poliomyelitis,2011,0,0
+Poliomyelitis,2012,0,0
+Poliomyelitis,2013,0,0
+Poliomyelitis,2014,0,0
+Poliomyelitis,2015,0,0
+Poliomyelitis,2016,0,0
+Rubella,1924,897,16.21
+Rubella,1925,1043,18.55
+Rubella,1926,4990,87.34
+Rubella,1927,5492,94.19
+Rubella,1928,765,8.82
+Rubella,1929,932,10.53
+Rubella,1930,4489,49.81
+Rubella,1931,1384,14.03
+Rubella,1932,1224,11.76
+Rubella,1933,840,8.31
+Rubella,1934,1395,13.66
+Rubella,1935,25029,242.79
+Rubella,1936,69401,660.9
+Rubella,1937,3377,31.88
+Rubella,1938,1618,15.13
+Rubella,1939,1799,16.65
+Rubella,1940,4621,42.35
+Rubella,1941,56777,514.64
+Rubella,1942,4511,38.76
+Rubella,1943,4531,40.04
+Rubella,1944,7698,64.53
+Rubella,1945,3298,28.46
+Rubella,1946,2844,24.12
+Rubella,1947,3090,25.67
+Rubella,1948,3185,25.89
+Rubella,1949,11521,89.21
+Rubella,1950,37917,277.01
+Rubella,1951,12624,93.73
+Rubella,1952,10116,70.08
+Rubella,1953,9745,65.76
+Rubella,1954,4468,29.47
+Rubella,1955,20409,131.09
+Rubella,1956,51036,331.24
+Rubella,1957,16652,110.64
+Rubella,1958,7431,50.29
+Rubella,1959,N/A,N/A
+Rubella,1960,N/A,N/A
+Rubella,1961,N/A,N/A
+Rubella,1962,N/A,N/A
+Rubella,1963,N/A,N/A
+Rubella,1964,N/A,N/A
+Rubella,1965,N/A,N/A
+Rubella,1966,N/A,N/A
+Rubella,1967,N/A,N/A
+Rubella,1968,N/A,N/A
+Rubella,1969,8934,47.45
+Rubella,1970,12710,66.69
+Rubella,1971,12567,57.52
+Rubella,1972,2808,12.7
+Rubella,1973,3189,14.25
+Rubella,1974,7732,34.07
+Rubella,1975,12032,52.25
+Rubella,1976,4167,17.86
+Rubella,1977,2159,9.15
+Rubella,1978,3270,13.72
+Rubella,1979,8201,33.89
+Rubella,1980,3138,12.8
+Rubella,1981,1719,6.93
+Rubella,1982,2973,11.84
+Rubella,1983,7420,29.25
+Rubella,1984,1831,7.15
+Rubella,1985,2989,11.57
+Rubella,1986,3570,13.68
+Rubella,1987,1634,6.18
+Rubella,1988,801,2.99
+Rubella,1989,2440,8.95
+Rubella,1990,506,1.83
+Rubella,1991,765,2.73
+Rubella,1992,2201,7.76
+Rubella,1993,1018,3.55
+Rubella,1994,241,0.83
+Rubella,1995,287,0.98
+Rubella,1996,272,0.92
+Rubella,1997,4003,13.39
+Rubella,1998,63,0.21
+Rubella,1999,24,0.08
+Rubella,2000,29,0.09
+Rubella,2001,27,0.09
+Rubella,2002,15,0.05
+Rubella,2003,14,0.04
+Rubella,2004,9,0.03
+Rubella,2005,319,0.99
+Rubella,2006,9,0.03
+Rubella,2007,8,0.02
+Rubella,2008,5,0.02
+Rubella,2009,7,0.02
+Rubella,2010,13,0.04
+Rubella,2011,2,0.01
+Rubella,2012,2,0.01
+Rubella,2013,2,0.01
+Rubella,2014,1,0.003
+Rubella,2015,0,0
+Rubella,2016,1,0.003
+Congenital Rubella Syndrome,1924,N/A,N/A
+Congenital Rubella Syndrome,1925,N/A,N/A
+Congenital Rubella Syndrome,1926,N/A,N/A
+Congenital Rubella Syndrome,1927,N/A,N/A
+Congenital Rubella Syndrome,1928,N/A,N/A
+Congenital Rubella Syndrome,1929,N/A,N/A
+Congenital Rubella Syndrome,1930,N/A,N/A
+Congenital Rubella Syndrome,1931,N/A,N/A
+Congenital Rubella Syndrome,1932,N/A,N/A
+Congenital Rubella Syndrome,1933,N/A,N/A
+Congenital Rubella Syndrome,1934,N/A,N/A
+Congenital Rubella Syndrome,1935,N/A,N/A
+Congenital Rubella Syndrome,1936,N/A,N/A
+Congenital Rubella Syndrome,1937,N/A,N/A
+Congenital Rubella Syndrome,1938,N/A,N/A
+Congenital Rubella Syndrome,1939,N/A,N/A
+Congenital Rubella Syndrome,1940,N/A,N/A
+Congenital Rubella Syndrome,1941,N/A,N/A
+Congenital Rubella Syndrome,1942,N/A,N/A
+Congenital Rubella Syndrome,1943,N/A,N/A
+Congenital Rubella Syndrome,1944,N/A,N/A
+Congenital Rubella Syndrome,1945,N/A,N/A
+Congenital Rubella Syndrome,1946,N/A,N/A
+Congenital Rubella Syndrome,1947,N/A,N/A
+Congenital Rubella Syndrome,1948,N/A,N/A
+Congenital Rubella Syndrome,1949,N/A,N/A
+Congenital Rubella Syndrome,1950,N/A,N/A
+Congenital Rubella Syndrome,1951,N/A,N/A
+Congenital Rubella Syndrome,1952,N/A,N/A
+Congenital Rubella Syndrome,1953,N/A,N/A
+Congenital Rubella Syndrome,1954,N/A,N/A
+Congenital Rubella Syndrome,1955,N/A,N/A
+Congenital Rubella Syndrome,1956,N/A,N/A
+Congenital Rubella Syndrome,1957,N/A,N/A
+Congenital Rubella Syndrome,1958,N/A,N/A
+Congenital Rubella Syndrome,1959,N/A,N/A
+Congenital Rubella Syndrome,1960,N/A,N/A
+Congenital Rubella Syndrome,1961,N/A,N/A
+Congenital Rubella Syndrome,1962,N/A,N/A
+Congenital Rubella Syndrome,1963,N/A,N/A
+Congenital Rubella Syndrome,1964,N/A,N/A
+Congenital Rubella Syndrome,1965,N/A,N/A
+Congenital Rubella Syndrome,1966,N/A,N/A
+Congenital Rubella Syndrome,1967,N/A,N/A
+Congenital Rubella Syndrome,1968,N/A,N/A
+Congenital Rubella Syndrome,1969,N/A,N/A
+Congenital Rubella Syndrome,1970,N/A,N/A
+Congenital Rubella Syndrome,1971,N/A,N/A
+Congenital Rubella Syndrome,1972,N/A,N/A
+Congenital Rubella Syndrome,1973,N/A,N/A
+Congenital Rubella Syndrome,1974,N/A,N/A
+Congenital Rubella Syndrome,1975,N/A,N/A
+Congenital Rubella Syndrome,1976,N/A,N/A
+Congenital Rubella Syndrome,1977,N/A,N/A
+Congenital Rubella Syndrome,1978,N/A,N/A
+Congenital Rubella Syndrome,1979,29,8.09
+Congenital Rubella Syndrome,1980,15,4.13
+Congenital Rubella Syndrome,1981,1,0.28
+Congenital Rubella Syndrome,1982,3,0.83
+Congenital Rubella Syndrome,1983,8,2.2
+Congenital Rubella Syndrome,1984,4,1.08
+Congenital Rubella Syndrome,1985,4,1.1
+Congenital Rubella Syndrome,1986,5,1.37
+Congenital Rubella Syndrome,1987,2,0.55
+Congenital Rubella Syndrome,1988,0,0
+Congenital Rubella Syndrome,1989,5,1.29
+Congenital Rubella Syndrome,1990,4,1
+Congenital Rubella Syndrome,1991,5,1.24
+Congenital Rubella Syndrome,1992,1,0.25
+Congenital Rubella Syndrome,1993,7,1.8
+Congenital Rubella Syndrome,1994,4,1.04
+Congenital Rubella Syndrome,1995,1,0.26
+Congenital Rubella Syndrome,1996,3,0.82
+Congenital Rubella Syndrome,1997,1,0.29
+Congenital Rubella Syndrome,1998,1,0.29
+Congenital Rubella Syndrome,1999,2,0.59
+Congenital Rubella Syndrome,2000,1,0.3
+Congenital Rubella Syndrome,2001,1,0.3
+Congenital Rubella Syndrome,2002,1,0.3
+Congenital Rubella Syndrome,2003,1,0.3
+Congenital Rubella Syndrome,2004,3,0.89
+Congenital Rubella Syndrome,2005,1,0.29
+Congenital Rubella Syndrome,2006,0,0
+Congenital Rubella Syndrome,2007,0,0
+Congenital Rubella Syndrome,2008,0,0
+Congenital Rubella Syndrome,2009,1,0.26
+Congenital Rubella Syndrome,2010,0,0
+Congenital Rubella Syndrome,2011,1,0.26
+Congenital Rubella Syndrome,2012,0,0
+Congenital Rubella Syndrome,2013,0,0
+Congenital Rubella Syndrome,2014,0,0
+Congenital Rubella Syndrome,2015,1,0.26
+Congenital Rubella Syndrome,2016,0,0
+Tetanus,1924,N/A,N/A
+Tetanus,1925,N/A,N/A
+Tetanus,1926,N/A,N/A
+Tetanus,1927,N/A,N/A
+Tetanus,1928,N/A,N/A
+Tetanus,1929,N/A,N/A
+Tetanus,1930,N/A,N/A
+Tetanus,1931,N/A,N/A
+Tetanus,1932,N/A,N/A
+Tetanus,1933,N/A,N/A
+Tetanus,1934,N/A,N/A
+Tetanus,1935,N/A,N/A
+Tetanus,1936,N/A,N/A
+Tetanus,1937,N/A,N/A
+Tetanus,1938,N/A,N/A
+Tetanus,1939,N/A,N/A
+Tetanus,1940,N/A,N/A
+Tetanus,1941,N/A,N/A
+Tetanus,1942,N/A,N/A
+Tetanus,1943,N/A,N/A
+Tetanus,1944,N/A,N/A
+Tetanus,1945,N/A,N/A
+Tetanus,1946,N/A,N/A
+Tetanus,1947,N/A,N/A
+Tetanus,1948,N/A,N/A
+Tetanus,1949,N/A,N/A
+Tetanus,1950,N/A,N/A
+Tetanus,1951,N/A,N/A
+Tetanus,1952,N/A,N/A
+Tetanus,1953,N/A,N/A
+Tetanus,1954,N/A,N/A
+Tetanus,1955,N/A,N/A
+Tetanus,1956,N/A,N/A
+Tetanus,1957,9,0.06
+Tetanus,1958,10,0.06
+Tetanus,1959,10,0.06
+Tetanus,1960,12,0.07
+Tetanus,1961,19,0.1
+Tetanus,1962,9,0.05
+Tetanus,1963,11,0.06
+Tetanus,1964,15,0.08
+Tetanus,1965,9,0.05
+Tetanus,1966,5,0.03
+Tetanus,1967,12,0.06
+Tetanus,1968,9,0.04
+Tetanus,1969,7,0.03
+Tetanus,1970,11,0.05
+Tetanus,1971,6,0.03
+Tetanus,1972,3,0.01
+Tetanus,1973,3,0.01
+Tetanus,1974,8,0.04
+Tetanus,1975,1,0.004
+Tetanus,1976,7,0.03
+Tetanus,1977,9,0.04
+Tetanus,1978,5,0.02
+Tetanus,1979,0,0
+Tetanus,1980,0,0
+Tetanus,1981,0,0
+Tetanus,1982,0,0
+Tetanus,1983,6,0.02
+Tetanus,1984,2,0.01
+Tetanus,1985,9,0.03
+Tetanus,1986,4,0.02
+Tetanus,1987,7,0.03
+Tetanus,1988,3,0.01
+Tetanus,1989,4,0.01
+Tetanus,1990,6,0.02
+Tetanus,1991,4,0.01
+Tetanus,1992,4,0.01
+Tetanus,1993,10,0.03
+Tetanus,1994,4,0.01
+Tetanus,1995,7,0.02
+Tetanus,1996,3,0.01
+Tetanus,1997,4,0.01
+Tetanus,1998,2,0.01
+Tetanus,1999,6,0.02
+Tetanus,2000,4,0.01
+Tetanus,2001,8,0.03
+Tetanus,2002,1,0.003
+Tetanus,2003,1,0.003
+Tetanus,2004,3,0.01
+Tetanus,2005,4,0.01
+Tetanus,2006,2,0.01
+Tetanus,2007,6,0.02
+Tetanus,2008,2,0.01
+Tetanus,2009,2,0.01
+Tetanus,2010,4,0.01
+Tetanus,2011,2,0.01
+Tetanus,2012,4,0.01
+Tetanus,2013,2,0.01
+Tetanus,2014,6,0.02
+Tetanus,2015,4,0.01
+Tetanus,2016,5,0.01
+"Haemophilus influenzae Disease, type b, Invasive",1924,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1925,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1926,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1927,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1928,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1929,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1930,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1931,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1932,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1933,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1934,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1935,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1936,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1937,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1938,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1939,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1940,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1941,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1942,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1943,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1944,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1945,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1946,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1947,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1948,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1949,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1950,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1951,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1952,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1953,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1954,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1955,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1956,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1957,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1958,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1959,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1960,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1961,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1962,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1963,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1964,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1965,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1966,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1967,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1968,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1969,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1970,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1971,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1972,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1973,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1974,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1975,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1976,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1977,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1978,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1979,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1980,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1981,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1982,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1983,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1984,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1985,N/A,N/A
+"Haemophilus influenzae Disease, type b, Invasive",1986,694,2.66
+"Haemophilus influenzae Disease, type b, Invasive",1987,670,2.53
+"Haemophilus influenzae Disease, type b, Invasive",1988,798,2.98
+"Haemophilus influenzae Disease, type b, Invasive",1989,979,3.59
+"Haemophilus influenzae Disease, type b, Invasive",1990,529,1.91
+"Haemophilus influenzae Disease, type b, Invasive",1991,353,1.26
+"Haemophilus influenzae Disease, type b, Invasive",1992,284,1
+"Haemophilus influenzae Disease, type b, Invasive",1993,130,0.45
+"Haemophilus influenzae Disease, type b, Invasive",1994,72,0.25
+"Haemophilus influenzae Disease, type b, Invasive",1995,62,0.21
+"Haemophilus influenzae Disease, type b, Invasive",1996,69,0.23
+"Haemophilus influenzae Disease, type b, Invasive",1997,71,0.24
+"Haemophilus influenzae Disease, type b, Invasive",1998,56,0.19
+"Haemophilus influenzae Disease, type b, Invasive",1999,21,0.07
+"Haemophilus influenzae Disease, type b, Invasive",2000,33,0.11
+"Haemophilus influenzae Disease, type b, Invasive",2001,46,0.15
+"Haemophilus influenzae Disease, type b, Invasive",2002,50,0.16
+"Haemophilus influenzae Disease, type b, Invasive",2003,44,0.14
+"Haemophilus influenzae Disease, type b, Invasive",2004,38,0.12
+"Haemophilus influenzae Disease, type b, Invasive",2005,30,0.09
+"Haemophilus influenzae Disease, type b, Invasive",2006,32,0.1
+"Haemophilus influenzae Disease, type b, Invasive",2007,27,0.08
+"Haemophilus influenzae Disease, type b, Invasive",2008,44,0.14
+"Haemophilus influenzae Disease, type b, Invasive",2009,18,0.05
+"Haemophilus influenzae Disease, type b, Invasive",2010,17,0.05
+"Haemophilus influenzae Disease, type b, Invasive",2011,27,0.08
+"Haemophilus influenzae Disease, type b, Invasive",2012,24,0.07
+"Haemophilus influenzae Disease, type b, Invasive",2013,33,0.1
+"Haemophilus influenzae Disease, type b, Invasive",2014,26,0.07
+"Haemophilus influenzae Disease, type b, Invasive",2015,27,0.08
+"Haemophilus influenzae Disease, type b, Invasive",2016,12,0.03
+"Pneumococcal Disease, Invasive",1924,N/A,N/A
+"Pneumococcal Disease, Invasive",1925,N/A,N/A
+"Pneumococcal Disease, Invasive",1926,N/A,N/A
+"Pneumococcal Disease, Invasive",1927,N/A,N/A
+"Pneumococcal Disease, Invasive",1928,N/A,N/A
+"Pneumococcal Disease, Invasive",1929,N/A,N/A
+"Pneumococcal Disease, Invasive",1930,N/A,N/A
+"Pneumococcal Disease, Invasive",1931,N/A,N/A
+"Pneumococcal Disease, Invasive",1932,N/A,N/A
+"Pneumococcal Disease, Invasive",1933,N/A,N/A
+"Pneumococcal Disease, Invasive",1934,N/A,N/A
+"Pneumococcal Disease, Invasive",1935,N/A,N/A
+"Pneumococcal Disease, Invasive",1936,N/A,N/A
+"Pneumococcal Disease, Invasive",1937,N/A,N/A
+"Pneumococcal Disease, Invasive",1938,N/A,N/A
+"Pneumococcal Disease, Invasive",1939,N/A,N/A
+"Pneumococcal Disease, Invasive",1940,N/A,N/A
+"Pneumococcal Disease, Invasive",1941,N/A,N/A
+"Pneumococcal Disease, Invasive",1942,N/A,N/A
+"Pneumococcal Disease, Invasive",1943,N/A,N/A
+"Pneumococcal Disease, Invasive",1944,N/A,N/A
+"Pneumococcal Disease, Invasive",1945,N/A,N/A
+"Pneumococcal Disease, Invasive",1946,N/A,N/A
+"Pneumococcal Disease, Invasive",1947,N/A,N/A
+"Pneumococcal Disease, Invasive",1948,N/A,N/A
+"Pneumococcal Disease, Invasive",1949,N/A,N/A
+"Pneumococcal Disease, Invasive",1950,N/A,N/A
+"Pneumococcal Disease, Invasive",1951,N/A,N/A
+"Pneumococcal Disease, Invasive",1952,N/A,N/A
+"Pneumococcal Disease, Invasive",1953,N/A,N/A
+"Pneumococcal Disease, Invasive",1954,N/A,N/A
+"Pneumococcal Disease, Invasive",1955,N/A,N/A
+"Pneumococcal Disease, Invasive",1956,N/A,N/A
+"Pneumococcal Disease, Invasive",1957,N/A,N/A
+"Pneumococcal Disease, Invasive",1958,N/A,N/A
+"Pneumococcal Disease, Invasive",1959,N/A,N/A
+"Pneumococcal Disease, Invasive",1960,N/A,N/A
+"Pneumococcal Disease, Invasive",1961,N/A,N/A
+"Pneumococcal Disease, Invasive",1962,N/A,N/A
+"Pneumococcal Disease, Invasive",1963,N/A,N/A
+"Pneumococcal Disease, Invasive",1964,N/A,N/A
+"Pneumococcal Disease, Invasive",1965,N/A,N/A
+"Pneumococcal Disease, Invasive",1966,N/A,N/A
+"Pneumococcal Disease, Invasive",1967,N/A,N/A
+"Pneumococcal Disease, Invasive",1968,N/A,N/A
+"Pneumococcal Disease, Invasive",1969,N/A,N/A
+"Pneumococcal Disease, Invasive",1970,N/A,N/A
+"Pneumococcal Disease, Invasive",1971,N/A,N/A
+"Pneumococcal Disease, Invasive",1972,N/A,N/A
+"Pneumococcal Disease, Invasive",1973,N/A,N/A
+"Pneumococcal Disease, Invasive",1974,N/A,N/A
+"Pneumococcal Disease, Invasive",1975,N/A,N/A
+"Pneumococcal Disease, Invasive",1976,N/A,N/A
+"Pneumococcal Disease, Invasive",1977,N/A,N/A
+"Pneumococcal Disease, Invasive",1978,N/A,N/A
+"Pneumococcal Disease, Invasive",1979,N/A,N/A
+"Pneumococcal Disease, Invasive",1980,N/A,N/A
+"Pneumococcal Disease, Invasive",1981,N/A,N/A
+"Pneumococcal Disease, Invasive",1982,N/A,N/A
+"Pneumococcal Disease, Invasive",1983,N/A,N/A
+"Pneumococcal Disease, Invasive",1984,N/A,N/A
+"Pneumococcal Disease, Invasive",1985,N/A,N/A
+"Pneumococcal Disease, Invasive",1986,N/A,N/A
+"Pneumococcal Disease, Invasive",1987,N/A,N/A
+"Pneumococcal Disease, Invasive",1988,N/A,N/A
+"Pneumococcal Disease, Invasive",1989,N/A,N/A
+"Pneumococcal Disease, Invasive",1990,N/A,N/A
+"Pneumococcal Disease, Invasive",1991,N/A,N/A
+"Pneumococcal Disease, Invasive",1992,N/A,N/A
+"Pneumococcal Disease, Invasive",1993,N/A,N/A
+"Pneumococcal Disease, Invasive",1994,N/A,N/A
+"Pneumococcal Disease, Invasive",1995,N/A,N/A
+"Pneumococcal Disease, Invasive",1996,N/A,N/A
+"Pneumococcal Disease, Invasive",1997,N/A,N/A
+"Pneumococcal Disease, Invasive",1998,N/A,N/A
+"Pneumococcal Disease, Invasive",1999,N/A,N/A
+"Pneumococcal Disease, Invasive",2000,1357,7.14
+"Pneumococcal Disease, Invasive",2001,1733,5.59
+"Pneumococcal Disease, Invasive",2002,2261,7.21
+"Pneumococcal Disease, Invasive",2003,2725,8.61
+"Pneumococcal Disease, Invasive",2004,2914,9.12
+"Pneumococcal Disease, Invasive",2005,2857,8.86
+"Pneumococcal Disease, Invasive",2006,2883,8.85
+"Pneumococcal Disease, Invasive",2007,3247,9.87
+"Pneumococcal Disease, Invasive",2008,3193,9.6
+"Pneumococcal Disease, Invasive",2009,3291,9.79
+"Pneumococcal Disease, Invasive",2010,3344,9.83
+"Pneumococcal Disease, Invasive",2011,3307,9.63
+"Pneumococcal Disease, Invasive",2012,3419,9.84
+"Pneumococcal Disease, Invasive",2013,3185,9.06
+"Pneumococcal Disease, Invasive",2014,3177,8.94
+"Pneumococcal Disease, Invasive",2015,3212,8.96
+"Pneumococcal Disease, Invasive",2016,3290,9.07

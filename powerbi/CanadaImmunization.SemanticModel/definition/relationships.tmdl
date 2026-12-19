@@ -1,0 +1,31 @@
+relationship FactChildCoverage_geo_code_DimGeography
+	fromColumn: FactChildCoverage.geo_code
+	toColumn: DimGeography.geo_code
+
+relationship FactChildCoverage_ref_year_DimYear
+	fromColumn: FactChildCoverage.ref_year
+	toColumn: DimYear.ref_year
+
+relationship FactChildCoverage_cohort_code_DimCohort
+	fromColumn: FactChildCoverage.cohort_code
+	toColumn: DimCohort.cohort_code
+
+relationship FactChildCoverage_quality_code_DimStatus
+	fromColumn: FactChildCoverage.quality_code
+	toColumn: DimStatus.status_code
+
+relationship FactFlu_geo_code_DimGeography
+	fromColumn: FactFlu.geo_code
+	toColumn: DimGeography.geo_code
+
+relationship FactFlu_ref_year_DimYear
+	fromColumn: FactFlu.ref_year
+	toColumn: DimYear.ref_year
+
+relationship FactFlu_quality_code_DimStatus
+	fromColumn: FactFlu.quality_code
+	toColumn: DimStatus.status_code
+
+relationship FactVpdCases_ref_year_DimYear
+	fromColumn: FactVpdCases.ref_year
+	toColumn: DimYear.ref_year

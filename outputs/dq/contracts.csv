@@ -1,0 +1,35 @@
+name,severity,failures,checked,detail,status
+raw_rows_match_manifest[cnics],error,0,1,"10836 loaded, 10836 expected",pass
+raw_rows_match_manifest[cchs_flu],error,0,1,"12789 loaded, 12789 expected",pass
+raw_rows_match_manifest[cndss],error,0,1,"1302 loaded, 1302 expected",pass
+cnics_three_characteristics_per_estimate,error,0,3612,"estimate, low and high 95% limits",pass
+cchs_characteristics_per_cell,error,0,1617,7 to 9 characteristics per cell,pass
+unique_key[DIM_GEOGRAPHY],error,0,15,GEO_CODE,pass
+unique_key[DIM_COHORT],error,0,5,COHORT_CODE,pass
+unique_key[DIM_STATUS],error,0,5,STATUS_CODE,pass
+unique_key[DIM_COVERAGE_GOAL],error,0,25,"COHORT_CODE, ANTIGEN",pass
+unique_key[DIM_YEAR],error,0,99,REF_YEAR,pass
+unique_key[FCT_CHILD_COVERAGE],error,0,945,"REF_YEAR, GEO_CODE, COHORT_CODE, GENDER_CODE, ANTIGEN",pass
+unique_key[FCT_FLU],error,0,1419,"REF_YEAR, GEO_CODE, AGE_CODE, SEX_CODE",pass
+unique_key[FCT_VPD_CASES],error,0,1302,"DISEASE, REF_YEAR",pass
+unique_key[MART_PROVINCE_SCORECARD],error,0,174,"GEO_CODE, ANTIGEN",pass
+percent_in_range[MARTS.FCT_CHILD_COVERAGE],error,0,945,0 to 100,pass
+estimate_inside_ci[MARTS.FCT_CHILD_COVERAGE],error,0,937,L <= P <= U,pass
+ci_symmetric_on_logit_scale[MARTS.FCT_CHILD_COVERAGE],error,0,937,asymmetry within the bound implied by 0.1-point rounding; justifies SE recovery,pass
+missing_estimate_is_coded[MARTS.FCT_CHILD_COVERAGE],error,0,8,suppressed only as F or x,pass
+use_with_caution_cells[MARTS.FCT_CHILD_COVERAGE],warn,0,17,"17 estimates flagged E (kept, labelled)",pass
+percent_in_range[MARTS.FCT_FLU],error,0,1419,0 to 100,pass
+estimate_inside_ci[MARTS.FCT_FLU],error,0,1400,L <= P <= U,pass
+ci_symmetric_on_logit_scale[MARTS.FCT_FLU],error,0,1400,asymmetry within the bound implied by 0.1-point rounding; justifies SE recovery,pass
+missing_estimate_is_coded[MARTS.FCT_FLU],error,0,19,suppressed only as F or x,pass
+use_with_caution_cells[MARTS.FCT_FLU],warn,0,242,"242 estimates flagged E (kept, labelled)",pass
+cnics_geography_conformed,error,0,1,every published geography is in DIM_GEOGRAPHY,pass
+cnics_rows_reconcile,error,0,945,"staging 945, fact 945",pass
+canada_within_jurisdiction_range,error,0,1,"cNICS, cycles with 10+ jurisdictions",pass
+cchs_sexes_add_to_total,error,0,443,persons: |males + females - both| <= 150; each is rounded to the nearest 100,pass
+cchs_age_groups_add_to_total,error,0,199,persons: five age groups sum to 12 and over within 300 (six values rounded to 100),pass
+cchs_persons_inside_ci,error,0,1419,,pass
+cndss_non_negative,error,0,1302,,pass
+cndss_disease_names_trimmed,warn,0,14,publisher names with leading/trailing spaces; trimmed in staging,pass
+cndss_rate_implies_plausible_population,error,0,654,cases x 1e5 / rate within 0.5M-42M where cases >= 20 (rates are rounded),pass
+cndss_blank_rates,warn,0,1302,rate left empty while a count is present; treated as missing,pass

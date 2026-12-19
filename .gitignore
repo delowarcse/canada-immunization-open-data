@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.Rhistory
+.RData
+data/oracle_log/
+outputs/spss/*.sav
+outputs/spss/pspp_console.txt
+powerbi/tmdl-check/bin/
+powerbi/tmdl-check/obj/
+*.p8
+*.pem
+.env

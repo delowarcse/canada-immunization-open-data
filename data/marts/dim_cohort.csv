@@ -1,0 +1,6 @@
+cohort_code,cohort_label,target_population,sort_order
+AGE02,Children aged 2,Recommended vaccines for 2-year-old children,1
+AGE07,Children aged 7,Recommended vaccines for 7-year-old children,2
+AGE14,Adolescents aged 14,Recommended vaccines for 14-year-old children,3
+AGE17,Adolescents aged 17,Recommended vaccines for 17-year-old children,4
+PREG,Pregnancy,Recommended vaccines during pregnancy,5
