@@ -53,7 +53,8 @@ check_oracle <- function(dir = "outputs/oracle") {
   of <- utils::read.csv(file.path(dir, "flu_tests.csv"), na.strings = "", stringsAsFactors = FALSE)
   flu <- read_mart("fct_flu")
   fk <- c("ref_year", "geo_code", "age_code", "sex_code")
-  mf <- merge(of, flu, by = fk, suffixes = c("_ora", "_sql"), all = TRUE)
+  mf <- merge(transform(of, in_ora = TRUE), transform(flu, in_sql = TRUE), by = fk,
+              suffixes = c("_ora", "_sql"), all = TRUE)
   rt <- flu_tests(flu)
   mr <- merge(of, rt, by = fk, suffixes = c("_ora", "_r"))
   fa <- utils::read.csv(file.path(dir, "flag_agreement.csv"), stringsAsFactors = FALSE)
@@ -69,7 +70,8 @@ check_oracle <- function(dir = "outputs/oracle") {
     sig_vs_canada_disagreements = sum(m$sig_vs_canada_ora != m$sig_vs_canada_sql, na.rm = TRUE),
     rank_disagreements = sum(xor(is.na(m$rank_among_jurisdictions_ora), is.na(m$rank_among_jurisdictions_sql))) +
       sum(m$rank_among_jurisdictions_ora != m$rank_among_jurisdictions_sql, na.rm = TRUE),
-    flu_rows = list(oracle = nrow(of), sql = nrow(flu), unmatched = sum(is.na(mf$pct_ora)) + sum(is.na(mf$pct_sql))),
+    flu_rows = list(oracle = nrow(of), sql = nrow(flu), unmatched = sum(is.na(mf$in_ora) | is.na(mf$in_sql))),
+    flu_pct = max_abs_diff(mf$pct_ora, mf$pct_sql),
     z_canada_overlap = max_abs_diff(mf$z_canada_overlap_ora, mf$z_canada_overlap_sql),
     z_prev = max_abs_diff(mf$z_prev_ora, mf$z_prev_sql),
     z_rest_vs_r = max_abs_diff(mr$z_rest_ora, mr$z_rest_r),
@@ -83,7 +85,8 @@ check_oracle <- function(dir = "outputs/oracle") {
     res$se_logit$max_abs_diff < TOL && res$se_logit$na_mismatch == 0 &&
     res$z_vs_canada$max_abs_diff < TOL && res$z_vs_canada$na_mismatch == 0 &&
     res$sig_vs_canada_disagreements == 0 && res$rank_disagreements == 0 &&
-    res$flu_rows$unmatched == 0 && res$z_canada_overlap$max_abs_diff < TOL &&
+    res$flu_rows$unmatched == 0 && res$flu_pct$max_abs_diff == 0 && res$flu_pct$na_mismatch == 0 &&
+    res$z_canada_overlap$max_abs_diff < TOL &&
     res$z_canada_overlap$na_mismatch == 0 && res$z_prev$max_abs_diff < TOL && res$z_prev$na_mismatch == 0 &&
     res$z_rest_vs_r$max_abs_diff < TOL && res$z_rest_vs_r$na_mismatch == 0 &&
     res$oracle_tests$passed == res$oracle_tests$total && view_ok && base_blocked
