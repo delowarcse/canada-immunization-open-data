@@ -117,3 +117,32 @@ def build(db_path: str | Path = ":memory:", export: bool = True) -> tuple[duckdb
     if export:
         info["mart_rows"] = export_marts(con)
     return con, info
+
+
+def compare_mart_dirs(a: Path, b: Path, rtol: float = 1e-12) -> dict[str, str]:
+    """Differences between two exports of the marts: text and integers exactly,
+    floating point to a relative tolerance (math libraries differ in the last
+    digit between platforms)."""
+    import numpy as np
+
+    out = {}
+    for name in MARTS:
+        f = f"{name.lower()}.csv"
+        x = pd.read_csv(a / f, keep_default_na=False, na_values=[""])
+        y = pd.read_csv(b / f, keep_default_na=False, na_values=[""])
+        if list(x.columns) != list(y.columns) or len(x) != len(y):
+            out[name] = f"shape {x.shape} vs {y.shape}"
+            continue
+        bad = []
+        for c in x.columns:
+            if pd.api.types.is_float_dtype(x[c]) or pd.api.types.is_float_dtype(y[c]):
+                same = np.isclose(x[c].astype(float), y[c].astype(float), rtol=rtol, atol=1e-15, equal_nan=True)
+            else:
+                xs = x[c].astype(object).where(x[c].notna(), "<NA>").astype(str)
+                ys = y[c].astype(object).where(y[c].notna(), "<NA>").astype(str)
+                same = (xs == ys).to_numpy()
+            if not same.all():
+                bad.append(f"{c} ({int((~same).sum())} rows)")
+        if bad:
+            out[name] = ", ".join(bad)
+    return out

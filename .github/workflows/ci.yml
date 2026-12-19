@@ -31,10 +31,10 @@ jobs:
         run: ruff check src tests
       - name: Snapshots match manifest (checksums)
         run: cio verify
+      - name: Rebuilt marts equal the committed marts
+        run: cio reproduce
       - name: Build warehouse from the Snowflake SQL, run data contracts, export marts
         run: cio build
-      - name: Committed marts are reproduced exactly
-        run: git diff --exit-code --stat data/marts
       - name: Committed TMDL matches its specification
         run: cio powerbi-drift
       - name: Tests

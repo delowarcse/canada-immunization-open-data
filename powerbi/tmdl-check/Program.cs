@@ -10,7 +10,6 @@
 //   * the model survives a serialize/deserialize round trip unchanged.
 //
 // Usage: dotnet run -- <SemanticModel folder> <marts folder> <json out>
-using System.Text.Json;
 using System.Text.RegularExpressions;
 using Microsoft.AnalysisServices.Tabular;
 
@@ -107,7 +106,7 @@ var summary = new
     errors,
     passed = errors.Count == 0,
 };
-var json = JsonSerializer.Serialize(summary, new JsonSerializerOptions { WriteIndented = true });
+var json = System.Text.Json.JsonSerializer.Serialize(summary, new System.Text.Json.JsonSerializerOptions { WriteIndented = true });
 Console.WriteLine(json);
 if (jsonOut is not null) { Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(jsonOut))!); File.WriteAllText(jsonOut, json); }
 return errors.Count == 0 ? 0 : 1;

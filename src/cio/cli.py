@@ -4,6 +4,7 @@
   verify         check snapshots against the manifest (offline)
   live-check     re-download and report whether publishers changed the data
   build          DuckDB build from the Snowflake SQL, contracts, export marts
+  reproduce      rebuild into a temporary folder and compare with the committed marts
   analyze        Python analytics and figures
   powerbi        regenerate TMDL and expected measure values
   powerbi-drift  fail if committed TMDL differs from the generated TMDL
@@ -64,6 +65,22 @@ def main(argv: list[str] | None = None) -> int:
             return 1
     elif step == "build":
         _build()
+    elif step == "reproduce":
+        import tempfile
+        from pathlib import Path
+
+        from .sources import MARTS_DIR
+        from .warehouse import build, compare_mart_dirs, export_marts
+
+        con, _ = build(export=False)
+        with tempfile.TemporaryDirectory() as tmp:
+            export_marts(con, Path(tmp))
+            diffs = compare_mart_dirs(MARTS_DIR, Path(tmp))
+        if diffs:
+            print("rebuilt marts differ from the committed marts:", *[f"{k}: {v}" for k, v in diffs.items()],
+                  sep="\n  ")
+            return 1
+        print("rebuilt marts equal the committed marts (text exact, numbers to 1e-12 relative)")
     elif step == "analyze":
         from . import analysis, figures
         res = analysis.run()

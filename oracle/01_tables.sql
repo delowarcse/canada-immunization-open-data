@@ -25,9 +25,6 @@ ORGANIZATION EXTERNAL (
     BADFILE cio_log:'cnics.bad' LOGFILE cio_log:'cnics.log'
     FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
     MISSING FIELD VALUES ARE NULL
-    ( ref_date, geo, dguid, target_population CHAR(200), sex, antigen CHAR(200),
-      characteristics CHAR(200), uom, uom_id, scalar_factor, scalar_id, vector, coordinate,
-      value, status, symbol, terminated, decimals )
   )
   LOCATION ('statcan_13100870.csv')
 ) REJECT LIMIT 0;
@@ -46,9 +43,6 @@ ORGANIZATION EXTERNAL (
     BADFILE cio_log:'cchs.bad' LOGFILE cio_log:'cchs.log'
     FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
     MISSING FIELD VALUES ARE NULL
-    ( ref_date, geo, dguid, age_group, sex, indicators CHAR(200), characteristics CHAR(200),
-      uom, uom_id, scalar_factor, scalar_id, vector, coordinate, value, status, symbol,
-      terminated, decimals )
   )
   LOCATION ('statcan_13100096_flu.csv')
 ) REJECT LIMIT 0;
@@ -63,7 +57,6 @@ ORGANIZATION EXTERNAL (
     BADFILE cio_log:'cndss.bad' LOGFILE cio_log:'cndss.log'
     FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
     MISSING FIELD VALUES ARE NULL
-    ( disease CHAR(200), year, cases, rate )
   )
   LOCATION ('phac_cndss_vpd.csv')
 ) REJECT LIMIT 0;
