@@ -99,13 +99,13 @@ flowchart LR
 |---|---|---|
 | Snapshot checksums match the manifest | CI, local | pass |
 | 34 data contracts (keys, ranges, CI containment, logit symmetry, additivity, reconciliation) | CI, local | 34 pass |
-| Marts rebuilt in CI are byte-identical to the committed marts | CI | see latest run |
+| Marts rebuilt in CI equal the committed marts (text exact, numbers to 1e-12 relative) | CI, local | pass |
 | Python tests (pipeline, DAX replicas vs SQL) | CI, local | 23 pass |
 | R vs SQL marts: SE and z values | CI, local | max difference 8e-14 |
 | R tests | CI, local | pass |
-| SPSS (PSPP) vs R: weighted proportions, logistic coefficients | CI | see latest run |
-| Oracle vs SQL marts and R: every estimate, SE, z, rank; in-database tests; reporting role | CI | see latest run |
-| Power BI TMDL through the Tabular Object Model | CI (Windows) | see latest run |
+| SPSS (PSPP) vs R: weighted proportions, logistic coefficients | CI | proportions identical (75 groups); 21 of 21 coefficients within 0.005 (PSPP prints 2 decimals) — [output](outputs/r/crosscheck_spss.json) |
+| Oracle vs SQL marts and R: every estimate, SE, z, rank; in-database tests; reporting role | CI | 945 + 1,419 rows matched; estimates identical, SE and z within 6e-14; 15 of 15 in-database tests; reporter reads 2 views, denied 3 tables — [output](outputs/r/crosscheck_oracle.json) |
+| Power BI TMDL through the Tabular Object Model | CI (Windows) | 7 tables, 8 relationships, 19 measures, 42 DAX references resolved, round trip clean — [output](outputs/powerbi/tom_check.json) |
 | Snowflake native run vs DuckDB, every mart cell | CI, once secrets are set ([setup](docs/snowflake_setup.md)) | skipped until configured |
 
 ## Run it

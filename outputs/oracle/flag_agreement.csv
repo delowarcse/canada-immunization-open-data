@@ -1,0 +1,5 @@
+test_name,cells,agree,missed,extra,opposite,kappa
+canada_naive,1071,1031,40,0,0,0.936093
+canada_overlap,1070,1068,0,2,0,0.996844
+previous_year,978,973,2,3,0,0.984877
+rest_of_canada,169,168,0,1,0,0.988932

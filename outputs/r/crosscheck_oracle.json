@@ -1,0 +1,119 @@
+{
+  "coverage_rows": {
+    "oracle": 945,
+    "sql": 945,
+    "unmatched": 0
+  },
+  "pct": {
+    "compared": 937,
+    "max_abs_diff": 0,
+    "na_mismatch": 0
+  },
+  "se_logit": {
+    "compared": 939,
+    "max_abs_diff": 2.22044604925e-15,
+    "na_mismatch": 0
+  },
+  "z_vs_canada": {
+    "compared": 752,
+    "max_abs_diff": 3.730349362741e-14,
+    "na_mismatch": 0
+  },
+  "sig_vs_canada_disagreements": 0,
+  "rank_disagreements": 0,
+  "flu_rows": {
+    "oracle": 1419,
+    "sql": 1419,
+    "unmatched": 0
+  },
+  "flu_pct": {
+    "compared": 1400,
+    "max_abs_diff": 0,
+    "na_mismatch": 0
+  },
+  "z_canada_overlap": {
+    "compared": 1239,
+    "max_abs_diff": 6.039613253961e-14,
+    "na_mismatch": 0
+  },
+  "z_prev": {
+    "compared": 1166,
+    "max_abs_diff": 3.552713678801e-14,
+    "na_mismatch": 0
+  },
+  "z_rest_vs_r": {
+    "compared": 1239,
+    "max_abs_diff": 4.618527782441e-14,
+    "na_mismatch": 0
+  },
+  "oracle_flag_agreement": [
+    {
+      "test_name": "canada_naive",
+      "cells": 1071,
+      "agree": 1031,
+      "missed": 40,
+      "extra": 0,
+      "opposite": 0,
+      "kappa": 0.936093
+    },
+    {
+      "test_name": "canada_overlap",
+      "cells": 1070,
+      "agree": 1068,
+      "missed": 0,
+      "extra": 2,
+      "opposite": 0,
+      "kappa": 0.996844
+    },
+    {
+      "test_name": "previous_year",
+      "cells": 978,
+      "agree": 973,
+      "missed": 2,
+      "extra": 3,
+      "opposite": 0,
+      "kappa": 0.984877
+    },
+    {
+      "test_name": "rest_of_canada",
+      "cells": 169,
+      "agree": 168,
+      "missed": 0,
+      "extra": 1,
+      "opposite": 0,
+      "kappa": 0.988932
+    }
+  ],
+  "oracle_tests": {
+    "total": 15,
+    "passed": 15
+  },
+  "reporter_access": [
+    {
+      "object": "v_coverage_stats",
+      "can_read": "Y",
+      "detail": "945 rows"
+    },
+    {
+      "object": "v_flu_tests",
+      "can_read": "Y",
+      "detail": "1419 rows"
+    },
+    {
+      "object": "coverage_estimate",
+      "can_read": "N",
+      "detail": "ORA-00942: table or view CIO.COVERAGE_ESTIMATE does not exist"
+    },
+    {
+      "object": "flu_estimate",
+      "can_read": "N",
+      "detail": "ORA-00942: table or view CIO.FLU_ESTIMATE does not exist"
+    },
+    {
+      "object": "stg_coverage",
+      "can_read": "N",
+      "detail": "ORA-00942: table or view CIO.STG_COVERAGE does not exist"
+    }
+  ],
+  "passed": true
+}

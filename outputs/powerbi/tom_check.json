@@ -1,0 +1,68 @@
+{
+  "database": "CanadaImmunization",
+  "compatibility_level": 1601,
+  "tables": [
+    {
+      "name": "DimGeography",
+      "columns": 5,
+      "measures": []
+    },
+    {
+      "name": "DimYear",
+      "columns": 3,
+      "measures": []
+    },
+    {
+      "name": "DimCohort",
+      "columns": 4,
+      "measures": []
+    },
+    {
+      "name": "DimStatus",
+      "columns": 3,
+      "measures": []
+    },
+    {
+      "name": "FactChildCoverage",
+      "columns": 20,
+      "measures": [
+        "Coverage %",
+        "Coverage lower 95%",
+        "Coverage upper 95%",
+        "Canada coverage %",
+        "Gap vs Canada (pp)",
+        "Goal %",
+        "Gap to goal (pp)",
+        "Jurisdictions reporting",
+        "Jurisdictions meeting goal",
+        "Share meeting goal",
+        "Jurisdictions below Canada",
+        "Change since previous cycle (pp)"
+      ]
+    },
+    {
+      "name": "FactFlu",
+      "columns": 18,
+      "measures": [
+        "Flu vaccinated persons",
+        "Flu population",
+        "Flu coverage % (provinces pooled)",
+        "Flu gap to 80% goal (pp)"
+      ]
+    },
+    {
+      "name": "FactVpdCases",
+      "columns": 7,
+      "measures": [
+        "Reported cases",
+        "Rate per 100k",
+        "Cases 5-year mean"
+      ]
+    }
+  ],
+  "relationships": 8,
+  "measure_count": 19,
+  "dax_references_checked": 42,
+  "errors": [],
+  "passed": true
+}

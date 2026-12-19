@@ -1,0 +1,4 @@
+release_id,source_key,snapshot_sha256,publisher_release,rows_read,rows_inserted,rows_revised,rows_withdrawn,rows_unchanged
+1,cnics,7992abdbe4f863961eaaf6481f0ee9098c898dc20572641a0eb635199f856bf2,2023-06-12T08:30,945,945,0,0,0
+2,cchs_flu,ae4e79d9a4220e8d4af45bfd9b2fffadc108b9cbf4c2107650802ffeeb51bbef,2024-10-02T08:35,1419,1419,0,0,0
+3,cndss,feda4b8d0def64dece4e9f8aaa221548662cc9cfb9092599afaef9a724b9d1ab,,1302,1302,0,0,0

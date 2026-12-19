@@ -1,0 +1,6 @@
+object,can_read,detail
+v_coverage_stats,Y,945 rows
+v_flu_tests,Y,1419 rows
+coverage_estimate,N,ORA-00942: table or view "CIO"."COVERAGE_ESTIMATE" does not exist
+flu_estimate,N,ORA-00942: table or view "CIO"."FLU_ESTIMATE" does not exist
+stg_coverage,N,ORA-00942: table or view "CIO"."STG_COVERAGE" does not exist

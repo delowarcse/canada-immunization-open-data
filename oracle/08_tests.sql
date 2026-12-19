@@ -109,7 +109,7 @@ BEGIN
   SELECT COUNT(*) INTO l_n FROM v_coverage_stats
    WHERE se_logit IS NOT NULL
      AND ABS(100 / (1 + EXP(-(logit_pct - cio_stats.c_z975 * se_logit))) - pct_lci) > 0.16;
-  record('recovered_se_reproduces_lower_limit', l_n <= 5, l_n || ' estimates off by more than 0.16 points');
+  record('recovered_se_reproduces_lower_limit', l_n <= 5, l_n || ' estimates off by more than 0.16 points (at most 5 allowed: one-decimal rounding near 0 or 100)');
 
   -- 7. Known published values ---------------------------------------------------
   SELECT cases INTO l_n FROM vpd_cases WHERE disease = 'Measles' AND ref_year = 2011;

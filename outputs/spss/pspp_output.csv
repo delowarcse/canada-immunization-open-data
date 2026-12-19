@@ -1,0 +1,78 @@
+Table: Summary
+,Cases,,,,,
+,Valid,,Missing,,Total,
+,N,Percent,N,Percent,N,Percent
+Age group × Influenza vaccine in the past 12 months,173933,100.0%,0,.0%,173933,100.0%
+
+Table: Age group × Influenza vaccine in the past 12 months
+,,,Influenza vaccine in the past 12 months,,Total
+,,,No,Yes,
+Age group,12 to 17,Count,10075,3727,13802
+,,Row %,73.0%,27.0%,100.0%
+,18 to 34,Count,24220,6662,30882
+,,Row %,78.4%,21.6%,100.0%
+,35 to 49,Count,23430,8388,31818
+,,Row %,73.6%,26.4%,100.0%
+,50 to 64,Count,24301,13425,37726
+,,Row %,64.4%,35.6%,100.0%
+,65 and over,Count,22668,37037,59705
+,,Row %,38.0%,62.0%,100.0%
+Total,,Count,104694,69239,173933
+,,Row %,60.2%,39.8%,100.0%
+
+Table: Chi-Square Tests
+,Value,df,Asymptotic Sig. (2-tailed)
+Pearson Chi-Square,20219.90,4,.000
+Likelihood Ratio,20435.12,4,.000
+Linear-by-Linear Association,15835.27,1,.000
+N of Valid Cases,173933,,
+
+Table: Dependent Variable Encoding
+Original Value,Internal Value
+No,.00
+Yes,1.00
+
+Table: Case Processing Summary
+Unweighted Cases,N,Percent
+Included in Analysis,1364,100.0%
+Missing Cases,0,.0%
+Total,1364,100.0%
+
+note: Estimation terminated at iteration number 5 because parameter estimates changed by less than 1e-08
+
+Table: Model Summary
+Step,-2 Log likelihood,Cox & Snell R Square,Nagelkerke R Square
+1,208556.0,.14,.18
+
+Table: Classification Table
+,Observed,,Predicted,,
+,,,Influenza vaccine in the past 12 months,,Percentage Correct
+,,,No,Yes,
+Step 1,Influenza vaccine in the past 12 months,No,86400,18294,82.5%
+,,Yes,36548,32691,47.2%
+,Overall Percentage,,,,68.5%
+
+Table: Variables in the Equation
+,,B,S.E.,Wald,df,Sig.,Exp(B),95% CI for Exp(B),
+,,,,,,,,Lower,Upper
+Step 1,a12_17,.30,.02,154.58,1,.000,1.35,1.28,1.41
+,a35_49,.27,.02,198.79,1,.000,1.31,1.26,1.36
+,a50_64,.71,.02,1598.26,1,.000,2.04,1.97,2.11
+,a65p,1.78,.02,11432.24,1,.000,5.92,5.73,6.11
+,male,-.22,.01,443.96,1,.000,.80,.78,.82
+,nl,-.16,.03,35.02,1,.000,.85,.80,.90
+,pe,.18,.03,30.86,1,.000,1.20,1.13,1.28
+,ns,.46,.02,386.51,1,.000,1.59,1.52,1.66
+,nb,.05,.03,3.89,1,.048,1.05,1.00,1.10
+,qc,-.72,.02,1921.68,1,.000,.49,.47,.50
+,mb,-.09,.02,15.22,1,.000,.91,.87,.95
+,sk,.08,.03,9.22,1,.002,1.08,1.03,1.13
+,ab,.14,.02,59.72,1,.000,1.15,1.11,1.19
+,bc,.00,.02,.07,1,.790,1.00,.96,1.03
+,y2016,-.09,.02,17.98,1,.000,.92,.88,.95
+,y2017,-.05,.02,5.30,1,.021,.95,.92,.99
+,y2018,-.11,.02,25.97,1,.000,.90,.86,.94
+,y2019,-.04,.02,5.24,1,.022,.96,.92,.99
+,y2020,.21,.02,95.83,1,.000,1.23,1.18,1.29
+,y2022,.05,.02,5.67,1,.017,1.05,1.01,1.09
+,Constant,-1.08,.02,2455.61,1,.000,.34,,

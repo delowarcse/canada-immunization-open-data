@@ -1,0 +1,132 @@
+{
+  "weighted_by_age": {
+    "compared": 5,
+    "max_abs_diff": 0,
+    "na_mismatch": 0
+  },
+  "weighted_n_by_age": {
+    "compared": 5,
+    "max_abs_diff": 0,
+    "na_mismatch": 0
+  },
+  "weighted_by_province_year": {
+    "compared": 70,
+    "max_abs_diff": 0,
+    "na_mismatch": 0
+  },
+  "groups": {
+    "age": 5,
+    "province_year": 70
+  },
+  "logistic_terms_found": 21,
+  "logistic_terms": 21,
+  "logistic_max_abs_diff": 0.004775953544651,
+  "coefficients": [
+    {
+      "term": "(Intercept)",
+      "spss": -1.08,
+      "r": -1.082718370922
+    },
+    {
+      "term": "ageA12_17",
+      "spss": 0.3,
+      "r": 0.2974574158109
+    },
+    {
+      "term": "ageA35_49",
+      "spss": 0.27,
+      "r": 0.2682124883478
+    },
+    {
+      "term": "ageA50_64",
+      "spss": 0.71,
+      "r": 0.7106517804036
+    },
+    {
+      "term": "ageA65P",
+      "spss": 1.78,
+      "r": 1.777781496401
+    },
+    {
+      "term": "sexM",
+      "spss": -0.22,
+      "r": -0.2239569007115
+    },
+    {
+      "term": "provNL",
+      "spss": -0.16,
+      "r": -0.1647045340168
+    },
+    {
+      "term": "provPE",
+      "spss": 0.18,
+      "r": 0.1843506126992
+    },
+    {
+      "term": "provNS",
+      "spss": 0.46,
+      "r": 0.4629171862777
+    },
+    {
+      "term": "provNB",
+      "spss": 0.05,
+      "r": 0.05002759684142
+    },
+    {
+      "term": "provQC",
+      "spss": -0.72,
+      "r": -0.71616549998
+    },
+    {
+      "term": "provMB",
+      "spss": -0.09,
+      "r": -0.09360249503388
+    },
+    {
+      "term": "provSK",
+      "spss": 0.08,
+      "r": 0.07613564877868
+    },
+    {
+      "term": "provAB",
+      "spss": 0.14,
+      "r": 0.1405354707752
+    },
+    {
+      "term": "provBC",
+      "spss": 0,
+      "r": -0.004749001563404
+    },
+    {
+      "term": "year2016",
+      "spss": -0.09,
+      "r": -0.0860051914339
+    },
+    {
+      "term": "year2017",
+      "spss": -0.05,
+      "r": -0.04634292995005
+    },
+    {
+      "term": "year2018",
+      "spss": -0.11,
+      "r": -0.1052240464553
+    },
+    {
+      "term": "year2019",
+      "spss": -0.04,
+      "r": -0.04452573523995
+    },
+    {
+      "term": "year2020",
+      "spss": 0.21,
+      "r": 0.2091316900821
+    },
+    {
+      "term": "year2022",
+      "spss": 0.05,
+      "r": 0.04674489343685
+    }
+  ],
+  "passed": true
+}
